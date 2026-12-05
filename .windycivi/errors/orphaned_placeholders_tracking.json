@@ -1,0 +1,11 @@
+{
+  "HB60": {
+    "event_count": 0,
+    "first_seen": "2026-12-05T21:43:10.666340",
+    "last_seen": "2026-12-05T21:43:10.666340",
+    "occurrence_count": 1,
+    "path": "country:us/state:ut/sessions/2025/bills/HB60",
+    "session": "2025",
+    "vote_count": 1
+  }
+}
