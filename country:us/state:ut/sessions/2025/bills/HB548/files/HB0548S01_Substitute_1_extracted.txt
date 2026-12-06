@@ -1,0 +1,138 @@
+Title: 
+Official Title: 
+Source: versions - Substitute #1
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+02-25 09:15 1st Sub. (Buff) H.B. 548
+Walt Brooks proposes the following substitute bill:
+1 Genetic Information Amendments
+2025 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Walt Brooks
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses the use of genetic sequencing tools and the storage of genetic
+6 sequencing data.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ defines terms;
+10 ▸ prohibits the use of certain genetic sequencers and genetic sequencing software;
+11 ▸ prohibits genetic sequencing data from being stored within the boundaries of a foreign
+12 adversary;
+13 ▸ requires relevant entities to certify compliance with genetic sequencing requirements and
+14 imposes security requirements for the storage of genetic data;
+15 ▸ creates civil penalties for violations of genetic sequencing requirements; and
+16 ▸ authorizes the attorney general to investigate alleged violations of genetic sequencing
+17 requirements.
+18 Money Appropriated in this Bill:
+19 None
+20 Other Special Clauses:
+21 None
+22 Utah Code Sections Affected:
+23 ENACTS:
+24 26B-2-244, Utah Code Annotated 1953
+25
+26 Be it enacted by the Legislature of the state of Utah:
+27 Section 1. Section 26B-2-244 is enacted to read:
+28 26B-2-244 . Genetic sequencing -- Storage of genetic information -- Enforcement.
+1st
+Sub.
+H.B.
+548
+
+1st Sub. (Buff) H.B. 548 02-25 09:15
+29 (1) As used in this section:
+30 (a) "DNA" means deoxyribonucleic acid.
+31 (b) "Domicile" means the country where:
+32 (i) a company is registered and headquartered;
+33 (ii) a company's affairs are primarily completed; or
+34 (iii) the majority of a company's ownership share is held.
+35 (c) "Foreign adversary" means a foreign adversary identified in 15 C.F.R. Sec. 791.4.
+36 (d) "Genetic sequencer" means a device or platform used to conduct genetic sequencing,
+37 resequencing, isolation, or other similar genetic research.
+38 (e) "Genetic sequencing" means a method to determine the identity and order of
+39 nucleotide bases in the human genome.
+40 (f) "Genomic research facility" means a facility that conducts research on, with, or
+41 relating to genetic sequencing or the human genome.
+42 (g) "Human genome" means DNA found in human cells or RNA found in human cells.
+43 (h) "Medical facility" means a facility for the delivery of health services that:
+44 (i) receives public funds, including pass-through appropriations from the federal
+45 government;
+46 (ii) is registered to provide health care services in the state; or
+47 (iii) conducts research or testing on, with, or relating to genetic sequencing or the
+48 human genome.
+49 (i) "Operational and research software" means a computer program used for the
+50 operation, control, analysis, or other necessary functions of genetic sequencing or a
+51 genetic sequencer.
+52 (j) "RNA" means ribonucleic acid.
+53 (k) "Software" means a program or routine, or a set of one or more programs or routines,
+54 used or intended for use to cause one or more computers or pieces of
+55 computer-related peripheral equipment, to perform a task or set of tasks related to
+56 genetic sequencing or a genetic sequencer.
+57 (2)(a) A medical facility or genomic research facility may not use a genetic sequencer or
+58 operational and research software that is produced in or by a foreign adversary, a
+59 foreign adversary's state-owned enterprise, a person domiciled within a foreign
+60 adversary, or an owned or controlled subsidiary or affiliate of a person domiciled
+61 within a foreign adversary.
+62 (b) A medical facility or genomic research facility with a genetic sequencer or genetic
+- 2 -
+
+02-25 09:15 1st Sub. (Buff) H.B. 548
+63 sequencing device prohibited under Subsection (2)(a) that is not permanently
+64 disabled shall:
+65 (i) remove or permanently disable the genetic sequencer or genetic sequencing
+66 device; and
+67 (ii) use a genetic sequencer or genetic sequencing device that is not prohibited by
+68 Subsection (2)(a).
+69 (3)(a) A medical facility, genomic research facility, or other person that stores genetic
+70 sequencing data may not store the data within the boundaries of a foreign adversary.
+71 (b) Remote access to genetic sequencing data storage, other than open data, from outside
+72 the United States is prohibited unless approved in writing by the department.
+73 (c) A medical facility, genomic research facility, or other person that stores genetic
+74 sequencing data, including through a contract with a third-party data storage
+75 provider, shall ensure the security of the genetic sequencing data by using reasonable
+76 encryption methods, restrictions on access, and other cybersecurity best practices.
+77 (4)(a) Beginning December 31, 2025, and by December 31 of each subsequent year,
+78 each medical facility and genomic research facility that is subject to this section shall
+79 provide a sworn statement to the attorney general and the department confirming that
+80 the medical facility or genomic research facility is in compliance with the
+81 requirements of this section.
+82 (b) A person that violates Subsection (2) is subject to a fine of $10,000 per violation,
+83 enforceable beginning July 1, 2025.
+84 (c) For the purposes of Subsection (4)(b), each unique instance of a human genome
+85 undergoing genetic sequencing or analysis using a prohibited genetic sequencer or
+86 prohibited operational and research software is a separate violation.
+87 (d) A person that knowingly violates the provisions of Subsection (3) by storing genetic
+88 sequencing data outside of the United States is subject to a fine of $10,000 per
+89 violation, enforceable beginning July 1, 2025.
+90 (5)(a) Any person may notify the attorney general of a violation or potential violation of
+91 this section.
+92 (b) An employer may not take an adverse employment action against an employee if:
+93 (i) the employee notifies the attorney general of a violation or potential violation of
+94 this section; and
+95 (ii) the adverse employment action is based on the employee notifying the attorney
+96 general regarding the violation.
+- 3 -
+
+1st Sub. (Buff) H.B. 548 02-25 09:15
+97 (c) If an individual is a patient or research subject of a person that violates Subsection (2),
+98 and the individual's genetic information was used in the violation, that individual is
+99 entitled to recover statutory damages of not less than $1,000 for each unique use of
+100 the individual's genomic information in violation of Subsection (2).
+101 (d) If an individual is a patient or research subject of a person that violates Subsection (3),
+102 and the individual's genetic information was used in the violation, that individual is
+103 entitled to recover statutory damages of not less than $1,000 for each unique use of
+104 the individual's genomic information in violation of Subsection (3).
+105 (6) The attorney general may investigate alleged violations of this section and institute
+106 appropriate actions regarding those suspected violations.
+107 (7) If any provision of this section, or the application of any provision to any person or
+108 circumstance, is held to be invalid, that holding does not affect the remainder of this
+109 section or the application of this section's provisions to any other person or circumstance.
+110 Section 2. Effective Date.
+111 This bill takes effect on May 7, 2025.
+- 4 -
