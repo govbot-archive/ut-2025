@@ -1,0 +1,840 @@
+Title: 
+Official Title: 
+Source: versions - Amended 1/23/2025 10:01:515
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+01-23 10:03 S.B. 49
+1 Insurance Investment Amendments
+2025 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Don L. Ipson
+2
+3 LONG TITLE
+[
+4 Committee Note:
+5 The Business and Labor Interim Committee recommended this bill.
+6 Legislative Vote: 14 voting for 0 voting against 8 absent
+]
+7 General Description:
+8 This bill repeals and reenacts provisions relating to insurance investments.
+9 Highlighted Provisions:
+10 This bill:
+11 ▸ repeals the existing chapter dealing with insurance investments;
+12 ▸ defines terms;
+13 ▸ establishes a minimum financial security benchmark for insurers;
+14 ▸ describes the authorized investments an insurer may make;
+15 ▸ establishes prudence evaluation criteria;
+16 ▸ requires that an insurer establish and follow a written investment policy;
+17 ▸ describes the authorized classes of investments an insurer may make;
+18 ▸ establishes the limitation of classes of investments;
+19 ▸ requires that an insurer doing business in different currencies have securities in each
+20 currency that meet the requirements of this chapter;
+21 ▸ prohibits an insurer from making certain types of investments;
+22 ▸ establishes the effect of investment restrictions on insurers;
+23 ▸ provides insurers guidelines for the required reports and replies under this chapter;
+24 ▸ authorizes the commissioner to retain experts when analyzing an insurer's investments;
+25 ▸ authorizes the commissioner to issue orders regarding an insurer's investment practices;
+26 ▸ describes how a commissioner should conduct an administrative hearing under this
+27 chapter;
+28 ▸ exempts an investment policy subject to this chapter from the definition of "record" under
+29 the Government Records Access and Management Act;
+
+S.B. 49 01-23 10:03
+30 ▸ provides the circumstances under which this chapter prevails over any conflicting statute
+31 that relates to insurance investments; and
+32 ▸ grants the commissioner rulemaking authority regarding insurance investments.
+33 Money Appropriated in this Bill:
+34 None
+35 Other Special Clauses:
+36 None
+37 Utah Code Sections Affected:
+38 AMENDS:
+39 63G-2-103, as last amended by Laws of Utah 2024, Chapters 18, 465, 509, and 522
+40 ENACTS:
+41 31A-18-109, Utah Code Annotated 1953
+42 31A-18-111, Utah Code Annotated 1953
+43 31A-18-112, Utah Code Annotated 1953
+44 31A-18-113, Utah Code Annotated 1953
+45 31A-18-114, Utah Code Annotated 1953
+46 31A-18-115, Utah Code Annotated 1953
+47 31A-18-116, Utah Code Annotated 1953
+48 31A-18-117, Utah Code Annotated 1953
+49 31A-18-118, Utah Code Annotated 1953
+50 REPEALS AND REENACTS:
+51 31A-18-101, as last amended by Laws of Utah 2008, Chapter 257
+52 31A-18-102, as enacted by Laws of Utah 1985, Chapter 242
+53 31A-18-103, as enacted by Laws of Utah 1985, Chapter 242
+54 31A-18-105, as last amended by Laws of Utah 2008, Chapter 257
+55 31A-18-106, as last amended by Laws of Utah 2011, Chapter 297
+56 31A-18-107, as enacted by Laws of Utah 1985, Chapter 242
+57 31A-18-108, as last amended by Laws of Utah 1999, Chapter 131
+58 31A-18-110, as enacted by Laws of Utah 1985, Chapter 242
+59
+60 Be it enacted by the Legislature of the state of Utah:
+61 Section 1. Section 31A-18-101 is repealed and reenacted to read:
+62 Part 1. Investments
+63 31A-18-101 . Definitions.
+- 2 -
+
+01-23 10:03 S.B. 49
+64 As used in this chapter:
+65 (1) "Derivative instrument" means an asset appropriately reported in Schedule DB or a
+66 Schedule DC of an insurer's statutory financial statement or successor schedules, in
+67 accordance with applicable annual statement instructions or statutory accounting
+68 guidelines.
+69 (2) "Derivative transaction" means a transaction involving the use of one or more derivative
+70 instruments.
+71 (3) "Income generation" means a derivative transaction involving the writing of covered
+72 options, caps, or floors that is intended to generate income or enhance return.
+73 (4) "Lower grade investment" means a rated credit instrument or debt-like preferred stock
+74 rated 4, 5, or 6 by the Securities Valuation Office of the NAIC or any successor office.
+75 (5) "Medium grade investment" means a rated credit instrument or debt-like preferred stock
+76 rated 3 by the Securities Valuation Office of the NAIC or any successor office.
+77 (6) "Minimum asset requirement" means the sum of an insurer's liabilities and the insurer's
+78 minimum financial security benchmark.
+79 (7) "Minimum financial security benchmark" means the amount of financial security an
+80 insurer is required to have under Section 31A-18-102.
+81 (8) "Modern Portfolio Theory" means a mathematical framework for assembling a portfolio
+82 of assets to maximize the expected return for a given level of risk, taking into
+83 consideration a portfolio's overall risk and return.
+84 (9) "NAIC" means the National Association of Insurance Commissioners.
+85 (10) "Replication" means a derivative transaction in which at least one derivative
+86 instrument is used to modify the cash flow characteristics of one or more investments
+87 held by an insurer so that the aggregate cash flow of the derivative instruments and
+88 investments reproduce the cash flow of another investment that has a higher risk-based
+89 capital charge than the risk-based capital charge of the original investment or
+90 investments.
+91 (11) "Securities valuation office listed mutual fund" means a money market mutual fund or
+92 short-term bond fund that:
+93 (a) is registered with the United States Securities and Exchange Commission under the
+94 Investment Company Act of 1940; and
+95 (b) the NAIC's Securities Valuation Office deems eligible for special reserve and
+96 reporting treatment other than as common stock.
+97 Section 2. Section 31A-18-102 is repealed and reenacted to read:
+- 3 -
+
+S.B. 49 01-23 10:03
+98 31A-18-102 . Minimum financial security benchmark.
+99 (1) Except as provided in Subsections (2) and (3), the commissioner shall set a minimum
+100 financial security benchmark for an insurer that is the greater of:
+101 (a) the authorized control level risk-based capital applicable to the insurer as set forth in
+102 Sections 31A-17-601 through 31A-17-613; or
+103 (b) the minimum capital or minimum surplus required by statute or regulation for
+104 maintenance of an insurer's certificate of authority.
+105 (2) If an insurer falls below three and one-half times the authorized control level risk capital
+106 applicable to the insurer, the commissioner may issue an order, in accordance with the
+107 factors described in Subsection (5)(b), specifying a minimum financial security
+108 benchmark to apply to the insurer provided the financial security benchmark is at least
+109 the applicable amount described in Subsection (1).
+110 (3) The commissioner may establish by rule a minimum financial security benchmark that
+111 is a multiple of authorized control level risk-based capital to apply to any class of
+112 insurers provided the amount established by the regulation is at least the greater of the
+113 applicable amount described in Subsection (1).
+114 (4) The commissioner, when setting an insurer's minimum financial security benchmark as
+115 described in Subsection (1), shall set the minimum financial security benchmark at an
+116 amount that will provide reasonable security against contingencies affecting the insurer's
+117 financial position that are not fully covered by reserves or by reinsurance.
+118 (5) In setting an insurer's minimum financial security benchmark as described in Subsection
+119 (1), the commissioner shall consider:
+120 (a) the risks of:
+121 (i) increases in the frequency or severity of losses beyond the levels contemplated by
+122 the rates charged;
+123 (ii) increases in expenses beyond those contemplated by the rates charged;
+124 (iii) decreases in the value of or the return on invested assets below the expected
+125 values or returns in the insurer's investment plan;
+126 (iv) changes in economic conditions that would modify the insurer's assessment of
+127 the need for liquidity and force untimely sale of assets or prevent timely
+128 investments;
+129 (v) currency devaluation to which the insurer may be subject; and
+130 (vi) any other contingencies the commissioner identifies that may affect the insurer's
+131 operations; and
+- 4 -
+
+01-23 10:03 S.B. 49
+132 (b) the following factors:
+133 (i) the most reliable information available regarding the magnitude of the risks
+134 described in Subsection (5)(a);
+135 (ii) the extent to which the risks in Subsection (5)(a) are related and whether any
+136 dependency is direct or inverse;
+137 (iii) the insurer's recent history of profits or losses;
+138 (iv) the extent of the insurer's protections against the contingencies in other ways than
+139 the establishment of surplus, including:
+140 (A) redundancy of premiums;
+141 (B) adjustability of contracts under the insurer's terms;
+142 (C) investment valuation reserves, whether voluntary or mandatory;
+143 (D) appropriate reinsurance;
+144 (E) the use of conservative actuarial assumptions to provide a margin of security;
+145 (F) reserve adjustments in recognition of previous rate inadequacies;
+146 (G) contingency or catastrophe reserves;
+147 (H) diversification of assets; and
+148 (I) underwriting risks;
+149 (v) independent judgment of the soundness of the insurer's operations, as evidenced
+150 by the ratings of reliable professional financial reporting services; and
+151 (vi) any other factors the commissioner deems relevant.
+152 Section 3. Section 31A-18-103 is repealed and reenacted to read:
+153 31A-18-103 . Authorized investments.
+154 (1) Subject to the provisions of this chapter, an insurer may, to the same extent as any other
+155 person under the laws of this state and the United States:
+156 (a) loan or invest the insurer's funds; and
+157 (b) buy, sell, hold title to, possess, occupy, pledge, convey, manage, protect, insure, and
+158 deal with the insurer's investments, property, and other assets.
+159 (2) The board of directors, in handling an insurer's investments, shall:
+160 (a) exercise the judgment and care of a reasonable person in the management of a similar
+161 enterprise, not in the context of speculating, but in the context of the permanent
+162 disposition of the insurer's funds;
+163 (b) consider the probable income of an investment as well as the probable security of the
+164 insurer's capital;
+165 (c) ensure the insurer's investments are of sufficient value, liquidity, and diversity for the
+- 5 -
+
+S.B. 49 01-23 10:03
+166 insurer to meet the insurer's outstanding obligations based on reasonable assumptions
+167 regarding new business production for the insurer's current lines of business; and
+168 (d) consider the prudence evaluation criteria described in Section 31A-18-105.
+169 (3) An insurer shall establish and implement internal controls and procedures that ensure:
+170 (a) compliance with the insurer's investment policies;
+171 (b) the insurer's investment staff and any consultant the insurer uses are reputable and
+172 capable;
+173 (c) a periodic evaluation and monitoring process occurs for assessing the effectiveness
+174 of investment policy and strategies;
+175 (d) the insurer's management's performance is assessed based on the stated objectives
+176 within the investment policy;
+177 (e) the insurer undertakes appropriate analyses of the degree to which asset cash flows
+178 adequately meet liability cash flows under different economic environments; and
+179 (f) the insurer conducts the analyses described in Subsection (3)(e) at least annually and
+180 makes specific reference to economic conditions.
+181 Section 4. Section 31A-18-105 is repealed and reenacted to read:
+182 31A-18-105 . Prudence evaluation criteria.
+183 (1) An insurer shall consider the following factors to determine whether an investment
+184 portfolio or investment policy is prudent:
+185 (a) general economic conditions;
+186 (b) the possible effect of inflation or deflation;
+187 (c) the expected tax consequences of investment decisions or strategies;
+188 (d) the fairness or reasonableness of the terms of an investment considering the
+189 investment's:
+190 (i) probable risk and reward characteristics; and
+191 (ii) relationship to the investment portfolio as a whole;
+192 (e) the extent of the diversification of the insurer's investments among:
+193 (i) individual investments;
+194 (ii) classes of investments;
+195 (iii) industry concentrations;
+196 (iv) dates of maturity; and
+197 (v) geographic areas;
+198 (f) the quality and liquidity of investments in the insurer's affiliates;
+199 (g) the investment exposure to:
+- 6 -
+
+01-23 10:03 S.B. 49
+200 (i) liquidity risk;
+201 (ii) credit and default risk;
+202 (iii) systemic risk;
+203 (iv) interest rate risk;
+204 (v) call, prepayment, and extension risk;
+205 (vi) exchange rate risk; and
+206 (vii) foreign sovereign risk;
+207 (h) the amount of the insurer's:
+208 (i) assets;
+209 (ii) capital and surplus;
+210 (iii) premium writings;
+211 (iv) insurance in force; and
+212 (v) other appropriate characteristics;
+213 (i) the insurer's reported liabilities;
+214 (j) the matching of the expected cash flows of the insurer's assets and liabilities;
+215 (k) the risk of adverse changes in the insurer's assets and liabilities; and
+216 (l) the adequacy of the insurer's capital and surplus to secure the risks and liabilities of
+217 the insurer.
+218 (2) The commissioner shall consider the factors described in Subsection (1) before making
+219 a determination that an insurer's investment portfolio or investment policy is not prudent.
+220 Section 5. Section 31A-18-106 is repealed and reenacted to read:
+221 31A-18-106 . Insurer investment policy.
+222 (1) An insurer shall establish and follow a written investment policy for exchanging,
+223 holding, selling, or managing an investment.
+224 (2) An insurer's board of directors shall review the written investment policy described in
+225 Subsection (1) at least once annually.
+226 (3) The insurer shall include, in the written investment policy described in Subsection (1),
+227 at least the following:
+228 (a) policies, procedures, and controls covering all aspects of the investing functions;
+229 (b) quantified goals and objectives regarding the composition of classes of investments,
+230 including maximum internal limits;
+231 (c) a method for periodic evaluation of the investment portfolio regarding the investment
+232 portfolio's risk and reward characteristics;
+233 (d) professional standards for the individuals making day-to-day investment decisions to
+- 7 -
+
+S.B. 49 01-23 10:03
+234 ensure that those individuals make those decisions in an ethical and capable manner;
+235 (e) the types of investments an insurer will make and avoid, based on:
+236 (i) the investments' risk and reward characteristics; and
+237 (ii) the insurer's level of experience with the investments;
+238 (f) the relationship of classes of investments to the insurer's insurance products and
+239 liabilities;
+240 (g) the manner in which the insurer intends to implement the prudence evaluation
+241 criteria described in Section 31A-18-105; and
+242 (h) the level of risk appropriate for the insurer given the level of capitalization and
+243 expertise available to the insurer.
+244 (4) Nothing in this section precludes an insurer from the use of modern portfolio theory to
+245 manage the insurer's investments.
+246 Section 6. Section 31A-18-107 is repealed and reenacted to read:
+247 31A-18-107 . Protection against currency fluctuations.
+248 (1) An insurer that, in the ordinary course of business, makes payments in more than one
+249 currency shall have an investment in securities:
+250 (a) in each of the currencies with which the insurer makes payments; and
+251 (b) in an amount that, independent of all other investments, meets the requirements of
+252 this chapter as applied separately to the insurer's obligation in each currency.
+253 (2) The commissioner may exempt an insurer, or a class of insurers, from the requirement
+254 described in Subsection (1), if the commissioner determines the obligations an insurer or
+255 class of insurers maintains in other currencies are small enough that there is not a
+256 significant risk to the financial security of the insurer or the class of insurers from
+257 substantial fluctuation in relative currency values.
+258 Section 7. Section 31A-18-108 is repealed and reenacted to read:
+259 31A-18-108 . Prohibited investments.
+260 (1) As used in this section, "government insurer" means a governmental entity that is
+261 authorized by statute or rule to provide an arrangement, contract, or plan:
+262 (2) for the transfer of a risk or risks from one or more persons to one or more other persons;
+263 or
+264 (3) for the distribution of a risk or risks among a group of persons that includes the person
+265 seeking to distribute that person's risk.
+266 (4) An insurer may not:
+267 (a) invest in:
+- 8 -
+
+01-23 10:03 S.B. 49
+268 (i) an investment prohibited by a department rule or statute of this state;
+269 (ii) securities issued by a corporation if one or more of the insurer's officers or
+270 directors owns, directly or indirectly, a majority of the corporation's stock with
+271 voting power;
+272 (iii) securities issued by an insolvent corporation; or
+273 (iv) any instrument or security that the commissioner finds is designed to evade a
+274 limitation or prohibition in this chapter; or
+275 (b) use a derivative instrument for:
+276 (i) replication; or
+277 (ii) any purpose other than hedging or income generation.
+278 (5) A government insurer may not invest public funds in an investment where the Ŝ→ [primary ]
+278a sole ←Ŝ
+279 purpose of the investment is a purpose other than maximizing the risk-adjusted return on
+280 the investment.
+281 (6) The commissioner shall allow an insurer a reasonable time, not to exceed five years, to
+282 divest of prohibited investments if:
+283 (a) the insurer demonstrates the investment was not prohibited at the time the insurer
+284 made the investment;
+285 (b) the insurer made a good faith mistake in making the investment; or
+286 (c) the commissioner determines that the sale of the investment is contrary to the
+287 interests of insureds, creditors, or the general public.
+288 Section 21. Section 31A-18-109 is enacted to read:
+289 31A-18-109 . Effect of investment restrictions.
+290 (1)(a) An insurer may count an invested asset towards the satisfaction of the minimum
+291 asset requirement only to the extent that the insurer invests the invested asset in
+292 compliance with this chapter, applicable department rules, and orders issued by the
+293 commissioner in compliance with this chapter.
+294 (b) An insurer may count assets other than invested assets towards the satisfaction of the
+295 minimum asset requirement at admitted annual statement value.
+296 (2) An investment held as an admitted asset by an insurer and that qualified under this
+297 chapter as an admitted asset on May 7, 2025, remains an admitted asset under this
+298 chapter.
+299 (3) For purposes of Subsection (1), an insurer may count assets that would not otherwise
+300 qualify under this chapter if an insurer acquires the assets in the bona fide enforcement
+- 9 -
+
+S.B. 49 01-23 10:03
+301 of creditors' rights or in a bona fide workout or settlement of disputed claims for five
+302 years after acquisition of the asset.
+303 Section 8. Section 31A-18-110 is repealed and reenacted to read:
+304 31A-18-110 . Authorized classes of investments.
+305 An insurer may count the following classes of investments for the purposes stated
+306 in Section 31A-18-109, whether the insurer makes these investments directly or as a
+307 participant in a partnership, joint venture, or limited liability company:
+308 (1) cash in the direct possession of the insurer or on deposit with a financial institution
+309 regulated by a federal or state agency;
+310 (2) a bond, debt-like preferred stock, and other evidence of indebtedness to:
+311 (a) a government unit in the United States or Canada;
+312 (b) an instrumentality of a government unit in the United States or Canada; or
+313 (c) a private business entity domiciled in the United States or Canada, including
+314 asset-backed securities and mutual funds listed by the Securities Valuation Office of
+315 the NAIC;
+316 (3) a loan secured by:
+317 (a) a mortgage, trust deed, or other security interest in real property located in the United
+318 States or Canada; or
+319 (b) insurance against default issued by:
+320 (i) a government insurance corporation of the United States or Canada; or
+321 (ii) an insurer authorized to do business in this state;
+322 (4)(a) common stock, equity-like preferred stock, or equity interests in any United
+323 States or Canadian business entity; or
+324 (b) a share of mutual funds registered with the Securities and Exchange Commission of
+325 the United States under the Investment Company Act of 1940, 15 U.S.C. Sec. 80a-1
+326 et seq., other than any mutual fund listed by the Securities Valuation Office of the
+327 NAIC;
+328 (5) real property necessary for the convenient transaction of the insurer's business;
+329 (6) real property, including the fixtures, furniture, furnishings, and equipment pertaining to
+330 the real property that:
+331 (a) is located in the United States or Canada; and
+332 (b) produces, or after suitable improvement can reasonably be expected to produce
+333 substantial income;
+334 (7) a loan, security, or other investment described in Subsections (1) through (6) in a
+- 10 -
+
+01-23 10:03 S.B. 49
+335 country other than the United States or Canada;
+336 (8) a bond or other evidence of indebtedness to an international development organization
+337 of which the United States is a member;
+338 (9) a loan upon the security of the insurer's own policies:
+339 (a) in an amount that is adequately secured by the policies; and
+340 (b) that does not exceed the surrender values of the policies;
+341 (10) tangible personal property under contract of sale or lease with a contractual payment
+342 that may be reasonably expected to return the principal of, and provide earnings on, the
+343 investments within the tangible personal property's anticipated useful life;
+344 (11) a loan secured by a pledged security or evidence of debt eligible for investment under
+345 this section;
+346 (12) other investments the commissioner authorizes by rule; and
+347 (13) for an investment not otherwise permitted by this section, and not specifically
+348 prohibited by statute, the lesser of:
+349 (a) excess surplus as that term is defined in Section 31A-1-301; or
+350 (b) 5% of the first $500,000,000 of the insurer's admitted assets plus 10% of the insurer's
+351 admitted assets exceeding $500,000,000.
+352 Section 10. Section 31A-18-111 is enacted to read:
+353 31A-18-111 . Limitations generally applicable.
+354 (1) For purposes of determining compliance with Section 31A-18-109:
+355 (a) securities of a single issuer and the single issuer's affiliates, other than the
+356 government of the United States and subsidiaries authorized under Section
+357 31A-16-102.5, may not exceed:
+358 (i) 5% of admitted assets; or
+359 (ii) 10% of admitted assets, if the securities are secured by real property and the
+360 insurer demonstrates a prudent investment policy regarding the investments
+361 described in Section 31A-18-105; and
+362 (b) investments in the voting securities of a depository institution, or any company that
+363 controls a depository institution, may not exceed 5% of the insurer's admitted assets.
+364 (2) For purposes of Section 31A-18-109, the following limitations on classes of investments
+365 apply:
+366 (a) for an investment authorized under Subsection 31A-18-110(2), and an investment
+367 authorized by Subsection 31A-18-110(7) that is a type of investment described in
+368 Subsection 31A-18-110(2), the aggregate amount of:
+- 11 -
+
+S.B. 49 01-23 10:03
+369 (i) medium and lower grade investments may not exceed 20% of the insurer's
+370 admitted assets;
+371 (ii) lower grade investments may not exceed 10% of the insurer's admitted assets;
+372 (iii) investments rated 5 or 6 by the Securities Valuation Office of the NAIC, may not
+373 exceed 5% of the insurer's admitted assets;
+374 (iv) investments rated 6 by the Securities Valuation Office of the NAIC, may not
+375 exceed 1% of the insurer's admitted assets; or
+376 (v) medium and lower grade investments that receive, as cash income, less than the
+377 equivalent yield for Treasury issues with a comparative average life, may not
+378 exceed 1% of the insurer's admitted assets;
+379 (b) for an investment authorized under Subsection 31A-18-110(3):
+380 (i) 50% of admitted assets, if the insurer is a life insurer; and
+381 (ii) 25% of admitted assets if the insurer is a non-life insurer;
+382 (c) for an investment authorized under Subsection 31A-18-110(4), other than
+383 subsidiaries of the type authorized in Section 31A-16-102.5:
+384 (i) 20% of admitted assets, if the insurer is a life insurer; and
+385 (ii) 35% of admitted assets, if the insurer is a non-life insurer;
+386 (d) for an investment authorized under Subsection 31A-18-110(5), 10% of admitted
+387 assets;
+388 (e) for an investment authorized under Subsection 31A-18-110(6):
+389 (i) 20% of admitted assets, if the insurer is a life insurer; and
+390 (ii) 10% of admitted assets, if the insurer is a non-life insurer;
+391 (f) for an investment authorized under Subsection 31A-18-110(7), 20% of admitted
+392 assets;
+393 (g) for an investment authorized under Subsection 31A-18-110(8), 2% of admitted
+394 assets;
+395 (h) for an investment authorized under Subsection 31A-18-110(10), 2% of admitted
+396 assets; and
+397 (i) for an investment authorized under Subsection 31A-18-110(11), that is considered an
+398 investment in a kind of security or evidence of debt pledged, the investment is subject
+399 to the class limitations applicable to the pledged security or evidence of debt.
+400 (3) For purposes of determining compliance with the limitations of this section, the
+401 admitted portion of assets of subsidiaries under Section 31A-15-102.5 are deemed to be
+402 owned directly by the insurer and any other investors in proportion to the market value,
+- 12 -
+
+01-23 10:03 S.B. 49
+403 or, if there is no market, the reasonable value of the investors' interest in the subsidiaries.
+404 (4) To the extent an investment exceeds the limitations described in Subsections (1) and (2),
+405 the insurer may assign the excess to the investment class authorized in Subsection
+406 31A-18-110(13), until that limit is exhausted.
+407 (5) If the commissioner determines necessary to get a proper evaluation of an insurer's
+408 investment portfolio, the commissioner may require that an investment in a mutual fund,
+409 pooled investment vehicle, or other investment company be treated, for purposes of this
+410 chapter, as if the investor directly owned the investor's proportional share of the assets
+411 owned by the mutual fund, pooled investment vehicle, or investment company.
+412 (6) Unless otherwise specified, an investment limitation computed on the basis of an
+413 insurer's admitted assets or capital and surplus is the amount the insurer stated on the
+414 insurer's statutory balance sheet that the insurer most recently filed with the
+415 commissioner.
+416 Section 11. Section 31A-18-112 is enacted to read:
+417 31A-18-112 . Reports and replies.
+418 (1) The commissioner may require:
+419 (a) any of the following from a person subject to regulation under this chapter:
+420 (i) statements, reports, and responses to or other information gathered from
+421 questionnaires issued by the commissioner;
+422 (ii) evidence corroborating any statement, report, or response provided in accordance
+423 with Subsection (1)(a)(i), in a form that the commissioner designates and at
+424 reasonable intervals that the commissioner chooses; and
+425 (iii) a full explanation of the programming of any data storage or communication
+426 system that the person subject to regulation uses; and
+427 (b) that a person subject to regulation under this chapter make information from any
+428 book, record, electronic data processing system, computer, or any other information
+429 storage system the person subject to regulation uses available to the commissioner at
+430 a reasonable time and in a reasonable manner.
+431 (2)(a) The commissioner may provide forms for a statement, report, or response
+432 described in Subsection (1) and specify how to execute or certify the statement,
+433 report, or response.
+434 (b) The commissioner shall ensure that forms for a statement, report, or response
+435 required by Subsection (1) are consistent, to the extent practicable, with forms
+436 required by other jurisdictions.
+- 13 -
+
+S.B. 49 01-23 10:03
+437 (3) The commissioner may provide reasonable minimum standards and techniques of
+438 accounting and data handling to ensure:
+439 (a) timely and reliable information exist; and
+440 (b) the commissioner's access to the information described in Subsection (3)(a).
+441 (4) The following shall reply promptly, in writing or in another reasonable manner, to a
+442 written inquiry from the commissioner in which the commissioner requests a reply:
+443 (a) an officer of an insurer;
+444 (b) a manager or general agent of an insurer subject to this chapter;
+445 (c) an individual controlling or having a contract under which the person has a right to
+446 control the insurer, whether exclusively or otherwise; or
+447 (d) an individual with executive authority over or in charge of any segment of the
+448 insurer's affairs.
+449 (5) The commissioner may require that any communication made to the commissioner
+450 under this section be verified.
+451 (6) A person making a communication to the commissioner, or to an expert or consultant
+452 retained by the commissioner, required by this chapter is not subject to damages for the
+453 communication in the absence of actual malice.
+454 (7) Notwithstanding Subsection (6), the commissioner may bring an action against any
+455 person that provides information required under this chapter that is not truthful or
+456 accurate.
+457 Section 12. Section 31A-18-113 is enacted to read:
+458 31A-18-113 . Retention of experts.
+459 (1) The commissioner may retain, if the commissioner deems necessary to assist in
+460 reviewing the insurer's investments, experts including:
+461 (a) attorneys;
+462 (b) actuaries;
+463 (c) accountants; and
+464 (d) investment specialists.
+465 (2) The commissioner shall:
+466 (a) direct and maintain control of the individuals retained under Subsection (1); and
+467 (b) ensure that the individuals described in Subsection (1) operate in solely an advisory
+468 capacity for the commissioner.
+469 Section 13. Section 31A-18-114 is enacted to read:
+470 31A-18-114 . Commissioner's orders.
+- 14 -
+
+01-23 10:03 S.B. 49
+471 (1) If the commissioner determines that an insurer's practices do not meet the provisions of
+472 this chapter, the commissioner may order, after notification to the insurer of the
+473 commissioner's findings, the insurer to make changes necessary to comply with the
+474 provisions in this chapter.
+475 (2) If the commissioner determines that due to the financial condition, current investment
+476 practice, or current investment plan of an insurer, the interests of insureds, creditors, or
+477 the general public are or may be endangered, the commissioner may:
+478 (a) impose reasonable additional restrictions on the admissibility or valuation of
+479 investments; or
+480 (b) impose restrictions on the investment practices of an insurer, including prohibition or
+481 divestment.
+482 (3) If an insurer demonstrates that a law of a country other than the United States requires
+483 the insurer to invest in an asset as a condition for doing business in that country, the
+484 commissioner may count that asset towards the insurer's compliance with the minimum
+485 asset requirement if the commissioner finds that counting the asset does not endanger
+486 the interests of the insureds, creditors, or the general public.
+487 (4)(a) If an insurer demonstrates the financial security of an insurer and the competence
+488 of the insurer's management and advisor in a way that satisfies the commissioner, the
+489 commissioner may issue an order, after a hearing, adjusting the limitations of classes
+490 of investment described in Section 31A-18-111 for that insurer if the commissioner is
+491 satisfied that the interests of the insureds, creditors, and the public are sufficiently
+492 protected in other ways.
+493 (b) The increase authorized by the commissioner to the amount an insurer may invest in
+494 any or all asset classes may not exceed, in value, 10% of the insurer's liabilities.
+495 Section 14. Section 31A-18-115 is enacted to read:
+496 31A-18-115 . Administrative hearings.
+497 An insurer may request a hearing if the insurer is directly aggrieved by the
+498 commissioner issuing an order or rule or failing to comply with the provisions of this chapter.
+499 Section 15. Section 31A-18-116 is enacted to read:
+500 31A-18-116 . Confidentiality of information.
+501 The investment policy, or information related to the investment policy provided to
+502 the commissioner for review, is not a record under Title 63G, Chapter 2, Government Records
+503 Access and Management Act, except as provided in Sections 31A-16-105 and 31A-16-107.5,
+504 Chapter 27a, Part 3, Rehabilitation, and Chapter 27a, Part 4, Liquidation.
+- 15 -
+
+S.B. 49 01-23 10:03
+505 Section 16. Section 31A-18-117 is enacted to read:
+506 31A-18-117 . Conflicts of laws and other standards.
+507 (1) Except as provided in Subsection (2), the provisions of this chapter apply if there is a
+508 conflict between this chapter and another provision of state statute.
+509 (2) Chapter 16, Insurance Holding Companies, purporting to authorize an insurer to make a
+510 particular investment, supersedes this chapter.
+511 (3) An insurer shall value the insurer's assets in accordance with the valuation standards of
+512 the NAIC to the extent those standards remain consistent with the statutes of this state or
+513 the rules or orders of the commissioner.
+514 Section 17. Section 31A-18-118 is enacted to read:
+515 31A-18-118 . Rules.
+516 In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act,
+517 the commissioner may make rules interpreting and implementing the provisions of this chapter.
+518 Section 20. Section 63G-2-103 is amended to read:
+519 63G-2-103 . Definitions.
+520 As used in this chapter:
+521 (1) "Audit" means:
+522 (a) a systematic examination of financial, management, program, and related records for
+523 the purpose of determining the fair presentation of financial statements, adequacy of
+524 internal controls, or compliance with laws and regulations; or
+525 (b) a systematic examination of program procedures and operations for the purpose of
+526 determining their effectiveness, economy, efficiency, and compliance with statutes
+527 and regulations.
+528 (2) "Chronological logs" mean the regular and customary summary records of law
+529 enforcement agencies and other public safety agencies that show:
+530 (a) the time and general nature of police, fire, and paramedic calls made to the agency;
+531 and
+532 (b) any arrests or jail bookings made by the agency.
+533 (3) "Classification," "classify," and their derivative forms mean determining whether a
+534 record series, record, or information within a record is public, private, controlled,
+535 protected, or exempt from disclosure under Subsection 63G-2-201(3)(b).
+536 (4)(a) "Computer program" means:
+537 (i) a series of instructions or statements that permit the functioning of a computer
+538 system in a manner designed to provide storage, retrieval, and manipulation of
+- 16 -
+
+01-23 10:03 S.B. 49
+539 data from the computer system; and
+540 (ii) any associated documentation and source material that explain how to operate the
+541 computer program.
+542 (b) "Computer program" does not mean:
+543 (i) the original data, including numbers, text, voice, graphics, and images;
+544 (ii) analysis, compilation, and other manipulated forms of the original data produced
+545 by use of the program; or
+546 (iii) the mathematical or statistical formulas, excluding the underlying mathematical
+547 algorithms contained in the program, that would be used if the manipulated forms
+548 of the original data were to be produced manually.
+549 (5)(a) "Contractor" means:
+550 (i) any person who contracts with a governmental entity to provide goods or services
+551 directly to a governmental entity; or
+552 (ii) any private, nonprofit organization that receives funds from a governmental entity.
+553 (b) "Contractor" does not mean a private provider.
+554 (6) "Controlled record" means a record containing data on individuals that is controlled as
+555 provided by Section 63G-2-304.
+556 (7) "Designation," "designate," and their derivative forms mean indicating, based on a
+557 governmental entity's familiarity with a record series or based on a governmental entity's
+558 review of a reasonable sample of a record series, the primary classification that a
+559 majority of records in a record series would be given if classified and the classification
+560 that other records typically present in the record series would be given if classified.
+561 (8) "Elected official" means each person elected to a state office, county office, municipal
+562 office, school board or school district office, special district office, or special service
+563 district office, but does not include judges.
+564 (9) "Explosive" means a chemical compound, device, or mixture:
+565 (a) commonly used or intended for the purpose of producing an explosion; and
+566 (b) that contains oxidizing or combustive units or other ingredients in proportions,
+567 quantities, or packing so that:
+568 (i) an ignition by fire, friction, concussion, percussion, or detonator of any part of the
+569 compound or mixture may cause a sudden generation of highly heated gases; and
+570 (ii) the resultant gaseous pressures are capable of:
+571 (A) producing destructive effects on contiguous objects; or
+572 (B) causing death or serious bodily injury.
+- 17 -
+
+S.B. 49 01-23 10:03
+573 (10) "Government audit agency" means any governmental entity that conducts an audit.
+574 (11)(a) "Governmental entity" means:
+575 (i) executive department agencies of the state, the offices of the governor, lieutenant
+576 governor, state auditor, attorney general, and state treasurer, the Board of Pardons
+577 and Parole, the Board of Examiners, the National Guard, the Career Service
+578 Review Office, the State Board of Education, the Utah Board of Higher
+579 Education, and the State Archives;
+580 (ii) the Office of the Legislative Auditor General, Office of the Legislative Fiscal
+581 Analyst, Office of Legislative Research and General Counsel, the Legislature, and
+582 legislative committees, except any political party, group, caucus, or rules or sifting
+583 committee of the Legislature;
+584 (iii) courts, the Judicial Council, the Administrative Office of the Courts, and similar
+585 administrative units in the judicial branch;
+586 (iv) any state-funded institution of higher education or public education; or
+587 (v) any political subdivision of the state, but, if a political subdivision has adopted an
+588 ordinance or a policy relating to information practices pursuant to Section
+589 63G-2-701, this chapter shall apply to the political subdivision to the extent
+590 specified in Section 63G-2-701 or as specified in any other section of this chapter
+591 that specifically refers to political subdivisions.
+592 (b) "Governmental entity" also means:
+593 (i) every office, agency, board, bureau, committee, department, advisory board, or
+594 commission of an entity listed in Subsection (11)(a) that is funded or established
+595 by the government to carry out the public's business;
+596 (ii) as defined in Section 11-13-103, an interlocal entity or joint or cooperative
+597 undertaking, except for the Water District Water Development Council created
+598 pursuant to Section 11-13-228;
+599 (iii) as defined in Section 11-13a-102, a governmental nonprofit corporation;
+600 (iv) an association as defined in Section 53G-7-1101;
+601 (v) the Utah Independent Redistricting Commission; and
+602 (vi) a law enforcement agency, as defined in Section 53-1-102, that employs one or
+603 more law enforcement officers, as defined in Section 53-13-103.
+604 (c) "Governmental entity" does not include the Utah Educational Savings Plan created in
+605 Section 53B-8a-103.
+606 (12) "Gross compensation" means every form of remuneration payable for a given period to
+- 18 -
+
+01-23 10:03 S.B. 49
+607 an individual for services provided including salaries, commissions, vacation pay,
+608 severance pay, bonuses, and any board, rent, housing, lodging, payments in kind, and
+609 any similar benefit received from the individual's employer.
+610 (13) "Individual" means a human being.
+611 (14)(a) "Initial contact report" means an initial written or recorded report, however
+612 titled, prepared by peace officers engaged in public patrol or response duties
+613 describing official actions initially taken in response to either a public complaint
+614 about or the discovery of an apparent violation of law, which report may describe:
+615 (i) the date, time, location, and nature of the complaint, the incident, or offense;
+616 (ii) names of victims;
+617 (iii) the nature or general scope of the agency's initial actions taken in response to the
+618 incident;
+619 (iv) the general nature of any injuries or estimate of damages sustained in the incident;
+620 (v) the name, address, and other identifying information about any person arrested or
+621 charged in connection with the incident; or
+622 (vi) the identity of the public safety personnel, except undercover personnel, or
+623 prosecuting attorney involved in responding to the initial incident.
+624 (b) Initial contact reports do not include follow-up or investigative reports prepared after
+625 the initial contact report. However, if the information specified in Subsection (14)(a)
+626 appears in follow-up or investigative reports, it may only be treated confidentially if
+627 it is private, controlled, protected, or exempt from disclosure under Subsection
+628 63G-2-201(3)(b).
+629 (c) Initial contact reports do not include accident reports, as that term is described in
+630 Title 41, Chapter 6a, Part 4, Accident Responsibilities.
+631 (15) "Legislative body" means the Legislature.
+632 (16) "Notice of compliance" means a statement confirming that a governmental entity has
+633 complied with an order of the State Records Committee.
+634 (17) "Person" means:
+635 (a) an individual;
+636 (b) a nonprofit or profit corporation;
+637 (c) a partnership;
+638 (d) a sole proprietorship;
+639 (e) other type of business organization; or
+640 (f) any combination acting in concert with one another.
+- 19 -
+
+S.B. 49 01-23 10:03
+641 (18) "Personal identifying information" means the same as that term is defined in Section
+642 63A-12-100.5.
+643 (19) "Privacy annotation" means the same as that term is defined in Section 63A-12-100.5.
+644 (20) "Private provider" means any person who contracts with a governmental entity to
+645 provide services directly to the public.
+646 (21) "Private record" means a record containing data on individuals that is private as
+647 provided by Section 63G-2-302.
+648 (22) "Protected record" means a record that is classified protected as provided by Section
+649 63G-2-305.
+650 (23) "Public record" means a record that is not private, controlled, or protected and that is
+651 not exempt from disclosure as provided in Subsection 63G-2-201(3)(b).
+652 (24) "Reasonable search" means a search that is:
+653 (a) reasonable in scope and intensity; and
+654 (b) not unreasonably burdensome for the government entity.
+655 (25)(a) "Record" means a book, letter, document, paper, map, plan, photograph, film,
+656 card, tape, recording, electronic data, or other documentary material regardless of
+657 physical form or characteristics:
+658 (i) that is prepared, owned, received, or retained by a governmental entity or political
+659 subdivision; and
+660 (ii) where all of the information in the original is reproducible by photocopy or other
+661 mechanical or electronic means.
+662 (b) "Record" does not include:
+663 (i) a personal note or personal communication prepared or received by an employee
+664 or officer of a governmental entity:
+665 (A) in a capacity other than the employee's or officer's governmental capacity; or
+666 (B) that is unrelated to the conduct of the public's business;
+667 (ii) a temporary draft or similar material prepared for the originator's personal use or
+668 prepared by the originator for the personal use of an individual for whom the
+669 originator is working;
+670 (iii) material that is legally owned by an individual in the individual's private capacity;
+671 (iv) material to which access is limited by the laws of copyright or patent unless the
+672 copyright or patent is owned by a governmental entity or political subdivision;
+673 (v) proprietary software;
+674 (vi) junk mail or a commercial publication received by a governmental entity or an
+- 20 -
+
+01-23 10:03 S.B. 49
+675 official or employee of a governmental entity;
+676 (vii) a book that is cataloged, indexed, or inventoried and contained in the collections
+677 of a library open to the public;
+678 (viii) material that is cataloged, indexed, or inventoried and contained in the
+679 collections of a library open to the public, regardless of physical form or
+680 characteristics of the material;
+681 (ix) a daily calendar ;
+682 (x) a note prepared by the originator for the originator's own use or for the sole use of
+683 an individual for whom the originator is working;
+684 (xi) a computer program that is developed or purchased by or for any governmental
+685 entity for its own use;
+686 (xii) a note or internal memorandum prepared as part of the deliberative process by:
+687 (A) a member of the judiciary;
+688 (B) an administrative law judge;
+689 (C) a member of the Board of Pardons and Parole; or
+690 (D) a member of any other body, other than an association or appeals panel as
+691 defined in Section 53G-7-1101, charged by law with performing a
+692 quasi-judicial function;
+693 (xiii) a telephone number or similar code used to access a mobile communication
+694 device that is used by an employee or officer of a governmental entity, provided
+695 that the employee or officer of the governmental entity has designated at least one
+696 business telephone number that is a public record as provided in Section
+697 63G-2-301;
+698 (xiv) information provided by the Public Employees' Benefit and Insurance Program,
+699 created in Section 49-20-103, to a county to enable the county to calculate the
+700 amount to be paid to a health care provider under Subsection 17-50-319(2)(e)(ii);
+701 (xv) information that an owner of unimproved property provides to a local entity as
+702 provided in Section 11-42-205;
+703 (xvi) a video or audio recording of an interview, or a transcript of the video or audio
+704 recording, that is conducted at a Children's Justice Center established under
+705 Section 67-5b-102;
+706 (xvii) child sexual abuse material, as defined by Section 76-5b-103;
+707 (xviii) before final disposition of an ethics complaint occurs, a video or audio
+708 recording of the closed portion of a meeting or hearing of:
+- 21 -
+
+S.B. 49 01-23 10:03
+709 (A) a Senate or House Ethics Committee;
+710 (B) the Independent Legislative Ethics Commission;
+711 (C) the Independent Executive Branch Ethics Commission, created in Section
+712 63A-14-202; or
+713 (D) the Political Subdivisions Ethics Review Commission established in Section
+714 63A-15-201;
+715 (xix) confidential communication described in Section 58-60-102, 58-61-102, or
+716 58-61-702;
+717 (xx) any item described in Subsection (25)(a) that is:
+718 (A) described in Subsection 63G-2-305(17), (18), or (23)(b); and
+719 (B) shared between any of the following entities:
+720 (I) the Division of Risk Management;
+721 (II) the Office of the Attorney General;
+722 (III) the governor's office; or
+723 (IV) the Legislature;[ or]
+724 (xxi) the email address that a candidate for elective office provides to a filing officer
+725 under Subsection 20A-9-201(5)(c)(ii) or 20A-9-203(4)(c)(iv)[.] ; or
+726 (xxii) except as provided in Sections 31A-16-105, 31A-16-107.5, and 27a-3-303, an
+727 investment policy, or information related to an investment policy, provided to the
+728 insurance commissioner as described in Title 31A, Chapter 18, Investments.
+729 (26) "Record series" means a group of records that may be treated as a unit for purposes of
+730 designation, description, management, or disposition.
+731 (27) "Records officer" means the individual appointed by the chief administrative officer of
+732 each governmental entity, or the political subdivision to work with state archives in the
+733 care, maintenance, scheduling, designation, classification, disposal, and preservation of
+734 records.
+735 (28) "Schedule," "scheduling," and their derivative forms mean the process of specifying
+736 the length of time each record series should be retained by a governmental entity for
+737 administrative, legal, fiscal, or historical purposes and when each record series should be
+738 transferred to the state archives or destroyed.
+739 (29) "Sponsored research" means research, training, and other sponsored activities as
+740 defined by the federal Executive Office of the President, Office of Management and
+741 Budget:
+742 (a) conducted:
+- 22 -
+
+01-23 10:03 S.B. 49
+743 (i) by an institution within the state system of higher education defined in Section
+744 53B-1-102; and
+745 (ii) through an office responsible for sponsored projects or programs; and
+746 (b) funded or otherwise supported by an external:
+747 (i) person that is not created or controlled by the institution within the state system of
+748 higher education; or
+749 (ii) federal, state, or local governmental entity.
+750 (30) "State archives" means the Division of Archives and Records Service created in
+751 Section 63A-12-101.
+752 (31) "State archivist" means the director of the state archives.
+753 (32) "State Records Committee" means the State Records Committee created in Section
+754 63G-2-501.
+755 (33) "Summary data" means statistical records and compilations that contain data derived
+756 from private, controlled, or protected information but that do not disclose private,
+757 controlled, or protected information.
+758 Section 9. Effective date.
+759 This bill takes effect on May 7, 2025.
+- 23 -
