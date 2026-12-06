@@ -1,0 +1,574 @@
+Title: 
+Official Title: 
+Source: versions - Comparison to Sub #2
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB0252S03 compared with SB0252S02
+{Omitted text} shows text that was in SB0252S02 but was omitted in SB0252S03
+inserted text shows text that was not in SB0252S02 but was inserted into SB0252S03
+DISCLAIMER: This document is provided to assist you in your comparison of the two bills. Sometimes
+this automated comparison will NOT be completely accurate. Therefore, you need to read the actual bills.
+This automatically generated document could contain inaccuracies caused by: limitations of the compare
+program; bad input data; or other causes.
+1 Digital Information Seizure Amendments
+2025 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Todd Weiler
+House Sponsor:Ryan D. Wilcox
+2
+3 LONG TITLE
+4 General Description:
+5 This bill concerns digital information contained on a computer or portable communication
+6 device seized by law enforcement.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ defines terms and modifies definitions;
+1 0 ▸ provides specific procedures and requirements regarding the copying of stored digital data and
+the return of certain seized computers or portable communication devices;
+1 2 ▸ prohibits a law enforcement agency or prosecuting agency from conditioning the return of a
+seized computer or portable communication device on the owner consenting to a search of the computer
+or portable communication device or providing the owner's password or otherwise unlocking the
+computer or portable communication device; and
+1 6 ▸ makes technical and conforming changes.
+17 Money Appropriated in this Bill:
+18 None
+SB0252S02
+
+SB0252S02 compared with SB0252S03
+19 Other Special Clauses:
+20 None
+22 AMENDS:
+23 77-11a-101 , as last amended by Laws of Utah 2024, Chapter 80 , as last amended by Laws of Utah
+2024, Chapter 80
+24 77-11a-301 , as last amended by Laws of Utah 2024, Chapter 80 , as last amended by Laws of Utah
+2024, Chapter 80
+25 77-11a-305 , as last amended by Laws of Utah 2024, Chapter 150 , as last amended by Laws of
+Utah 2024, Chapter 150
+26 77-11c-101 , as last amended by Laws of Utah 2024, Chapter 234 , as last amended by Laws of Utah
+2024, Chapter 234
+27 77-11c-202 , as last amended by Laws of Utah 2024, Chapters 150, 164 , as last amended by Laws
+of Utah 2024, Chapters 150, 164
+28 77-11c-302 , as enacted by Laws of Utah 2024, Chapter 150 , as enacted by Laws of Utah 2024,
+Chapter 150
+29
+30 Be it enacted by the Legislature of the state of Utah:
+31 Section 1. Section 77-11a-101 is amended to read:
+32 77-11a-101. Definitions.
+As used in this chapter:
+34 (1)
+(a) "Agency" means an agency of this state or a political subdivision of this state.
+35 (b) "Agency" includes a law enforcement agency or a multijurisdictional task force.
+36 (2) "Claimant" means:
+37 (a) an owner of property;
+38 (b) an interest holder; or
+39 (c) an individual or entity who asserts a claim to any property for which an agency seeks to forfeit.
+41 (3)
+(a) "Computer" means, except as provided in Subsection (3)(c), an electronic, magnetic, optical,
+electrochemical, or other high-speed data processing device that performs logical, arithmetic, and
+storage functions.
+- 2 -
+
+SB0252S02 compared with SB0252S03
+44 (b) "Computer" includes any device that is used for the storage of digital or electronic files, flash
+memory, software, or other electronic information.
+46 (c) "Computer" does not [mean] include:
+47 (i) [ ]a computer server of an Internet or electronic service provider, or the service provider's employee,
+if used to comply with the requirements under 18 U.S.C. Sec. 2258A[.] ;
+50 (ii) a portable communication device; or
+51 (iii) a device used for the purpose of taking protected wildlife regulated under Title 23A, Wildlife
+Resources Act, including a trail camera, unmanned aircraft, drone, or a similar device that is capable
+of recording data.
+54 (4)
+(a) "Contraband" means any property, item, or substance that is unlawful to produce or to possess under
+state or federal law.
+56 (b) "Contraband" includes:
+57 (i) a controlled substance that is possessed, transferred, distributed, or offered for distribution in
+violation of Title 58, Chapter 37, Utah Controlled Substances Act; or
+60 (ii) a computer or a portable communication device that:
+61 (A) contains or houses child sexual abuse material, or is used to create, download, transfer, upload to a
+storage account, or store any electronic or digital files containing child sexual abuse material; or
+64 (B) contains the personal identifying information of another individual, as defined in Section
+76-6-1101, whether that individual is alive or deceased, and the personal identifying information
+has been used to create false or fraudulent identification documents or financial transaction cards in
+violation of Title 76, Chapter 6, Part 5, Fraud.
+69 (5) "Controlled substance" means the same as that term is defined in Section 58-37-2.
+70 (6) "Court" means a municipal, county, or state court.
+71 (7) "Division of Law Enforcement" means the division within the Department of Natural Resources
+created under Title 79, Chapter 2, Part 7, Division of Law Enforcement.
+73 (8) "Evidence" means the same as that term is defined in Section 77-11c-101.
+74 (9) "Forfeit" means to divest a claimant of an ownership interest in property seized by a peace officer or
+agency.
+76 (10) "Innocent owner" means a claimant who:
+77
+- 3 -
+
+SB0252S02 compared with SB0252S03
+(a) held an ownership interest in property at the time of the commission of an offense subjecting the
+property to seizure, and:
+79 (i) did not have actual knowledge of the offense subjecting the property to seizure; or
+80 (ii) upon learning of the commission of the offense, took reasonable steps to prohibit the use of the
+property in the commission of the offense; or
+82 (b) acquired an ownership interest in the property and had no knowledge that the commission of the
+offense subjecting the property to seizure had occurred or that the property had been seized, and:
+85 (i) acquired the property in a bona fide transaction for value;
+86 (ii) was an individual, including a minor child, who acquired an interest in the property through probate
+or inheritance; or
+88 (iii) was a spouse who acquired an interest in property through dissolution of marriage or by operation
+of law.
+90 (11)
+(a) "Interest holder" means a secured party as defined in Section 70A-9a-102, a party with a right-of-
+offset, a mortgagee, lien creditor, or the beneficiary of a security interest or encumbrance pertaining
+to an interest in property, whose interest would be perfected against a good faith purchaser for value.
+94 (b) "Interest holder" does not mean a person:
+95 (i) who holds property for the benefit of or as an agent or nominee for another person; or
+97 (ii) who is not in substantial compliance with any statute requiring an interest in property to be:
+99 (A) recorded or reflected in public records in order to perfect the interest against a good faith purchaser
+for value; or
+101 (B) held in control by a secured party, as defined in Section 70A-9a-102, in accordance with Section
+70A-9a-314 in order to perfect the interest against a good faith purchaser for value.
+104 (12) "Law enforcement agency" means:
+105 (a) a municipal, county, state institution of higher education, or state police force or department;
+107 (b) a sheriff's office; or
+108 (c) a municipal, county, or state prosecuting authority.
+109 (13) "Legislative body" means:
+110 (a)
+(i) the Legislature, county commission, county council, city commission, city council, or town council
+that has fiscal oversight and budgetary approval authority over an agency; or
+- 4 -
+
+SB0252S02 compared with SB0252S03
+113 (ii) the agency's governing political subdivision; or
+114 (b) the lead governmental entity of a multijurisdictional task force, as designated in a memorandum of
+understanding executed by the agencies participating in the task force.
+117 (14) "Multijurisdictional task force" means a law enforcement task force or other agency comprised of
+individuals who are employed by or acting under the authority of different governmental entities,
+including federal, state, county, or municipal governments, or any combination of federal, state,
+county, or municipal agencies.
+121 (15) "Owner" means an individual or entity, other than an interest holder, that possesses a bona fide
+legal or equitable interest in property.
+123 (16) "Pawn or secondhand business" means the same as that term is defined in Section 13-32a-102.
+125 (17) "Peace officer" means an employee:
+126 (a) of an agency;
+127 (b) whose duties consist primarily of the prevention and detection of violations of laws of this state or a
+political subdivision of this state; and
+129 (c) who is authorized by the agency to seize property.
+130 (18)
+(a) "Portable communication device" means a portable electronic device designed to receive and
+transmit a text message, email, video, voice, or similar communication.
+132 (b) "Portable communication device" includes:
+133 (i) a smart phone;
+134 (ii) a cellular phone that is not a smart phone;
+135 (iii) a tablet; and
+136 (iv) a substantially similar communication device used to initiate or receive communication,
+information, or data.
+138 (c) "Portable communication device" does not include a device used for the purpose of taking protected
+wildlife regulated under Title 23A, Wildlife Resources Act, including a trail camera, unmanned
+aircraft, drone, or a similar device that is capable of recording data.
+142 [(18)] (19)
+(a) "Proceeds" means:
+143 (i) property of any kind that is obtained directly or indirectly as a result of the commission of an
+offense; or
+- 5 -
+
+SB0252S02 compared with SB0252S03
+145 (ii) any property acquired directly or indirectly from, produced through, realized through, or caused
+by an act or omission regarding property under Subsection [(18)(a)(i)] (19)(a)(i).
+148 (b) "Proceeds" includes any property of any kind without reduction for expenses incurred in the
+acquisition, maintenance, or production of that property, or any other purpose regarding property
+under Subsection [(18)(a)(i)] (19)(a)(i).
+151 (c) "Proceeds" is not limited to the net gain or profit realized from the offense that subjects the property
+to seizure.
+153 [(19)] (20)
+(a) "Property" means all property, whether real or personal, tangible or intangible.
+155 (b) "Property" does not include contraband.
+156 [(20)] (21) "Prosecuting attorney" means:
+157 (a) the attorney general and an assistant attorney general;
+158 (b) a district attorney or deputy district attorney;
+159 (c) a county attorney or assistant county attorney; and
+160 (d) an attorney authorized to commence an action on behalf of the state.
+161 [(21)] (22) "Public interest use" means a:
+162 (a) use by a government agency as determined by the legislative body of the agency's jurisdiction; or
+164 (b) donation of the property to a nonprofit charity registered with the state.
+165 [(22)] (23) "Real property" means land, including any building, fixture, improvement, appurtenance,
+structure, or other development that is affixed permanently to land.
+167 [(23)] (24)
+(a) "Seized property" means property seized by a peace officer or agency in accordance with Section
+77-11a-201.
+169 (b) "Seized property" includes property that the agency seeks to forfeit under Chapter 11b, Forfeiture of
+Seized Property.
+171 (25) "Smart phone" means a portable electronic device that combines a cellular phone with a hand-held
+computer, typically offering Internet access, data storage, and text, email, and similar capabilities.
+174 (26) "Tablet" means a portable electronic device that:
+175 (a) is equipped with a mobile operating system, touchscreen display, and rechargeable battery; and
+177 (b) has the ability to support access to a cellular network.
+178 Section 2. Section 77-11a-301 is amended to read:
+- 6 -
+
+SB0252S02 compared with SB0252S03
+179 77-11a-301. Return of seized property to claimant -- Generally -- Noncontraband computer
+or portable communication device.
+181 (1)
+(a) An agency with custody of seized property, or the prosecuting attorney, may return the property to a
+claimant if the agency or the prosecuting attorney:
+183 (i) determines that the agency does not need to retain or preserve the property as evidence under
+Chapter 11c, Retention of Evidence; or
+185 (ii) seeks to return the property to the claimant because the agency or prosecuting attorney
+determines that the claimant is an innocent owner or an interest holder.
+187 (b) An agency with custody of seized property, or the prosecuting attorney, may not return property
+under this Subsection (1) if the property is subject to retention or preservation under Chapter 11c,
+Retention of Evidence.
+190 (2) An agency with custody of the seized property, or the prosecuting attorney, shall return the property
+to a claimant if:
+192 (a) the claimant posts a surety bond or cash with the court in accordance with Section 77-11a-302;
+194 (b) the court orders the return of property to the claimant for hardship purposes under Section
+77-11a-303;
+196 (c) a claimant establishes that the claimant is an innocent owner or an interest holder under Section
+77-11a-304; or
+198 (d) the court orders property retained as evidence to be returned to the claimant under Section
+77-11a-305.
+200 (3)
+(a)
+(i) For a computer or portable communication device determined to be contraband, a court may
+order the reasonable extraction and return of specifically described personal digital data to the
+owner of the computer or portable communication device.
+204 [(b)] (ii) The agency shall determine a reasonable cost to extract the data described in Subsection
+(3)(a)(i).
+206 [(c)] (iii) At the time of the request to extract the data, the owner of the computer or portable
+communication device shall pay the agency the cost to extract the data described in Subsection
+(3)(a)(i).
+- 7 -
+
+SB0252S02 compared with SB0252S03
+209 (b)
+(i) For a computer or portable communication device that is not alleged to be contraband but is alleged
+to contain evidence in the form of digital data contained on the computer or portable communication
+device, the computer or portable communication device may be returned under this section, or the
+owner of the computer or portable communication device may follow the procedures described in
+Section 77-11a-305 to regain possession of the computer or portable communication device.
+216 (ii) The cost of the copying or extraction of data from a computer or portable communication device
+described in Subsection (3)(b)(i) may not be charged to the owner of the computer or portable
+communication device.
+219 (iii) A law enforcement agency or prosecuting agency may not condition the return of a computer or
+portable communication device described in Subsection (3)(b)(i):
+221 (A) on the owner providing the owner's password or otherwise unlocking, accessing, or de-encrypting
+the computer or portable communication device; or
+223 (B) on the owner consenting to a search of the digital contents of the computer or portable
+communication device.
+225 (4) If a natural resources officer for the Division of Law Enforcement seizes a vehicle, the Division of
+Law Enforcement shall return the vehicle to a claimant in accordance with Section 23A-5-201.
+228 (5) If an agency is not required, or is no longer required, to retain or preserve property as evidence
+under Chapter 11c, Retention of Evidence, and the agency seeks to return or dispose of the property,
+the agency shall exercise due diligence in attempting to notify the claimant of the property to advise
+the claimant that the property is to be returned.
+232 (6)
+(a) Before an agency may return seized property to a person claiming ownership of the property, the
+person shall establish that the person:
+234 (i) is the owner of the property; and
+235 (ii) may lawfully possess the property.
+236 (b) The person shall establish ownership under Subsection (6)(a) by providing to the agency:
+238 (i) identifying proof or documentation of ownership of the property; or
+239 (ii) a notarized statement if proof or documentation is not available.
+240 (c) When seized property is returned to the owner, the owner shall sign a receipt listing in detail the
+property that is returned.
+- 8 -
+
+SB0252S02 compared with SB0252S03
+242 (d) The agency shall:
+243 (i) retain a copy of the receipt; and
+244 (ii) provide a copy of the receipt to the owner.
+245 Section 3. Section 77-11a-305 is amended to read:
+246 77-11a-305. Release of seized property to claimant when seized property is retained as
+evidence.
+248 (1)
+(a) A claimant may file a petition with the court for the return of the property that is being retained as
+evidence in accordance with Chapter 11c, Retention of Evidence.
+250 (b) The claimant may file the petition in:
+251 (i) the court in which criminal proceedings have commenced regarding the offense for which the
+property is being retained as evidence; or
+253 (ii) the district court with venue under Section 77-11a-102 if there are no pending criminal proceedings.
+255 (c) A claimant shall serve a copy of the petition on the prosecuting attorney or federal prosecutor and
+the agency with custody of the property.
+257 (2)
+(a) The court shall provide an opportunity for an expedited hearing.
+258 (b) After the opportunity for an expedited hearing, the court may order that the property is:
+260 (i) returned to the claimant if the claimant is the owner as determined by the court;
+261 (ii) if the offense subjecting the property to seizure results in a conviction, applied directly or by
+proceeds of the sale of the property toward restitution, fines, or fees owed by the claimant in an
+amount set by the court;
+264 (iii) converted to a public interest use;
+265 (iv) held for further legal action;
+266 (v) sold at public auction and the proceeds of the sale applied to a public interest use; or
+268 (vi) destroyed.
+269 (3) Before the court can order property be returned to a claimant, the claimant shall establish, by clear
+and convincing evidence, that the claimant:
+271 (a) is the owner of the property; and
+272 (b) may lawfully possess the property.
+273 (4)
+- 9 -
+
+SB0252S02 compared with SB0252S03
+(a) [If ] Subject to the provisions in Subsections (4)(b), (c), and (d), if the court orders the property to
+be returned to the claimant, the agency with custody of the property shall return the property to the
+claimant as expeditiously as possible.
+276 (b) If the property at issue is a computer or a portable communication device that is not alleged to
+be contraband and that the law enforcement agency or prosecuting agency alleges may contain
+evidence in the form of digital information stored on the computer or portable communication
+device, the law enforcement agency or prosecuting agency with possession of the computer or
+portable communication device shall:
+282 (i) make a digital copy, clone, or other reproduction of the digital information stored on the computer or
+portable communication device within:
+284 (A) for a portable communication device, 30 days after the day on which the {claimant files } court
+orders the {petition described in Subsection (1)(a)} return of the portable communication device; or
+286 (B) for a computer, 120 days after the day on which the {claimant files } court orders the return of the
+{petition described in Subsection (1)(a)} computer; and
+288 (ii) allow the claimant to regain possession of the computer or portable communication device if
+ordered by the court on an expedited basis in accordance with Subsection (4)(a).
+291 (c) If the law enforcement agency or prosecuting agency with possession of the computer or portable
+communication device is unable to make a digital copy, clone, or other reproduction of the digital
+information stored on the computer or portable communication device within the deadlines
+described in Subsection (4)(b)(i), or alleges that continued possession of the computer or portable
+communication device itself, as opposed to a copy, clone, or reproduction, is necessary:
+295 (i) the law enforcement agency or prosecuting agency shall {explain to the court why the action has not
+taken place and } provide {an estimate as } to {when the action will be completed; and} the court:
+298 (A) an explanation as to why the digital copy, clone, or other reproduction has not been completed
+and, if applicable, an estimate as to when the digital copy, clone, or other reproduction will be
+completed; or
+301 (B) if applicable, the reasons as to why the law enforcement agency or prosecuting agency contends
+that continued possession of the computer or portable communication device itself is necessary, as
+opposed to a digital copy, clone, or other reproduction; and
+305 (ii) the court shall:
+306
+- 10 -
+
+SB0252S02 compared with SB0252S03
+(A) consider the information described in Subsection (4)(c)(i), including, if applicable, whether the
+law enforcement agency or prosecuting agency has demonstrated that continued possession of the
+computer or portable communication device itself, as opposed to a digital copy, clone, or other
+reproduction, is reasonable under the circumstances of the case; and
+298 {(ii)} (B) {the court shall } retain jurisdiction over the matter , including making any necessary orders,
+until the property has been returned or the matter has otherwise been resolved.
+300 (d) Digital information obtained from a computer or portable communication device under Subsection
+(4)(b)(i) remains subject to warrant requirements and evidentiary procedures.
+316 Section 4. Section 77-11c-101 is amended to read:
+317 77-11c-101. Definitions.
+As used in this chapter:
+306 (1) "Acquitted" means the same as that term is defined in Section 77-11b-101.
+307 (2) "Adjudicated" means that:
+308 (a)
+(i) a judgment of conviction by plea or verdict of an offense has been entered by a court; and
+310 (ii) a sentence has been imposed by the court; or
+311 (b) a judgment has been entered for an adjudication of an offense by a juvenile court under Section
+80-6-701.
+313 (3) "Adjudication" means:
+314 (a) a judgment of conviction by plea or verdict of an offense; or
+315 (b) an adjudication for an offense by a juvenile court under Section 80-6-701.
+316 (4) "Agency" means the same as that term is defined in Section 77-11a-101.
+317 (5) "Appellate court" means the Utah Court of Appeals, the Utah Supreme Court, or the United States
+Supreme Court.
+319 (6)
+(a) "Biological evidence" means an item that contains blood, semen, hair, saliva, epithelial cells,
+latent fingerprint evidence that may contain biological material suitable for DNA testing, or other
+identifiable human biological material that:
+322 (i) is collected as part of an investigation or prosecution of a violent felony offense; and
+324 (ii) may reasonably be used to incriminate or exculpate a person for the violent felony offense.
+326 (b) "Biological evidence" includes:
+- 11 -
+
+SB0252S02 compared with SB0252S03
+327 (i) material that is catalogued separately, including:
+328 (A) on a slide or swab; or
+329 (B) inside a test tube, if the evidentiary sample that previously was inside the test tube has been
+consumed by testing;
+331 (ii) material that is present on other evidence, including clothing, a ligature, bedding, a drinking cup, a
+cigarette, or a weapon, from which a DNA profile may be obtained;
+334 (iii) the contents of a sexual assault kit; and
+335 (iv) for a violent felony offense, material described in this Subsection (6) that is in the custody of an
+evidence collecting or retaining entity on May 4, 2022.
+337 (7) "Claimant" means the same as that term is defined in Section 77-11a-101.
+338 (8) "Computer" means the same as that term is defined in Section 77-11a-101.
+339 (9) "Continuous chain of custody" means:
+340 (a) for a law enforcement agency or a court, that legal standards regarding a continuous chain of
+custody are maintained; and
+342 (b) for an entity that is not a law enforcement agency or a court, that the entity maintains a record in
+accordance with legal standards required of the entity.
+344 (10) "Contraband" means the same as that term is defined in Section 77-11a-101.
+345 (11) "Controlled substance" means the same as that term is defined in Section 58-37-2.
+346 (12) "Court" means a municipal, county, or state court.
+347 (13) "DNA" means deoxyribonucleic acid.
+348 (14) "DNA profile" means a unique identifier of an individual derived from DNA.
+349 (15) "Drug paraphernalia" means the same as that term is defined in Section 58-37a-3.
+350 (16) "Evidence" means property, contraband, or an item or substance that:
+351 (a) is seized or collected as part of an investigation or prosecution of an offense; and
+352 (b) may reasonably be used to incriminate or exculpate an individual for an offense.
+353 (17)
+(a) "Evidence collecting or retaining entity" means an entity within the state that collects, stores, or
+retrieves biological evidence.
+355 (b) "Evidence collecting or retaining entity" includes:
+356 (i) a medical or forensic entity;
+357 (ii) a law enforcement agency;
+- 12 -
+
+SB0252S02 compared with SB0252S03
+358 (iii) a court; and
+359 (iv) an official, employee, or agent of an entity or agency described in this Subsection (17).
+361 [(v)] (c) "Evidence collecting or retaining entity" does not include a collecting facility defined in
+Section 53-10-902.
+363 (18) "Exhibit" means property, contraband, or an item or substance that is admitted into evidence for a
+court proceeding.
+365 (19) "In custody" means an individual who:
+366 (a) is incarcerated, civilly committed, on parole, or on probation; or
+367 (b) is required to register under Title 77, Chapter 41, Sex, Kidnap, and Child Abuse Offender Registry.
+369 (20) "Law enforcement agency" means the same as that term is defined in Section 77-11a-101.
+371 (21) "Medical or forensic entity" means a private or public hospital, medical facility, or other entity that
+secures biological evidence or conducts forensic examinations related to criminal investigations.
+374 (22) "Physical evidence" includes evidence that:
+375 (a) is related to:
+376 (i) an investigation;
+377 (ii) an arrest; or
+378 (iii) a prosecution that resulted in a judgment of conviction; and
+379 (b) is in the actual or constructive possession of a law enforcement agency or a court or an agent of a
+law enforcement agency or a court.
+381 (23) "Portable communication device" means the same as that term is defined in Section 77-11a-101.
+383 [(23)] (24) "Property" means the same as that term is defined in Section 77-11a-101.
+384 [(24)] (25) "Prosecuting attorney" means the same as that term is defined in Section 77-11a-101.
+386 [(25)] (26) "Sexual assault kit" means the same as that term is defined in Section 53-10-902.
+387 [(26)] (27) "Victim" means the same as that term is defined in Section 53-10-902.
+388 [(27)] (28) "Violent felony offense" means the same as the term "violent felony" is defined in Section
+76-3-203.5.
+390 [(28)] (29) "Wildlife" means the same as that term is defined in Section 23A-1-101.
+404 Section 5. Section 77-11c-202 is amended to read:
+405 77-11c-202. Requirements for not retaining evidence of a misdemeanor offense --
+Preservation of sufficient evidence.
+394 (1) An agency is not required to retain evidence of a misdemeanor offense under Section 77-11c-201 if:
+- 13 -
+
+SB0252S02 compared with SB0252S03
+396 (a)
+(i) the agency determines that:
+397 (A) the size, bulk, or physical character of the evidence renders retention impracticable; or
+399 (B) the evidence poses a security or safety problem for the agency;
+400 (ii) the agency preserves sufficient evidence of the property, contraband, item, or substance for use as
+evidence in a prosecution of the offense;
+402 (iii) the agency sends a written request under Subsection 77-11c-203(1) to the prosecuting attorney for
+permission to return or dispose of the evidence; and
+404 (iv) the prosecuting attorney grants the agency's written request in accordance with Section 77-11c-203;
+406 (b) a court orders the agency to return evidence that is property to a claimant under Section 77-11a-305;
+or
+408 (c) the evidence is wildlife or parts of wildlife.
+409 (2) Notwithstanding Subsection (1), the agency may not dispose of evidence of a misdemeanor offense
+that is a sexual assault kit before the day on which the time period described in Section 77-11c-201
+expires if:
+412 (a) the agency sends a notice to the victim as described in Section 53-10-905; and
+413 (b) the victim submits a written request for retention of the evidence within the 180-day period
+described in Section 53-10-905.
+415 (3)
+(a) Subsection (1) does not require an agency to return or dispose of evidence of a misdemeanor
+offense.
+417 (b) Subsection (1)(a) does not apply when the return or disposal of evidence of a misdemeanor offense
+is in compliance with a memorandum of understanding between the agency and the prosecuting
+attorney.
+420 (4) If the evidence described in Subsection (1) is a controlled substance, an agency shall preserve
+sufficient evidence under Subsection (1)(a)(ii) of the controlled substance by:
+422 (a) collecting and preserving a sample of the controlled substance for independent testing and use as
+evidence;
+424 (b) taking a photographic or video record of the controlled substance with identifying case numbers;
+426 (c) maintaining a written report of a chemical analysis of the controlled substance if a chemical analysis
+was performed by the agency; and
+- 14 -
+
+SB0252S02 compared with SB0252S03
+428 (d) if the controlled substance exceeds 10 pounds, retain at least one pound of the controlled substance
+that is randomly selected from the controlled substance.
+430 (5) If the evidence described in Subsection (1) is drug paraphernalia, an agency shall preserve sufficient
+evidence under Subsection (1)(a)(ii) of the drug paraphernalia by:
+432 (a) collecting and preserving a sample of the controlled substance from the drug paraphernalia for
+independent testing and use as evidence;
+434 (b) maintaining a written report of a chemical analysis of the drug paraphernalia if a chemical analysis
+was performed by the agency; and
+436 (c) taking a photographic or video record of the drug paraphernalia with identifying case numbers.
+438 (6) If the evidence described in Subsection (1) is a computer or portable communication device, the
+agency shall preserve sufficient evidence under Subsection (1)(a)(ii) of the computer or portable
+communication device by:
+441 (a) extracting all data from the computer or portable communication device that would be evidence in a
+prosecution of an individual for the offense; and
+443 (b) taking a photographic or video record of the computer or portable communication device with
+identifying case numbers.
+445 (7) For any other type of evidence, the agency shall preserve sufficient evidence under Subsection (1)
+(a)(ii) of the property, contraband, item, or substance by taking a photographic or video record of
+the property, contraband, item, or substance with identifying case numbers.
+462 Section 6. Section 77-11c-302 is amended to read:
+463 77-11c-302. Requirements for not retaining evidence of felony offense -- Preservation of
+sufficient evidence.
+452 (1) An agency is not required to retain evidence of a felony offense under Section 77-11c-301 if:
+454 (a)
+(i) the agency determines that:
+455 (A) the size, bulk, or physical character of the evidence renders retention impracticable or the
+evidence poses a security or safety problem for the agency; and
+458 (B) the evidence no longer has any significant evidentiary value;
+459 (ii) the agency preserves sufficient evidence from the property, contraband, item, or substance for use as
+evidence in a prosecution of the offense; and
+461
+- 15 -
+
+SB0252S02 compared with SB0252S03
+(iii) a prosecuting attorney or a court authorizes the agency to return or dispose of the evidence as
+described in Subsection 77-11c-303;
+463 (b) a court orders the agency to return evidence that is property to a claimant under Section 77-11a-305;
+or
+465 (c) the evidence is wildlife or parts of wildlife.
+466 (2) Notwithstanding Subsection (1), the agency may not dispose of evidence of a felony offense that is
+a sexual assault kit before the day on which the time period described in Section 77-11c-301 expires
+if:
+469 (a) the agency sends a notice to the victim in accordance with Section 53-10-905; and
+470 (b) the victim submits a written request for retention of the evidence within the 180-day period
+described in Section 53-10-905.
+472 (3) Subsection (1) does not require an agency to return or dispose of evidence of a felony offense.
+474 (4) Subsection (1) does not apply to biological evidence of a violent felony offense because an
+agency is required to retain biological evidence of a violent felony offense as described in Part 4,
+Preservation of Biological Evidence for Violent Felony Offenses.
+477 (5) If the evidence described in Subsection (1) is a controlled substance, an agency shall preserve
+sufficient evidence under Subsection (1)(a)(ii) of the controlled substance by:
+479 (a) collecting and preserving a sample of the controlled substance for independent testing and use as
+evidence;
+481 (b) taking a photographic or video record of the controlled substance with identifying case numbers;
+483 (c) maintaining a written report of a chemical analysis of the controlled substance if a chemical analysis
+was performed by the agency;
+485 (d) if the controlled substance exceeds 10 pounds, retaining at least one pound of the controlled
+substance that is randomly selected from the controlled substance; and
+487 (e) for a violent felony offense, collecting and preserving biological evidence from the controlled
+substance as described in Section 77-11c-401.
+489 (6) If the evidence described in Subsection (1) is drug paraphernalia, an agency shall preserve sufficient
+evidence under Subsection (1)(a)(ii) of the drug paraphernalia by:
+491 (a) collecting and preserving a sample of the controlled substance from the drug paraphernalia for
+independent testing and use as evidence;
+493
+- 16 -
+
+SB0252S02 compared with SB0252S03
+(b) maintaining a written report of a chemical analysis of the drug paraphernalia if a chemical analysis
+was performed by the agency;
+495 (c) taking a photographic or video record of the drug paraphernalia with identifying case numbers; and
+497 (d) for a violent felony offense, collecting and preserving biological evidence from the drug
+paraphernalia as described in Section 77-11c-401.
+499 (7) If the evidence described in Subsection (1) is a computer or portable communication device, the
+agency shall preserve sufficient evidence under Subsection (1)(a)(ii) of the computer or portable
+communication device by:
+502 (a) extracting all data from the computer or portable communication device that would be evidence in a
+prosecution of an individual for the offense;
+504 (b) taking a photographic or video record of the computer or portable communication device with
+identifying case numbers; and
+506 (c) for a violent felony offense, collecting and preserving biological evidence from the computer or
+portable communication device as described in Section 77-11c-401.
+508 (8) For any other type of evidence, the agency shall preserve sufficient evidence under Subsection (1)
+(a)(ii) of the property, contraband, item, or substance by:
+510 (a) taking a photographic or video record of the property, contraband, item, or substance with
+identifying case numbers; and
+512 (b) for a violent felony offense, collecting and preserving biological evidence as described in Section
+77-11c-401.
+527 Section 7. Effective date.
+This bill takes effect on May 7, 2025.
+2-27-25 2:33 PM
+- 17 -
