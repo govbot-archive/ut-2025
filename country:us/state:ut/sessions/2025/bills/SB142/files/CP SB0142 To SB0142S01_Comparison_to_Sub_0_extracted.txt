@@ -1,0 +1,322 @@
+Title: 
+Official Title: 
+Source: versions - Comparison to Sub #0
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB0142S01 compared with SB0142
+{Omitted text} shows text that was in SB0142 but was omitted in SB0142S01
+inserted text shows text that was not in SB0142 but was inserted into SB0142S01
+DISCLAIMER: This document is provided to assist you in your comparison of the two bills. Sometimes
+this automated comparison will NOT be completely accurate. Therefore, you need to read the actual bills.
+This automatically generated document could contain inaccuracies caused by: limitations of the compare
+program; bad input data; or other causes.
+1 App Store Accountability Act
+. 2025 GENERAL SESSION
+. STATE OF UTAH
+. Chief Sponsor: Todd Weiler
+. House Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill enacts provisions governing app store operations and creates requirements for age
+6 verification and parental consent.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ defines terms;
+10 ▸ requires app store providers to:
+11 verify user ages;
+●
+12 obtain parental consent for minor accounts;
+●
+13 notify users and parents of significant changes;
+●
+14 share age and consent data with developers; and
+●
+15 protect age verification data;
+●
+16 ▸ prohibits app store providers from:
+17 enforcing contracts against minors without parental consent; and
+●
+18 misrepresenting parental content disclosures;
+●
+SB0142
+
+SB0142 compared with SB0142S01
+19 ▸ requires developers to:
+20 verify age and consent status through app stores; and
+●
+21 notify app stores of significant changes;
+●
+22 ▸ prohibits developers from:
+23 enforcing contracts against minors without verified parental consent; and
+●
+24 misrepresenting parental content disclosures;
+●
+25 ▸ designates violations of certain provisions as deceptive trade practices;
+26 ▸ requires the Division of Consumer Protection to establish standards for age verification methods;
+28 ▸ creates a private right of action for parents of harmed minors;
+29 ▸ provides a safe harbor for compliant developers; and
+30 ▸ includes a severability clause.
+31 Money Appropriated in this Bill:
+32 None
+3334 This bill provides a special effective date.
+36 ENACTS:
+37 13-75-101 (Effective 05/07/25), Utah Code Annotated 1953 (Effective 05/07/25), Utah Code
+Annotated 1953
+38 13-75-201 (Effective 05/06/26), Utah Code Annotated 1953 (Effective 05/06/26), Utah Code
+Annotated 1953
+39 13-75-202 (Effective 05/06/26), Utah Code Annotated 1953 (Effective 05/06/26), Utah Code
+Annotated 1953
+40 13-75-301 (Effective 05/07/25), Utah Code Annotated 1953 (Effective 05/07/25), Utah Code
+Annotated 1953
+41 13-75-401 (Effective 05/06/26), Utah Code Annotated 1953 (Effective 05/06/26), Utah Code
+Annotated 1953
+42 13-75-402 (Effective 05/07/25), Utah Code Annotated 1953 (Effective 05/07/25), Utah Code
+Annotated 1953
+43 13-75-403 (Effective 05/07/25), Utah Code Annotated 1953 (Effective 05/07/25), Utah Code
+Annotated 1953
+44 13-75-404 (Effective 05/07/25), Utah Code Annotated 1953 (Effective 05/07/25), Utah Code
+Annotated 1953
+- 2 -
+
+SB0142 compared with SB0142S01
+45
+46 Be it enacted by the Legislature of the state of Utah:
+47 Section 1. Section 1 is enacted to read:
+48
+CHAPTER 75. APP STORE ACCOUNTABILITY ACT
+49
+Part 1. General Provisions
+50 13-75-101. Definitions.
+As used in this chapter:
+52 (1) "Age category" means one of the following categories of individuals based on age:
+53 {(a)}{(2)} (a) "child" which means an individual who is under 13 years old;
+54 {(b)}{(c)} (b) "younger teenager" which means an individual who is at least 13 years old and under 16
+years old;
+56 (c) "older teenager" which means an individual who is at least 16 years old and under 18 years old; or
+58 (d) "adult" which means an individual who is at least 18 years old.
+59 (2) "Age category data" means information about a user's age category that is:
+60 (a) collected by an app store provider; and
+61 (b) shared with a developer.
+62 (3) "Age rating" means a classification that provides an assessment of the suitability of an app's content
+for different age groups.
+64 (4) "App" means a software application or electronic service that a user may run or direct on a mobile
+device.
+66 (5) "App store" means a publicly available website, software application, or electronic service that
+{distributes } allows users to download apps from third-party developers {to users} .
+68 (6) "App store provider" means a person that owns, operates, or controls an app store that {distributes
+apps to } allows users in the stateto download apps.
+70 (7) "Content description" means a description of the specific content elements that informed an app's
+age rating.
+72 (8) "Developer" means a person that owns or controls an app made available through an app store in the
+state.
+74 (9) "Division" means the Division of Consumer Protection, established in Section 13-2-1.
+75
+- 3 -
+
+SB0142 compared with SB0142S01
+(10) "Knowingly" means to act with actual knowledge or to act with knowledge fairly inferred based on
+objective circumstances.
+77 (11) "Minor" means an individual under 18 years old.
+78 (12) "Minor account" means an account with an app store provider that:
+79 (a) is established by an individual who the app store provider has determined is under 18 years old
+through the app store provider's age verification methods; and
+81 (b) requires affiliation with a parent account.
+82 (13) "Mobile device" means a portable computing device that:
+83 (a) provides cellular or wireless connectivity;
+84 (b) is capable of connecting to the Internet;
+85 (c) runs a mobile operating system; and
+86 (d) is capable of running apps through the mobile operating system.
+87 (14) "Mobile operating system" means software that:
+88 (a) manages mobile device hardware resources;
+89 (b) provides common services for mobile device programs;
+90 (c) controls memory allocation; and
+91 (d) provides interfaces for applications to access device functionality.
+92 (15) "Parent" means, with respect to a minor, any of the following individuals who have legal authority
+to make decisions on behalf of the minor:
+94 (a) an individual with a parent-child relationship under Section 78B-15-201;
+95 (b) a legal guardian; or
+96 (c) an individual with legal custody.
+97 (16) "Parent account" means an account with an app store provider that:
+98 (a) is verified to be established by an individual who the app store provider has determined is at least 18
+years old through the app store provider's age verification methods; and
+101 (b) may be affiliated with one or more minor accounts.
+102 (17) "Parental consent disclosure" means the following information that an app store provider is
+required to provide to a parent before obtaining parental consent:
+104 (a) if the app store provider has an age rating for the app or in-app purchase, the app's or in-app
+purchase's age rating;
+106
+- 4 -
+
+SB0142 compared with SB0142S01
+(b) if the app store provider has a content description for the app or in-app purchase, the app's or in-app
+purchase's content description;
+108 (c) a description of:
+109 (i) the personal data collected by the app from a user; and
+110 (ii) the personal data shared by the app with a third party; and
+111 (d) if personal data is collected by the app, the methods implemented by the developer to protect the
+personal data.
+113 (18) "Significant change" means a modification to an app's terms of service or privacy policy that:
+115 (a) changes the categories of data collected, stored, or shared;
+116 (b) alters the app's age rating or content descriptions;
+117 (c) adds new monetization features, including:
+118 (i) in-app purchases; or
+119 (ii) advertisements; or
+120 (d) materially changes the app's:
+121 (i) functionality; or
+122 (ii) user experience.
+123 (19) "Verifiable parental consent" means authorization that:
+124 (a) is provided by an individual who the app store provider has verified is an adult;
+125 (b) is given after the app store provider has clearly and conspicuously provided the parental consent
+disclosure to the individual; and
+127 (c) requires the parent to make an affirmative choice to:
+128 (i) grant consent; or
+129 (ii) decline consent.
+130 Section 2. Section 2 is enacted to read:
+131
+Part 2. App Store and Developer Requirements
+132 13-75-201. App store requirements.
+133 (1) An app store provider shall:
+134 (a) at the time an individual who is located in the state creates an account with the app store provider:
+136 (i) request age information from the individual; and
+137 (ii) verify the individual's age using:
+137
+- 5 -
+
+SB0142 compared with SB0142S01
+{(ii)} (A) {verify the individual's age using } commercially available methods that are reasonably
+designed to ensure accuracy;or
+140 (B) an age verification method or process that complies with rules made by the division under Section
+13-75-301;
+139 (b) if the age verification method or process described in Subsection (1)(a) determines the individual is
+a minor:
+141 (i) require the account to be affiliated with a parent account; and
+142 (ii) obtain verifiable parental consent from the holder of the affiliated parent account before allowing
+the minor to:
+144 (A) download an app;
+145 (B) purchase an app; or
+146 (C) make an in-app purchase;
+147 (c) after receiving notice of a significant change from a developer:
+148 (i) notify the user of the significant change; and
+149 (ii) for a minor account:
+150 (A) notify the holder of the affiliated parent account; and
+151 (B) obtain renewed verifiable parental consent;
+152 (d) provide developers real-time access to:
+153 (i) age category data for each user located in the state; and
+154 (ii) the status of verified parental consent for each minor located in the state;
+155 (e) protect personal age verification data by:
+156 (i) limiting collection and processing to data necessary for:
+157 (A) verifying a user's age;
+158 (B) obtaining parental consent; or
+159 (C) maintaining compliance records; and
+160 (ii) transmitting personal age verification data using industry-standard encryption protocols that ensure:
+162 (A) data integrity; and
+163 (B) data confidentiality.
+164 (2) An app store provider may not:
+165 (a) enforce a contract or terms of service against a minor unless the app store provider has obtained
+verifiable parental consent;
+- 6 -
+
+SB0142 compared with SB0142S01
+167 (b) knowingly misrepresent the information in the parental {content } consent disclosure; or
+168 (c) share personal age verification data except:
+169 (i) between an app store provider and a developer as required by this chapter; or
+170 (ii) as required by law.
+174 Section 3. Section 3 is enacted to read:
+175 13-75-202. Developer requirements.
+173 (1) A developer shall:
+174 (a) verify through the app store's data sharing methods:
+175 (i) the age category of users located in the state; and
+176 (ii) for a minor account, whether verifiable parental consent has been obtained;
+177 (b) notify app store providers of a significant change to the app; and
+178 (c) use age category data received from an app store only to {enforce any developer implemented age-
+related restrictions.} :
+182 (i) enforce age-related restrictions and protections;
+183 (ii) ensure compliance with applicable laws and regulations; or
+184 (iii) implement safety-related features or defaults.
+180 (2) A developer may not:
+181 (a) enforce a contract or terms of service against a minor unless the developer has verified through the
+app store provider that verifiable parental consent has been obtained;
+184 (b) knowingly misrepresent any information in the parental consent disclosure; or
+185 (c) share age category data with any person.
+191 Section 4. Section 4 is enacted to read:
+187
+Part 3. Division Rulemaking
+193 13-75-301. Division rulemaking.
+In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, the
+division shall make rules establishing {standards for what constitutes a commercially } processes
+and means by which an app store provider
+{reasonable method for age verification under } may verify whether an account holder is a minor
+in accordance with Subsection 13-75-201(1)(a)(ii).
+198 Section 5. Section 5 is enacted to read:
+193
+- 7 -
+
+SB0142 compared with SB0142S01
+Part 4. Enforcement and Safe Harbor
+200 13-75-401. Enforcement.
+195 (1) A violation of Subsection 13-75-201(2)(b) or Subsection 13-75-202(2)(b) constitutes a deceptive
+trade practice under Section 13-11a-3.
+197 (2)
+. (a) The parent of a minor who has been harmed by a violation of Subsection {13-75-201(2)(b) }
+13-75-201(2) may bring a civil action against an app store provider.
+199 (b) The parent of a minor who has been harmed by a violation of Subsection {13-75-202(2)(b) }
+13-75-202(2) may bring a civil action against a developer.
+201 (3) In an action described in Subsection (2), the court shall award a prevailing parent:
+202 (a) the greater of:
+203 (i) actual damages; or
+204 (ii) $1,000 for each violation;
+205 (b) reasonable attorney fees; and
+206 (c) litigation costs.
+213 Section 6. Section 6 is enacted to read:
+214 13-75-402. Safe harbor.
+A developer is not liable for a violation of this chapter if the developer demonstrates that the
+developer:
+{the developer:}
+211 {(1)} (a) relied in good faith on:
+212 {(a)} (i) personal age verification data provided by an app store provider; and
+213 {(b)} (ii) notification from an app store provider that verifiable parental consent was obtained; and
+215 {(2)} (b) complied with the requirements described in Section 13-75-202.
+222 (2) Notwithstanding Subsection (1), the safe harbor described in this section:
+223 (a) applies only to actions brought under this chapter; and
+224 (b) does not limit a developer or app store provider's liability under any other applicable law.
+226 Section 7. Section 7 is enacted to read:
+227 13-75-403. Severability.
+218
+- 8 -
+
+SB0142 compared with SB0142S01
+(1) If any provision of this chapter or the application of any provision to any person or circumstance is
+held invalid by a final decision of a court of competent jurisdiction, the remainder of this chapter
+shall be given effect without the invalid provision or application.
+222 (2) The provisions of this chapter are severable.
+233 Section 8. Section 8 is enacted to read:
+234 13-75-404. Application and limitations.
+Nothing in this chapter shall be construed to:
+226 (1) prevent an app store provider from taking reasonable measures to:
+227 (a) block, detect, or prevent distribution to minors of:
+228 (i) unlawful material;
+229 (ii) obscene material; or
+230 (iii) other harmful material;
+231 (b) block or filter spam;
+232 (c) prevent criminal activity; or
+233 (d) protect app store or app security;
+234 (2) require an app store provider to disclose user information to a developer beyond:
+235 (a) age category; or
+236 (b) verification of parental consent status; or
+237 (3) allow an app store provider to implement measures required by this chapter in a manner that is:
+239 (a) arbitrary;
+240 (b) capricious;
+241 (c) anticompetitive; or
+242 (d) unlawful.
+253 Section 9. Effective date.
+244 (1) Except as provided in Subsection (2), this bill takes effect May 7, 2025.
+245 (2) The actions affecting the following sections take effect on May 6, 2026:
+246 (a) Section 13-75-201 (Effective 05/06/26);
+247 (b) Section 13-75-202 (Effective 05/06/26); and
+248 (c) Section 13-75-401 (Effective 05/06/26).
+1-28-25 1:28 PM
+- 9 -
