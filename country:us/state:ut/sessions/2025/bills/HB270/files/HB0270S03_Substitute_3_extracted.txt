@@ -1,0 +1,2626 @@
+Title: 
+Official Title: 
+Source: versions - Substitute #3
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+03-04 18:08 3rd Sub. (Cherry) H.B. 270
+Trevor Lee proposes the following substitute bill:
+1 Voter Registration Records Amendments
+2025 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Trevor Lee
+Senate Sponsor: John D. Johnson
+2
+3 LONG TITLE
+4 General Description:
+5 This bill amends provisions relating to voter registration records.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ defines terms;
+9 ▸ modifies and recodifies provisions relating to:
+10 the information in a voter registration record that is available to a person based on the
+●
+11 capacity in which the person requests the information; and
+12 the requirements to obtain additional privacy protection for a voter registration record;
+●
+13 ▸ provides that a voter's voter registration record that, before May 7, 2025, was classified as
+14 private without requiring a reason for the classification will be reclassified as a public
+15 voter registration record, unless the voter takes certain action to obtain additional
+16 protection for the voter's voter registration record;
+17 ▸ requires an election officer to notify a voter whose voter registration is subject to
+18 reclassification as described in the preceding paragraph in order to give the voter an
+19 opportunity to apply for additional protection for the voter's voter registration record;
+20 ▸ requires the assignment of new voter identification numbers;
+21 ▸ modifies the voter registration form to reflect the changes made in this bill and to give a
+22 voter the option of opting into receiving electronic communications from a political
+23 party with which the voter affiliates;
+24 ▸ establishes a voter registration subscription service for a state political party and provides
+25 the ability for a state political party to verify membership in the party;
+26 ▸ provides for release to a political party of information relating to the number of at-risk
+27 voters in the state and in individual state House of Representatives districts;
+28 ▸ establishes additional requirements to ensure the removal of deceased individuals from
+3rd
+Sub.
+H.B.
+270
+
+3rd Sub. (Cherry) H.B. 270 03-04 18:08
+29 voter registration records;
+30 ▸ modifies penalties that may be imposed in relation to the unlawful disclosure of a voter
+31 registration record;
+32 ▸ makes technical and conforming changes; and
+33 ▸ coordinates this bill with S.B. 191, Protective Orders Amendments, to, by reference,
+34 adopt a definition added in S.B. 191.
+35 Money Appropriated in this Bill:
+36 None
+37 Other Special Clauses:
+38 This bill provides a coordination clause.
+39 Utah Code Sections Affected:
+40 AMENDS:
+41 20A-1-102, as last amended by Laws of Utah 2024, Chapter 438
+42 20A-2-104, as last amended by Laws of Utah 2023, Chapters 327, 406
+43 20A-2-108, as last amended by Laws of Utah 2023, Chapter 406
+44 20A-2-204, as last amended by Laws of Utah 2023, Chapter 237
+45 20A-2-504, as renumbered and amended by Laws of Utah 2023, Chapter 297
+46 20A-2-505, as last amended by Laws of Utah 2023, Chapters 327, 406 and renumbered
+47 and amended by Laws of Utah 2023, Chapter 297
+48 20A-3a-401, as last amended by Laws of Utah 2024, Chapter 477
+49 20A-5-410, as last amended by Laws of Utah 2022, Chapter 248
+50 20A-6-105, as last amended by Laws of Utah 2023, Chapter 406
+51 63G-2-301, as last amended by Laws of Utah 2020, Chapters 255, 399
+52 63G-2-302, as last amended by Laws of Utah 2024, Chapter 234
+53 63G-2-303, as last amended by Laws of Utah 2024, Chapter 465
+54 ENACTS:
+55 20A-2-601, Utah Code Annotated 1953
+56 20A-2-602, Utah Code Annotated 1953
+57 20A-2-603, Utah Code Annotated 1953
+58 20A-2-604, Utah Code Annotated 1953
+59 20A-2-605, Utah Code Annotated 1953
+60 20A-2-606, Utah Code Annotated 1953
+61 20A-2-607, Utah Code Annotated 1953
+62 20A-2-608, Utah Code Annotated 1953
+- 2 -
+
+03-04 18:08 3rd Sub. (Cherry) H.B. 270
+63 Utah Code Sections affected by Coordination Clause:
+64
+65 Be it enacted by the Legislature of the state of Utah:
+66 Section 1. Section 20A-1-102 is amended to read:
+67 20A-1-102 . Definitions.
+68 As used in this title:
+69 (1) "Active voter" means a registered voter who has not been classified as an inactive voter
+70 by the county clerk.
+71 (2) "Automatic tabulating equipment" means apparatus that automatically examines and
+72 counts votes recorded on ballots and tabulates the results.
+73 (3)(a) "Ballot" means the storage medium, including a paper, mechanical, or electronic
+74 storage medium, that records an individual voter's vote.
+75 (b) "Ballot" does not include a record to tally multiple votes.
+76 (4) "Ballot proposition" means a question, issue, or proposal that is submitted to voters on
+77 the ballot for their approval or rejection including:
+78 (a) an opinion question specifically authorized by the Legislature;
+79 (b) a constitutional amendment;
+80 (c) an initiative;
+81 (d) a referendum;
+82 (e) a bond proposition;
+83 (f) a judicial retention question;
+84 (g) an incorporation of a city or town; or
+85 (h) any other ballot question specifically authorized by the Legislature.
+86 (5) "Bind," "binding," or "bound" means securing more than one piece of paper together
+87 using staples or another means in at least three places across the top of the paper in the
+88 blank space reserved for securing the paper.
+89 (6) "Board of canvassers" means the entities established by Sections 20A-4-301 and
+90 20A-4-306 to canvass election returns.
+91 (7) "Bond election" means an election held for the purpose of approving or rejecting the
+92 proposed issuance of bonds by a government entity.
+93 (8) "Business reply mail envelope" means an envelope that may be mailed free of charge by
+94 the sender.
+95 (9) "Canvass" means the review of election returns and the official declaration of election
+96 results by the board of canvassers.
+- 3 -
+
+3rd Sub. (Cherry) H.B. 270 03-04 18:08
+97 (10) "Canvassing judge" means a poll worker designated to assist in counting ballots at the
+98 canvass.
+99 (11) "Contracting election officer" means an election officer who enters into a contract or
+100 interlocal agreement with a provider election officer.
+101 (12) "Convention" means the political party convention at which party officers and
+102 delegates are selected.
+103 (13) "Counting center" means one or more locations selected by the election officer in
+104 charge of the election for the automatic counting of ballots.
+105 (14) "Counting judge" means a poll worker designated to count the ballots during election
+106 day.
+107 (15) "Counting room" means a suitable and convenient private place or room for use by the
+108 poll workers and counting judges to count ballots.
+109 (16) "County officers" means those county officers that are required by law to be elected.
+110 (17) "Date of the election" or "election day" or "day of the election":
+111 (a) means the day that is specified in the calendar year as the day that the election
+112 occurs; and
+113 (b) does not include:
+114 (i) deadlines established for voting by mail, military-overseas voting, or emergency
+115 voting; or
+116 (ii) any early voting or early voting period as provided under Chapter 3a, Part 6,
+117 Early Voting.
+118 (18) "Elected official" means:
+119 (a) a person elected to an office under Section 20A-1-303 or Chapter 4, Part 6,
+120 Municipal Alternate Voting Methods Pilot Project;
+121 (b) a person who is considered to be elected to a municipal office in accordance with
+122 Subsection 20A-1-206(1)(c)(ii); or
+123 (c) a person who is considered to be elected to a special district office in accordance
+124 with Subsection 20A-1-206(3)(b)(ii).
+125 (19) "Election" means a regular general election, a municipal general election, a statewide
+126 special election, a local special election, a regular primary election, a municipal primary
+127 election, and a special district election.
+128 (20) "Election Assistance Commission" means the commission established by the Help
+129 America Vote Act of 2002, Pub. L. No. 107-252.
+130 (21) "Election cycle" means the period beginning on the first day persons are eligible to file
+- 4 -
+
+03-04 18:08 3rd Sub. (Cherry) H.B. 270
+131 declarations of candidacy and ending when the canvass is completed.
+132 (22) "Election judge" means a poll worker that is assigned to:
+133 (a) preside over other poll workers at a polling place;
+134 (b) act as the presiding election judge; or
+135 (c) serve as a canvassing judge, counting judge, or receiving judge.
+136 (23) "Election officer" means:
+137 (a) the lieutenant governor, for all statewide ballots and elections;
+138 (b) the county clerk for:
+139 (i) a county ballot and election; and
+140 (ii) a ballot and election as a provider election officer as provided in Section
+141 20A-5-400.1 or 20A-5-400.5;
+142 (c) the municipal clerk for:
+143 (i) a municipal ballot and election; and
+144 (ii) a ballot and election as a provider election officer as provided in Section
+145 20A-5-400.1 or 20A-5-400.5;
+146 (d) the special district clerk or chief executive officer for:
+147 (i) a special district ballot and election; and
+148 (ii) a ballot and election as a provider election officer as provided in Section
+149 20A-5-400.1 or 20A-5-400.5; or
+150 (e) the business administrator or superintendent of a school district for:
+151 (i) a school district ballot and election; and
+152 (ii) a ballot and election as a provider election officer as provided in Section
+153 20A-5-400.1 or 20A-5-400.5.
+154 (24) "Election official" means any election officer, election judge, or poll worker.
+155 (25) "Election results" means:
+156 (a) for an election other than a bond election, the count of votes cast in the election and
+157 the election returns requested by the board of canvassers; or
+158 (b) for bond elections, the count of those votes cast for and against the bond proposition
+159 plus any or all of the election returns that the board of canvassers may request.
+160 (26) "Election returns" includes:
+161 (a) the pollbook, the military and overseas absentee voter registration and voting
+162 certificates, one of the tally sheets, any unprocessed ballots, all counted ballots, all
+163 excess ballots, all unused ballots, all spoiled ballots, the ballot disposition form, and
+164 the total votes cast form; and
+- 5 -
+
+3rd Sub. (Cherry) H.B. 270 03-04 18:08
+165 (b) the record, described in Subsection 20A-3a-401(8)(c), of voters contacted to cure a
+166 ballot.
+167 (27) "Electronic signature" means an electronic sound, symbol, or process attached to or
+168 logically associated with a record and executed or adopted by a person with the intent to
+169 sign the record.
+170 (28) "Inactive voter" means a registered voter who is listed as inactive by a county clerk
+171 under Subsection 20A-2-505(4)(c)(i) or (ii).
+172 (29) "Judicial office" means the office filled by any judicial officer.
+173 (30) "Judicial officer" means any justice or judge of a court of record or any county court
+174 judge.
+175 (31) "Local election" means a regular county election, a regular municipal election, a
+176 municipal primary election, a local special election, a special district election, and a
+177 bond election.
+178 (32) "Local political subdivision" means a county, a municipality, a special district, or a
+179 local school district.
+180 (33) "Local special election" means a special election called by the governing body of a
+181 local political subdivision in which all registered voters of the local political subdivision
+182 may vote.
+183 (34) "Manual ballot" means a paper document produced by an election officer on which an
+184 individual records an individual's vote by directly placing a mark on the paper document
+185 using a pen or other marking instrument.
+186 (35) "Mechanical ballot" means a record, including a paper record, electronic record, or
+187 mechanical record, that:
+188 (a) is created via electronic or mechanical means; and
+189 (b) records an individual voter's vote cast via a method other than an individual directly
+190 placing a mark, using a pen or other marking instrument, to record an individual
+191 voter's vote.
+192 (36) "Municipal executive" means:
+193 (a) the mayor in the council-mayor form of government defined in Section 10-3b-102; or
+194 (b) the mayor in the council-manager form of government defined in Subsection
+195 10-3b-103(6).
+196 (37) "Municipal general election" means the election held in municipalities and, as
+197 applicable, special districts on the first Tuesday after the first Monday in November of
+198 each odd-numbered year for the purposes established in Section 20A-1-202.
+- 6 -
+
+03-04 18:08 3rd Sub. (Cherry) H.B. 270
+199 (38) "Municipal legislative body" means the council of the city or town in any form of
+200 municipal government.
+201 (39) "Municipal office" means an elective office in a municipality.
+202 (40) "Municipal officers" means those municipal officers that are required by law to be
+203 elected.
+204 (41) "Municipal primary election" means an election held to nominate candidates for
+205 municipal office.
+206 (42) "Municipality" means a city or town.
+207 (43) "Official ballot" means the ballots distributed by the election officer for voters to
+208 record their votes.
+209 (44) "Official endorsement" means the information on the ballot that identifies:
+210 (a) the ballot as an official ballot;
+211 (b) the date of the election; and
+212 (c)(i) for a ballot prepared by an election officer other than a county clerk, the
+213 facsimile signature required by Subsection 20A-6-401(1)(a)(iii); or
+214 (ii) for a ballot prepared by a county clerk, the words required by Subsection
+215 20A-6-301(1)(b)(iii).
+216 (45) "Official register" means the official record furnished to election officials by the
+217 election officer that contains the information required by Section 20A-5-401.
+218 (46) "Political party" means an organization of registered voters that has qualified to
+219 participate in an election by meeting the requirements of Chapter 8, Political Party
+220 Formation and Procedures.
+221 (47)(a) "Poll worker" means a person assigned by an election official to assist with an
+222 election, voting, or counting votes.
+223 (b) "Poll worker" includes election judges.
+224 (c) "Poll worker" does not include a watcher.
+225 (48) "Pollbook" means a record of the names of voters in the order that they appear to cast
+226 votes.
+227 (49) "Polling place" means a building where voting is conducted.
+228 (50) "Position" means a square, circle, rectangle, or other geometric shape on a ballot in
+229 which the voter marks the voter's choice.
+230 (51) "Presidential Primary Election" means the election established in Chapter 9, Part 8,
+231 Presidential Primary Election.
+232 (52) "Primary convention" means the political party conventions held during the year of the
+- 7 -
+
+3rd Sub. (Cherry) H.B. 270 03-04 18:08
+233 regular general election.
+234 (53) "Protective counter" means a separate counter, which cannot be reset, that:
+235 (a) is built into a voting machine; and
+236 (b) records the total number of movements of the operating lever.
+237 (54) "Provider election officer" means an election officer who enters into a contract or
+238 interlocal agreement with a contracting election officer to conduct an election for the
+239 contracting election officer's local political subdivision in accordance with Section
+240 20A-5-400.1.
+241 (55) "Provisional ballot" means a ballot voted provisionally by a person:
+242 (a) whose name is not listed on the official register at the polling place;
+243 (b) whose legal right to vote is challenged as provided in this title; or
+244 (c) whose identity was not sufficiently established by a poll worker.
+245 (56) "Provisional ballot envelope" means an envelope printed in the form required by
+246 Section 20A-6-105 that is used to identify provisional ballots and to provide information
+247 to verify a person's legal right to vote.
+248 (57)(a) "Public figure" means an individual who, due to the individual being considered
+249 for, holding, or having held a position of prominence in a public or private capacity,
+250 or due to the individual's celebrity status, has an increased risk to the individual's
+251 safety.
+252 (b) "Public figure" does not include an individual:
+253 (i) elected to public office, unless, in relation to the individual's service in public
+254 office, the individual has received threats of harm to a person or property; or
+255 (ii) appointed to fill a vacancy in an elected public office, unless, in relation to the
+256 individual's service in public office, the individual has received threats of harm to
+257 a person or property.
+258 (58) "Qualify" or "qualified" means to take the oath of office and begin performing the
+259 duties of the position for which the individual was elected.
+260 (59) "Receiving judge" means the poll worker that checks the voter's name in the official
+261 register at a polling place and provides the voter with a ballot.
+262 (60) "Registration form" means a form by which an individual may register to vote under
+263 this title.
+264 (61) "Regular ballot" means a ballot that is not a provisional ballot.
+265 (62) "Regular general election" means the election held throughout the state on the first
+266 Tuesday after the first Monday in November of each even-numbered year for the
+- 8 -
+
+03-04 18:08 3rd Sub. (Cherry) H.B. 270
+267 purposes established in Section 20A-1-201.
+268 (63) "Regular primary election" means the election, held on the date specified in Section
+269 20A-1-201.5, to nominate candidates of political parties and candidates for nonpartisan
+270 local school board positions to advance to the regular general election.
+271 (64) "Resident" means a person who resides within a specific voting precinct in Utah.
+272 (65) "Return envelope" means the envelope, described in Subsection 20A-3a-202(4),
+273 provided to a voter with a manual ballot:
+274 (a) into which the voter places the manual ballot after the voter has voted the manual
+275 ballot in order to preserve the secrecy of the voter's vote; and
+276 (b) that includes the voter affidavit and a place for the voter's signature.
+277 (66) "Sample ballot" means a mock ballot similar in form to the official ballot, published as
+278 provided in Section 20A-5-405.
+279 (67) "Special district" means a local government entity under Title 17B, Limited Purpose
+280 Local Government Entities - Special Districts, and includes a special service district
+281 under Title 17D, Chapter 1, Special Service District Act.
+282 (68) "Special district officers" means those special district board members who are required
+283 by law to be elected.
+284 (69) "Special election" means an election held as authorized by Section 20A-1-203.
+285 (70) "Spoiled ballot" means each ballot that:
+286 (a) is spoiled by the voter;
+287 (b) is unable to be voted because it was spoiled by the printer or a poll worker; or
+288 (c) lacks the official endorsement.
+289 (71) "Statewide special election" means a special election called by the governor or the
+290 Legislature in which all registered voters in Utah may vote.
+291 (72) "Tabulation system" means a device or system designed for the sole purpose of
+292 tabulating votes cast by voters at an election.
+293 (73) "Ticket" means a list of:
+294 (a) political parties;
+295 (b) candidates for an office; or
+296 (c) ballot propositions.
+297 (74) "Transfer case" means the sealed box used to transport voted ballots to the counting
+298 center.
+299 (75) "Vacancy" means:
+300 (a) except as provided in Subsection (75)(b), the absence of an individual to serve in a
+- 9 -
+
+3rd Sub. (Cherry) H.B. 270 03-04 18:08
+301 position created by state constitution or state statute, whether that absence occurs
+302 because of death, disability, disqualification, resignation, or other cause ; or
+303 (b) in relation to a candidate for a position created by state constitution or state statute,
+304 the removal of a candidate due to the candidate's death, resignation, or
+305 disqualification.
+306 (76) "Valid voter identification" means:
+307 (a) a form of identification that bears the name and photograph of the voter which may
+308 include:
+309 (i) a currently valid Utah driver license;
+310 (ii) a currently valid identification card that is issued by:
+311 (A) the state; or
+312 (B) a branch, department, or agency of the United States;
+313 (iii) a currently valid Utah permit to carry a concealed weapon;
+314 (iv) a currently valid United States passport; or
+315 (v) a currently valid United States military identification card;
+316 (b) one of the following identification cards, whether or not the card includes a
+317 photograph of the voter:
+318 (i) a valid tribal identification card;
+319 (ii) a Bureau of Indian Affairs card; or
+320 (iii) a tribal treaty card; or
+321 (c) two forms of identification not listed under Subsection (76)(a) or (b) but that bear the
+322 name of the voter and provide evidence that the voter resides in the voting precinct,
+323 which may include:
+324 (i) a current utility bill or a legible copy thereof, dated within the 90 days before the
+325 election;
+326 (ii) a bank or other financial account statement, or a legible copy thereof;
+327 (iii) a certified birth certificate;
+328 (iv) a valid social security card;
+329 (v) a check issued by the state or the federal government or a legible copy thereof;
+330 (vi) a paycheck from the voter's employer, or a legible copy thereof;
+331 (vii) a currently valid Utah hunting or fishing license;
+332 (viii) certified naturalization documentation;
+333 (ix) a currently valid license issued by an authorized agency of the United States;
+334 (x) a certified copy of court records showing the voter's adoption or name change;
+- 10 -
+
+03-04 18:08 3rd Sub. (Cherry) H.B. 270
+335 (xi) a valid Medicaid card, Medicare card, or Electronic Benefits Transfer Card;
+336 (xii) a currently valid identification card issued by:
+337 (A) a local government within the state;
+338 (B) an employer for an employee; or
+339 (C) a college, university, technical school, or professional school located within
+340 the state; or
+341 (xiii) a current Utah vehicle registration.
+342 (77) "Valid write-in candidate" means a candidate who has qualified as a write-in candidate
+343 by following the procedures and requirements of this title.
+344 (78) "Vote by mail" means to vote, using a manual ballot that is mailed to the voter, by:
+345 (a) mailing the ballot to the location designated in the mailing; or
+346 (b) depositing the ballot in a ballot drop box designated by the election officer.
+347 (79) "Voter" means an individual who:
+348 (a) meets the requirements for voting in an election;
+349 (b) meets the requirements of election registration;
+350 (c) is registered to vote; and
+351 (d) is listed in the official register book.
+352 (80) "Voter registration deadline" means the registration deadline provided in Section
+353 20A-2-102.5.
+354 (81) "Voting area" means the area within six feet of the voting booths, voting machines,
+355 and ballot box.
+356 (82) "Voting booth" means:
+357 (a) the space or compartment within a polling place that is provided for the preparation
+358 of ballots, including the voting enclosure or curtain; or
+359 (b) a voting device that is free standing.
+360 (83) "Voting device" means any device provided by an election officer for a voter to vote a
+361 mechanical ballot.
+362 (84) "Voting precinct" means the smallest geographical voting unit, established under
+363 Chapter 5, Part 3, Duties of the County and Municipal Legislative Bodies.
+364 (85) "Watcher" means an individual who complies with the requirements described in
+365 Section 20A-3a-801 to become a watcher for an election.
+366 (86) "Write-in ballot" means a ballot containing any write-in votes.
+367 (87) "Write-in vote" means a vote cast for an individual, whose name is not printed on the
+368 ballot, in accordance with the procedures established in this title.
+- 11 -
+
+3rd Sub. (Cherry) H.B. 270 03-04 18:08
+369 Section 2. Section 20A-2-104 is amended to read:
+370 20A-2-104 . Voter registration form.
+371 [(1) As used in this section:]
+372 [(a) "Candidate for public office" means an individual:]
+373 [(i) who files a declaration of candidacy for a public office;]
+374 [(ii) who files a notice of intent to gather signatures under Section 20A-9-408; or]
+375 [(iii) employed by, under contract with, or a volunteer of, an individual described in
+376 Subsection (1)(a)(i) or (ii) for political campaign purposes.]
+377 [(b) "Dating violence" means the same as that term is defined in Section 78B-7-402 and
+378 the federal Violence Against Women Act of 1994, as amended.]
+379 [(c) "Domestic violence" means the same as that term is defined in Section 77-36-1 and
+380 the federal Violence Against Women Act of 1994, as amended.]
+381 [(d) "Hash Code" means a code generated by applying an algorithm to a set of data to
+382 produce a code that:]
+383 [(i) uniquely represents the set of data;]
+384 [(ii) is always the same if the same algorithm is applied to the same set of data; and]
+385 [(iii) cannot be reversed to reveal the data applied to the algorithm.]
+386 [(e) "Protected individual" means an individual:]
+387 [(i) who submits a withholding request form with the individual's voter registration
+388 record, or to the lieutenant governor or a county clerk, if the individual indicates
+389 on the form that the individual, or an individual who resides with the individual, is
+390 a victim of domestic violence or dating violence or is likely to be a victim of
+391 domestic violence or dating violence;]
+392 [(ii) who submits a withholding request form with the individual's voter registration
+393 record, or to the lieutenant governor or a county clerk, if the individual indicates
+394 on the form and provides verification that the individual, or an individual who
+395 resides with the individual, is a law enforcement officer, a member of the armed
+396 forces as defined in Section 20A-1-513, a public figure, or protected by a
+397 protective order or protection order; or]
+398 [(iii) whose voter registration record was classified as a private record at the request
+399 of the individual before May 12, 2020.]
+400 [(2)]
+401 [(a)] (1) An individual applying for voter registration, or an individual preregistering to vote,
+402 shall complete a voter registration form in substantially the following form:
+- 12 -
+
+03-04 18:08 3rd Sub. (Cherry) H.B. 270
+-----------------------------------------------------------------------------------------------------------------
+440034 UTAH ELECTION REGISTRATION FORM
+405 Are you a citizen of the United States of America? Yes No
+406 If you checked "no" to the above question, do not complete this form.
+407 Will you be 18 years of age on or before election day? Yes No
+408 If you checked "no" to the above question, are you 16 or 17 years of age and
+409 preregistering to vote? Yes No
+410 If you checked "no" to both of the prior two questions, do not complete this form.
+411 Name of Voter
+412 _________________________________________________________________
+413 First Middle Last
+414 Utah Driver License or Utah Identification Card
+415 Number____________________________
+416 Date of Birth ______________________________________________________
+417 Street Address of Principal Place of Residence
+418 ____________________________________________________________________________
+419 City County State Zip Code
+420 Telephone Number (optional) _________________________
+421 Email Address (optional) _____________________________________________
+422 Last four digits of Social Security Number ______________________
+423 Last former address at which I was registered to vote (if
+424 known)__________________________
+425 ____________________________________________________________________________
+426 City County State Zip Code
+427 Political Party
+428 (a listing of each registered political party, as defined in Section 20A-8-101 and
+429 maintained by the lieutenant governor under Section 67-1a-2, with each party's name preceded
+430 by a checkbox)
+431 Unaffiliated (no political party preference) Other (Please
+☐ ☐
+432 specify)___________________
+433 I do swear (or affirm), subject to penalty of law for false statements, that the information
+434 contained in this form is true, and that I am a citizen of the United States and a resident of the
+435 state of Utah, residing at the above address. Unless I have indicated above that I am
+436 preregistering to vote in a later election, I will be at least 18 years of age and will have resided
+437 in Utah for 30 days immediately before the next election. I am not a convicted felon currently
+- 13 -
+
+3rd Sub. (Cherry) H.B. 270 03-04 18:08
+438 incarcerated for commission of a felony.
+439 Signed and sworn
+440 __________________________________________________________
+441 Voter's Signature
+442 _______________(month/day/year).
+443
+444 COMMUNICATIONS FROM POLITICAL PARTY
+445 If you have chosen to affiliate with a political party by checking a box above, you can
+446 consent to receive communications from the political party by email or text message by
+447 indicating here:
+448 ______ Yes, I would like to receive electronic communications from the political party that
+449 I have chosen to affiliate with.
+450 ______ I consent to receive notifications by email at the following address:
+451 _____________________
+452 ______I consent to receive notifications by text at the following phone number:
+453 ____________________
+454 PRIVACY INFORMATION
+455 Voter registration records contain some information that is available to the public, such
+456 as your voter identification number and address. Your name and age range are available only
+457 to a political party with which you choose to affiliate, if any, or an authorized government
+458 entity. Your date of birth, driver license number, state identification card number, and social
+459 security number are available only to an authorized government entity. Your email address and
+460 phone number are also only available to an authorized government entity, unless you have
+461 consented, above, to disclose them to the political party with which you choose to affiliate.
+462 REQUEST FOR ADDITIONAL PRIVACY PROTECTION
+463 In addition to the protections provided above, you may request designation as an at-risk
+464 voter by submitting to the county clerk, either with this registration form or at a later time, an
+465 at-risk voter request form, together with the verification required by law, indicating that:
+466 • you are or are likely to be, or that you reside with a person who is or is likely to be, a
+467 victim of domestic violence or dating violence;
+468 • you are, or reside with a person who is, a law enforcement officer, a public figure, or
+469 protected by a protective order or a protection order; or
+470 • you are, or are a qualified family member of, a remotely-deployed member of the armed
+471 forces.
+- 14 -
+
+03-04 18:08 3rd Sub. (Cherry) H.B. 270
+472 If, based on your at-risk voter request form and the required verification, the county clerk
+473 designates you as an at-risk voter, your entire voter registration record will be withheld from
+474 all persons other than an authorized government entity.
+475 [Voter registration records contain some information that is available to the public, such as
+476 your name and address, some information that is available only to government entities, and
+477 some information that is available only to certain third parties in accordance with the
+478 requirements of law.
+479 Your driver license number, identification card number, social security number, email
+480 address, full date of birth, and phone number are available only to government entities. Your
+481 year of birth is available to political parties, candidates for public office, certain third parties,
+482 and their contractors, employees, and volunteers, in accordance with the requirements of law.
+483 You may request that all information on your voter registration records be withheld
+484 from all persons other than government entities, political parties, candidates for public office,
+485 and their contractors, employees, and volunteers, by indicating here:
+486 _____ Yes, I request that all information on my voter registration records be withheld
+487 from all persons other than government entities, political parties, candidates for public office,
+488 and their contractors, employees, and volunteers.
+489 REQUEST FOR ADDITIONAL PRIVACY PROTECTION
+490 In addition to the protections provided above, you may request that identifying
+491 information on your voter registration records be withheld from all political parties, candidates
+492 for public office, and their contractors, employees, and volunteers, by submitting a
+493 withholding request form, and any required verification, as described in the following
+494 paragraphs.
+495 A person may request that identifying information on the person's voter registration
+496 records be withheld from all political parties, candidates for public office, and their
+497 contractors, employees, and volunteers, by submitting a withholding request form with this
+498 registration record, or to the lieutenant governor or a county clerk, if the person is or is likely
+499 to be, or resides with a person who is or is likely to be, a victim of domestic violence or dating
+500 violence.
+501 A person may request that identifying information on the person's voter registration
+502 records be withheld from all political parties, candidates for public office, and their
+503 contractors, employees, and volunteers, by submitting a withholding request form and any
+504 required verification with this registration form, or to the lieutenant governor or a county clerk,
+505 if the person is, or resides with a person who is, a law enforcement officer, a member of the
+- 15 -
+
+3rd Sub. (Cherry) H.B. 270 03-04 18:08
+506 armed forces, a public figure, or protected by a protective order or a protection order.]
+507 CITIZENSHIP AFFIDAVIT
+508 Name:
+509 Name at birth, if different:
+510 Place of birth:
+511 Date of birth:
+512 Date and place of naturalization (if applicable):
+513 I hereby swear and affirm, under penalties for voting fraud set forth below, that I am a
+514 citizen and that to the best of my knowledge and belief the information above is true and
+515 correct.
+516 ____________________________
+517 Signature of Applicant
+518 In accordance with Section 20A-2-401, the penalty for willfully causing, procuring, or
+519 allowing yourself to be registered or preregistered to vote if you know you are not entitled to
+520 register or preregister to vote is up to one year in jail and a fine of up to $2,500.
+521 NOTICE: IN ORDER TO BE ALLOWED TO VOTE, YOU MUST PRESENT VALID
+522 VOTER IDENTIFICATION TO THE POLL WORKER BEFORE VOTING, WHICH MUST
+523 BE A VALID FORM OF PHOTO IDENTIFICATION THAT SHOWS YOUR NAME AND
+524 PHOTOGRAPH; OR
+525 TWO DIFFERENT FORMS OF IDENTIFICATION THAT SHOW YOUR NAME
+526 AND CURRENT ADDRESS.
+527 FOR OFFICIAL USE ONLY
+528 Type of I.D. ____________________________
+529 Voting Precinct _________________________
+530 Voting I.D. Number _____________________
+531 ------------------------------------------------------------------------------------------------------------------
+532 [(b)] (a) The voter registration form described in Subsection [(2)(a)] (1) shall include a section
+533 in substantially the following form:
+534 - - - ---------------------------------------------------------------------------------------------------------------
+535 BALLOT NOTIFICATIONS
+536 If you have provided a phone number or email address, you can receive notifications by
+537 text message or email regarding the status of a ballot that is mailed to you or a ballot that you
+538 deposit in the mail or in a ballot drop box, by indicating here:
+539 ______ Yes, I would like to receive electronic notifications regarding the status of my
+- 16 -
+
+03-04 18:08 3rd Sub. (Cherry) H.B. 270
+540 ballot.
+541 ------------------------------------------------------------------------------------------------------------------
+542 [(c)] (b)(i) Except as provided under Subsection [(2)(c)(ii)] (3)(b), the county clerk
+543 shall retain a copy of each voter registration form in a permanent countywide
+544 alphabetical file, which may be electronic or some other recognized system.
+545 (ii) The county clerk may transfer a superseded voter registration form to the
+546 Division of Archives and Records Service created under Section 63A-12-101.
+547 [(3)] (c)[(a)] (i) Each county clerk shall retain [lists] a list of currently registered voters.
+548 [(b)] (ii) The lieutenant governor shall maintain a list of registered voters in electronic
+549 form.
+550 [(c)] (iii) If there are any discrepancies between the two lists, the county clerk's list is
+551 the official list.
+552 [(d)] (iv) The lieutenant governor and the county clerks may charge the fees
+553 established under the authority of Subsection 63G-2-203(10) to [individuals who
+554 wish] a person who wishes to obtain a copy of the list of registered voters.
+555 [(4)(a) As used in this Subsection (4), "qualified person" means:]
+556 [(i) a government official or government employee acting in the government official's
+557 or government employee's capacity as a government official or a government
+558 employee;]
+559 [(ii) a health care provider, as defined in Section 26B-8-501, or an agent, employee,
+560 or independent contractor of a health care provider;]
+561 [(iii) an insurance company, as defined in Section 67-4a-102, or an agent, employee,
+562 or independent contractor of an insurance company;]
+563 [(iv) a financial institution, as defined in Section 7-1-103, or an agent, employee, or
+564 independent contractor of a financial institution;]
+565 [(v) a political party, or an agent, employee, or independent contractor of a political
+566 party;]
+567 [(vi) a candidate for public office, or an employee, independent contractor, or
+568 volunteer of a candidate for public office;]
+569 [(vii) a person described in Subsections (4)(a)(i) through (vi) who, after obtaining a
+570 year of birth from the list of registered voters:]
+571 [(A) provides the year of birth only to a person described in Subsections (4)(a)(i)
+572 through (vii);]
+573 [(B) verifies that the person described in Subsection (4)(a)(vii)(A) is a person
+- 17 -
+
+3rd Sub. (Cherry) H.B. 270 03-04 18:08
+574 described in Subsections (4)(a)(i) through (vii);]
+575 [(C) ensures, using industry standard security measures, that the year of birth may
+576 not be accessed by a person other than a person described in Subsections
+577 (4)(a)(i) through (vii);]
+578 [(D) verifies that each person described in Subsections (4)(a)(ii) through (iv) to
+579 whom the person provides the year of birth will only use the year of birth to
+580 verify the accuracy of personal information submitted by an individual or to
+581 confirm the identity of a person in order to prevent fraud, waste, or abuse;]
+582 [(E) verifies that each person described in Subsection (4)(a)(i) to whom the person
+583 provides the year of birth will only use the year of birth in the person's capacity
+584 as a government official or government employee; and]
+585 [(F) verifies that each person described in Subsection (4)(a)(v) or (vi) to whom the
+586 person provides the year of birth will only use the year of birth for a political
+587 purpose of the political party or candidate for public office; or]
+588 [(viii) a person described in Subsection (4)(a)(v) or (vi) who, after obtaining
+589 information under Subsection (4)(n) and (o):]
+590 [(A) provides the information only to another person described in Subsection
+591 (4)(a)(v) or (vi);]
+592 [(B) verifies that the other person described in Subsection (4)(a)(viii)(A) is a
+593 person described in Subsection (4)(a)(v) or (vi);]
+594 [(C) ensures, using industry standard security measures, that the information may
+595 not be accessed by a person other than a person described in Subsection
+596 (4)(a)(v) or (vi); and]
+597 [(D) verifies that each person described in Subsection (4)(a)(v) or (vi) to whom
+598 the person provides the information will only use the information for a political
+599 purpose of the political party or candidate for public office.]
+600 [(b) Notwithstanding Subsection 63G-2-302(1)(j)(iv), and except as provided in
+601 Subsection 63G-2-302(1)(k) or (l), the lieutenant governor or a county clerk shall,
+602 when providing the list of registered voters to a qualified person under this section,
+603 include, with the list, the years of birth of the registered voters, if:]
+604 [(i) the lieutenant governor or a county clerk verifies the identity of the person and
+605 that the person is a qualified person; and]
+606 [(ii) the qualified person signs a document that includes the following:]
+607 [(A) the name, address, and telephone number of the person requesting the list of
+- 18 -
+
+03-04 18:08 3rd Sub. (Cherry) H.B. 270
+608 registered voters;]
+609 [(B) an indication of the type of qualified person that the person requesting the list
+610 claims to be;]
+611 [(C) a statement regarding the purpose for which the person desires to obtain the
+612 years of birth;]
+613 [(D) a list of the purposes for which the qualified person may use the year of birth
+614 of a registered voter that is obtained from the list of registered voters;]
+615 [(E) a statement that the year of birth of a registered voter that is obtained from the
+616 list of registered voters may not be provided or used for a purpose other than a
+617 purpose described under Subsection (4)(b)(ii)(D);]
+618 [(F) a statement that if the person obtains the year of birth of a registered voter
+619 from the list of registered voters under false pretenses, or provides or uses the
+620 year of birth of a registered voter that is obtained from the list of registered
+621 voters in a manner that is prohibited by law, is guilty of a class A misdemeanor
+622 and is subject to a civil fine;]
+623 [(G) an assertion from the person that the person will not provide or use the year
+624 of birth of a registered voter that is obtained from the list of registered voters in
+625 a manner that is prohibited by law; and]
+626 [(H) notice that if the person makes a false statement in the document, the person
+627 is punishable by law under Section 76-8-504.]
+628 [(c) The lieutenant governor or a county clerk:]
+629 [(i) may not disclose the year of birth of a registered voter to a person that the
+630 lieutenant governor or county clerk reasonably believes:]
+631 [(A) is not a qualified person or a person described in Subsection (4)(l); or]
+632 [(B) will provide or use the year of birth in a manner prohibited by law; and]
+633 [(ii) may not disclose information under Subsections (4)(n) or (o) to a person that the
+634 lieutenant governor or county clerk reasonably believes:]
+635 [(A) is not a person described in Subsection (4)(a)(v) or (vi); or]
+636 [(B) will provide or use the information in a manner prohibited by law.]
+637 [(d) The lieutenant governor or a county clerk may not disclose the voter registration
+638 form of a person, or information included in the person's voter registration form,
+639 whose voter registration form is classified as private under Subsection (4)(h) to a
+640 person other than:]
+641 [(i) a government official or government employee acting in the government official's
+- 19 -
+
+3rd Sub. (Cherry) H.B. 270 03-04 18:08
+642 or government employee's capacity as a government official or government
+643 employee; or]
+644 [(ii) subject to Subsection (4)(e), a person described in Subsection (4)(a)(v) or (vi) for
+645 a political purpose.]
+646 [(e)(i) Except as provided in Subsection (4)(e)(ii), when disclosing a record or
+647 information under Subsection (4)(d)(ii), the lieutenant governor or county clerk
+648 shall exclude the information described in Subsection 63G-2-302(1)(j), other than
+649 the year of birth.]
+650 [(ii) If disclosing a record or information under Subsection (4)(d)(ii) in relation to the
+651 voter registration record of a protected individual, the lieutenant governor or
+652 county clerk shall comply with Subsections (4)(n) through (p).]
+653 [(f) The lieutenant governor or a county clerk may not disclose a withholding request
+654 form, described in Subsections (7) and (8), submitted by an individual, or information
+655 obtained from that form, to a person other than a government official or government
+656 employee acting in the government official's or government employee's capacity as a
+657 government official or government employee.]
+658 [(g) A person is guilty of a class A misdemeanor if the person:]
+659 [(i) obtains from the list of registered voters, under false pretenses, the year of birth
+660 of a registered voter or information described in Subsection (4)(n) or (o);]
+661 [(ii) uses or provides the year of birth of a registered voter, or information described
+662 in Subsection (4)(n) or (o), that is obtained from the list of registered voters in a
+663 manner that is not permitted by law;]
+664 [(iii) obtains a voter registration record described in Subsection 63G-2-302(1)(k)
+665 under false pretenses;]
+666 [(iv) uses or provides information obtained from a voter registration record described
+667 in Subsection 63G-2-302(1)(k) in a manner that is not permitted by law;]
+668 [(v) unlawfully discloses or obtains a voter registration record withheld under
+669 Subsection (7) or a withholding request form described in Subsections (7) and (8);
+670 or]
+671 [(vi) unlawfully discloses or obtains information from a voter registration record
+672 withheld under Subsection (7) or a withholding request form described in
+673 Subsections (7) and (8).]
+674 [(h) The lieutenant governor or a county clerk shall classify the voter registration record
+675 of a voter as a private record if the voter:]
+- 20 -
+
+03-04 18:08 3rd Sub. (Cherry) H.B. 270
+676 [(i) submits a written application, created by the lieutenant governor, requesting that
+677 the voter's voter registration record be classified as private;]
+678 [(ii) requests on the voter's voter registration form that the voter's voter registration
+679 record be classified as a private record; or]
+680 [(iii) submits a withholding request form described in Subsection (7) and any
+681 required verification.]
+682 [(i) Except as provided in Subsections (4)(d)(ii) and (e)(ii), the lieutenant governor or a
+683 county clerk may not disclose to a person described in Subsection (4)(a)(v) or (vi) a
+684 voter registration record, or information obtained from a voter registration record, if
+685 the record is withheld under Subsection (7).]
+686 [(j) In addition to any criminal penalty that may be imposed under this section, the
+687 lieutenant governor may impose a civil fine against a person who violates a provision
+688 of this section, in an amount equal to the greater of:]
+689 [(i) the product of 30 and the square root of the total number of:]
+690 [(A) records obtained, provided, or used unlawfully, rounded to the nearest whole
+691 dollar; or]
+692 [(B) records from which information is obtained, provided, or used unlawfully,
+693 rounded to the nearest whole dollar; or]
+694 [(ii) $200.]
+695 [(k) A qualified person may not obtain, provide, or use the year of birth of a registered
+696 voter, if the year of birth is obtained from the list of registered voters or from a voter
+697 registration record, unless the person:]
+698 [(i) is a government official or government employee who obtains, provides, or uses
+699 the year of birth in the government official's or government employee's capacity
+700 as a government official or government employee;]
+701 [(ii) is a qualified person described in Subsection (4)(a)(ii), (iii), or (iv) and obtains or
+702 uses the year of birth only to verify the accuracy of personal information
+703 submitted by an individual or to confirm the identity of a person in order to
+704 prevent fraud, waste, or abuse;]
+705 [(iii) is a qualified person described in Subsection (4)(a)(v) or (vi) and obtains,
+706 provides, or uses the year of birth for a political purpose of the political party or
+707 candidate for public office; or]
+708 [(iv) is a qualified person described in Subsection (4)(a)(vii) and obtains, provides, or
+709 uses the year of birth to provide the year of birth to another qualified person to
+- 21 -
+
+3rd Sub. (Cherry) H.B. 270 03-04 18:08
+710 verify the accuracy of personal information submitted by an individual or to
+711 confirm the identity of a person in order to prevent fraud, waste, or abuse.]
+712 [(l) The lieutenant governor or a county clerk may provide a year of birth to a member
+713 of the media, in relation to an individual designated by the member of the media, in
+714 order for the member of the media to verify the identity of the individual.]
+715 [(m) A person described in Subsection (4)(a)(v) or (vi) may not use or disclose
+716 information from a voter registration record for a purpose other than a political
+717 purpose.]
+718 [(n) Notwithstanding Subsection 63G-2-302(1)(k) or (l), the lieutenant governor or a
+719 county clerk shall, when providing the list of registered voters to a qualified person
+720 described in Subsection (4)(a)(v) or (vi), include, from the record of a voter whose
+721 record is withheld under Subsection (7), the information described in Subsection
+722 (4)(o), if:]
+723 [(i) the lieutenant governor or a county clerk verifies the identity of the person and
+724 that the person is a qualified person described in Subsection (4)(a)(v) or (vi); and]
+725 [(ii) the qualified person described in Subsection (4)(a)(v) or (vi) signs a document
+726 that includes the following:]
+727 [(A) the name, address, and telephone number of the person requesting the list of
+728 registered voters;]
+729 [(B) an indication of the type of qualified person that the person requesting the list
+730 claims to be;]
+731 [(C) a statement regarding the purpose for which the person desires to obtain the
+732 information;]
+733 [(D) a list of the purposes for which the qualified person may use the information;]
+734 [(E) a statement that the information may not be provided or used for a purpose
+735 other than a purpose described under Subsection (4)(n)(ii)(D);]
+736 [(F) a statement that if the person obtains the information under false pretenses, or
+737 provides or uses the information in a manner that is prohibited by law, the
+738 person is guilty of a class A misdemeanor and is subject to a civil fine;]
+739 [(G) an assertion from the person that the person will not provide or use the
+740 information in a manner that is prohibited by law; and]
+741 [(H) notice that if the person makes a false statement in the document, the person
+742 is punishable by law under Section 76-8-504.]
+743 [(o) Except as provided in Subsection (4)(p), the information that the lieutenant
+- 22 -
+
+03-04 18:08 3rd Sub. (Cherry) H.B. 270
+744 governor or a county clerk is required to provide, under Subsection (4)(n), from the
+745 record of a protected individual is:]
+746 [(i) a single hash code, generated from a string of data that includes both the voter's
+747 voter identification number and residential address;]
+748 [(ii) the voter's residential address;]
+749 [(iii) the voter's mailing address, if different from the voter's residential address;]
+750 [(iv) the party affiliation of the voter;]
+751 [(v) the precinct number for the voter's residential address;]
+752 [(vi) the voter's voting history; and]
+753 [(vii) a designation of which age group, of the following age groups, the voter falls
+754 within:]
+755 [(A) 25 or younger;]
+756 [(B) 26 through 35;]
+757 [(C) 36 through 45;]
+758 [(D) 46 through 55;]
+759 [(E) 56 through 65;]
+760 [(F) 66 through 75; or]
+761 [(G) 76 or older.]
+762 [(p) The lieutenant governor or a county clerk may not disclose:]
+763 [(i) information described in Subsection (4)(o) that, due to a small number of voters
+764 affiliated with a particular political party, or due to another reason, would likely
+765 reveal the identity of a voter if disclosed; or]
+766 [(ii) the address described in Subsection (4)(o)(iii) if the lieutenant governor or the
+767 county clerk determines that the nature of the address would directly reveal
+768 sensitive information about the voter.]
+769 [(q) A qualified person described in Subsection (4)(a)(v) or (vi), may not obtain,
+770 provide, or use the information described in Subsection (4)(n) or (o), except to the
+771 extent that the qualified person uses the information for a political purpose of a
+772 political party or candidate for public office.]
+773 [(5)] (2) When political parties not listed on the voter registration form qualify as registered
+774 political parties under Title 20A, Chapter 8, Political Party Formation and Procedures,
+775 the lieutenant governor shall inform the county clerks of the name of the new political
+776 party and direct the county clerks to ensure that the voter registration form is modified to
+777 include that political party.
+- 23 -
+
+3rd Sub. (Cherry) H.B. 270 03-04 18:08
+778 [(6)] (a) Upon receipt of a voter registration form from an applicant, the county clerk or
+779 the clerk's designee shall:
+780 [(a)] (i) review each voter registration form for completeness and accuracy; and
+781 [(b)] (ii) if the county clerk believes, based upon a review of the form, that an
+782 individual may be seeking to register or preregister to vote who is not legally
+783 entitled to register or preregister to vote, refer the form to the county attorney for
+784 investigation and possible prosecution.
+785 [(7) The lieutenant governor or a county clerk shall withhold from a person, other than a
+786 person described in Subsection (4)(a)(i), the voter registration record, and information
+787 obtained from the voter registration record, of a protected individual.]
+788 [(8)(a) The lieutenant governor shall design and distribute the withholding request form
+789 described in Subsection (7) to each election officer and to each agency that provides
+790 a voter registration form.]
+791 [(b) An individual described in Subsection (1)(e)(i) is not required to provide
+792 verification, other than the individual's attestation and signature on the withholding
+793 request form, that the individual, or an individual who resides with the individual, is a
+794 victim of domestic violence or dating violence or is likely to be a victim of domestic
+795 violence or dating violence.]
+796 [(c) The director of elections within the Office of the Lieutenant Governor shall make
+797 rules, in accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act,
+798 establishing requirements for providing the verification described in Subsection
+799 (1)(e)(ii).]
+800 [(9) An election officer or an employee of an election officer may not encourage an
+801 individual to submit, or discourage an individual from submitting, a withholding request
+802 form.]
+803 [(10)(a) The lieutenant governor shall make and execute a plan to provide notice to
+804 registered voters who are protected individuals, that includes the following
+805 information:]
+806 [(i) that the voter's classification of the record as private remains in effect;]
+807 [(ii) that certain non-identifying information from the voter's voter registration record
+808 may, under certain circumstances, be released to political parties and candidates
+809 for public office;]
+810 [(iii) that the voter's name, driver license or identification card number, social
+811 security number, email address, phone number, and the voter's day, month, and
+- 24 -
+
+03-04 18:08 3rd Sub. (Cherry) H.B. 270
+812 year of birth will remain private and will not be released to political parties or
+813 candidates for public office;]
+814 [(iv) that a county clerk will only release the information to political parties and
+815 candidates in a manner that does not associate the information with a particular
+816 voter; and]
+817 [(v) that a county clerk may, under certain circumstances, withhold other information
+818 that the county clerk determines would reveal identifying information about the
+819 voter.]
+820 [(b) The lieutenant governor may include in the notice described in this Subsection (10)
+821 a statement that a voter may obtain additional information on the lieutenant
+822 governor's website.]
+823 [(c) The plan described in Subsection (10)(a) may include providing the notice described
+824 in Subsection (10)(a) by:]
+825 [(i) publication on the Utah Public Notice Website, created in Section 63A-16-601;]
+826 [(ii) publication on the lieutenant governor's website or a county's website;]
+827 [(iii) posting the notice in public locations;]
+828 [(iv) publication in a newspaper;]
+829 [(v) sending notification to the voters by electronic means;]
+830 [(vi) sending notice by other methods used by government entities to communicate
+831 with citizens; or]
+832 [(vii) providing notice by any other method.]
+833 [(d) The lieutenant governor shall provide the notice included in a plan described in this
+834 Subsection (10) before June 16, 2023.]
+835 Section 3. Section 20A-2-108 is amended to read:
+836 20A-2-108 . Driver license or state identification card registration form --
+837 Transmittal of information.
+838 (1) As used in this section, "qualifying form" means:
+839 (a) a driver license application form; or
+840 (b) a state identification card application form.
+841 (2) The lieutenant governor and the Driver License Division shall design each qualifying
+842 form to include:
+843 (a) the following question, which an applicant is required to answer: "Do you authorize
+844 the use of information in this form for voter registration purposes? YES____
+845 NO____";
+- 25 -
+
+3rd Sub. (Cherry) H.B. 270 03-04 18:08
+846 (b) the following statement:
+847 "PRIVACY INFORMATION
+848 Voter registration records contain some information that is available to the public, such
+849 as your voter identification number and address. Your name and age range are available only
+850 to a political party with which you choose to affiliate, if any, or an authorized government
+851 entity. Your date of birth, driver license number, state identification card number, and social
+852 security number are available only to an authorized government entity. Your email address and
+853 phone number are also only available to an authorized government entity, unless you have
+854 consented, above, to disclose them to the political party with which you choose to affiliate.
+855 REQUEST FOR ADDITIONAL PRIVACY PROTECTION
+856 In addition to the protections provided above, you may request designation as an at-risk
+857 voter by submitting to the county clerk, either with this registration form or at a later time, an
+858 at-risk voter request form, together with the verification required by law, indicating that:
+859 • you are or are likely to be, or that you reside with a person who is or is likely to be, a
+860 victim of domestic violence or dating violence;
+861 • you are, or reside with a person who is, a law enforcement officer, a public figure, or
+862 protected by a protective order or a protection order; or
+863 • you are, or are a qualified family member of, a remotely-deployed member of the armed
+864 forces.
+865 If, based on your at-risk voter request form and the required verification, the county clerk
+866 designates you as an at-risk voter, your entire voter registration record will be withheld from
+867 all persons other than an authorized government entity."; and
+868 [Voter registration records contain some information that is available to the public, such as
+869 your name and address, some information that is available only to government entities, and
+870 some information that is available only to certain third parties in accordance with the
+871 requirements of law.
+872 Your driver license number, identification card number, social security number, email
+873 address, full date of birth, and phone number are available only to government entities. Your
+874 year of birth is available to political parties, candidates for public office, certain third parties,
+875 and their contractors, employees, and volunteers, in accordance with the requirements of law.
+876 You may request that all information on your voter registration records be withheld
+877 from all persons other than government entities, political parties, candidates for public office,
+878 and their contractors, employees, and volunteers, by indicating here:
+879 _____ Yes, I request that all information on my voter registration records be withheld
+- 26 -
+
+03-04 18:08 3rd Sub. (Cherry) H.B. 270
+880 from all persons other than government entities, political parties, candidates for public office,
+881 and their contractors, employees, and volunteers.
+882 REQUEST FOR ADDITIONAL PRIVACY PROTECTION
+883 In addition to the protections provided above, you may request that identifying
+884 information on your voter registration records be withheld from all political parties, candidates
+885 for public office, and their contractors, employees, and volunteers, by submitting a
+886 withholding request form, and any required verification, as described in the following
+887 paragraphs.
+888 A person may request that identifying information on the person's voter registration
+889 records be withheld from all political parties, candidates for public office, and their
+890 contractors, employees, and volunteers, by submitting a withholding request form with this
+891 registration record, or to the lieutenant governor or a county clerk, if the person is or is likely
+892 to be, or resides with a person who is or is likely to be, a victim of domestic violence or dating
+893 violence.
+894 A person may request that identifying information on the person's voter registration
+895 records be withheld from all political parties, candidates for public office, and their
+896 contractors, employees, and volunteers, by submitting a withholding request form and any
+897 required verification with this registration form, or to the lieutenant governor or a county clerk,
+898 if the person is, or resides with a person who is, a law enforcement officer, a member of the
+899 armed forces, a public figure, or protected by a protective order or a protection order."; and]
+900 (c) a section in substantially the following form:
+901 ------------------------------------------------------------------------------------------------------------------
+902 BALLOT NOTIFICATIONS
+903 If you have provided a phone number or email address, you can receive notifications by
+904 text message or email regarding the status of a ballot that is mailed to you or a ballot that you
+905 deposit in the mail or in a ballot drop box, by indicating here:
+906 ______ Yes, I would like to receive electronic notifications regarding the status of my
+907 ballot.
+908 ------------------------------------------------------------------------------------------------------------------
+909 (3) The lieutenant governor and the Driver License Division shall ensure that a qualifying
+910 form contains:
+911 (a) a place for an individual to affirm the individual's citizenship, voting eligibility, and
+912 Utah residency, and that the information provided in the form is true;
+913 (b) a records disclosure that is similar to the records disclosure on a voter registration
+- 27 -
+
+3rd Sub. (Cherry) H.B. 270 03-04 18:08
+914 form described in Section 20A-2-104;
+915 (c) a statement that if an applicant declines to register or preregister to vote, the fact that
+916 the applicant has declined to register or preregister will remain confidential and will
+917 be used only for voter registration purposes;
+918 (d) a statement that if an applicant does register or preregister to vote, the office at which
+919 the applicant submits a voter registration application will remain confidential and will
+920 be used only for voter registration purposes;[ and]
+921 (e) if the applicant answers "yes" to the question described in Subsection (2)(a), a space
+922 where an individual may, if desired:
+923 (i) indicate the individual's desired political affiliation from a listing of each
+924 registered political party, as defined in Section 20A-8-101;
+925 (ii) specify a political party that is not listed under Subsection (3)(e)(i) with which the
+926 individual desires to affiliate; or
+927 (iii) indicate that the individual does not wish to affiliate with a political party[.] ; and
+928 (f) immediately after the provisions described in Subsection (3)(e), the following
+929 statement:
+930 "COMMUNICATIONS FROM POLITICAL PARTY
+931 If you have chosen to affiliate with a political party by checking a box above, you
+932 can consent to receive communications from the political party by email or text
+933 message by indicating here:
+934 ______ Yes, I would like to receive electronic communications from the political
+935 party that I have chosen to affiliate with.
+936 ______ I consent to receive notifications by email at the following address:
+937 _____________________
+938 ______I consent to receive notifications by text at the following phone number:
+939 ____________________".
+940 Section 4. Section 20A-2-204 is amended to read:
+941 20A-2-204 . Registering to vote when applying for or renewing a driver license.
+942 (1) As used in this section, "voter registration form" means, when an individual named on a
+943 qualifying form, as defined in Section 20A-2-108, answers "yes" to the question
+944 described in Subsection 20A-2-108(2)(a), the information on the qualifying form that
+945 can be used for voter registration purposes.
+946 (2)(a) Except as provided in Subsection (2)(b), a citizen who is qualified to vote may
+947 register to vote, and a citizen who is qualified to preregister to vote may preregister to
+- 28 -
+
+03-04 18:08 3rd Sub. (Cherry) H.B. 270
+948 vote, by answering "yes" to the question described in Subsection 20A-2-108(2)(a)
+949 and completing the voter registration form.
+950 (b) A citizen who is a program participant in the Safe at Home Program created in
+951 Section 77-38-602 is not eligible to register to vote as described in Subsection (2)(a),
+952 but is eligible to register to vote by any other means described in this part.
+953 (3) The Driver License Division shall:
+954 (a) assist an individual in completing the voter registration form unless the individual
+955 refuses assistance;
+956 (b) electronically transmit each address change to the lieutenant governor within five
+957 days after the day on which the division receives the address change; and
+958 (c) within five days after the day on which the division receives a voter registration
+959 form, electronically transmit the form to the Office of the Lieutenant Governor,
+960 including the following for the individual named on the form:
+961 (i) the name, date of birth, driver license or state identification card number, last four
+962 digits of the social security number, Utah residential address, place of birth, and
+963 signature;
+964 (ii) a mailing address, if different from the individual's Utah residential address;
+965 (iii) an email address and phone number, if available;
+966 (iv) the desired political affiliation, if indicated; and
+967 [(v) an indication of whether the individual requested that the individual's voter
+968 registration record be classified as a private record under Subsection
+969 20A-2-108(2)(b); and]
+970 [(vi)] (v) [a withholding ] an at-risk voter request form described in [Subsections
+971 20A-2-104(7) and (8)] Subsection 20A-2-607(5) and any verification submitted
+972 with the form.
+973 (4) Upon receipt of an individual's voter registration form from the Driver License Division
+974 under Subsection (3), the lieutenant governor shall:
+975 (a) enter the information into the statewide voter registration database; and
+976 (b) if the individual [requests on the individual's voter registration form that the
+977 individual's voter registration record be classified as a private record or the individual
+978 submits a withholding request form described in] [Subsections 20A-2-104(7) and (8)]
+979 submits an at-risk voter request form described in Subsection 20A-2-607(5) and any
+980 required verification, classify the individual's voter registration record as a private
+981 record.
+- 29 -
+
+3rd Sub. (Cherry) H.B. 270 03-04 18:08
+982 (5) The county clerk of an individual whose information is entered into the statewide voter
+983 registration database under Subsection (4) shall:
+984 (a) ensure that the individual meets the qualifications to be registered or preregistered to
+985 vote; and
+986 (b)(i) if the individual meets the qualifications to be registered to vote:
+987 (A) ensure that the individual is assigned to the proper voting precinct; and
+988 (B) send the individual the notice described in Section 20A-2-304; or
+989 (ii) if the individual meets the qualifications to be preregistered to vote, process the
+990 form in accordance with the requirements of Section 20A-2-101.1.
+991 (6)(a) When the county clerk receives a correctly completed voter registration form
+992 under this section, the clerk shall:
+993 (i) comply with the applicable provisions of this Subsection (6); or
+994 (ii) if the individual is preregistering to vote, comply with Section 20A-2-101.1.
+995 (b) If the county clerk receives a correctly completed voter registration form under this
+996 section no later than 5 p.m. or, if submitting the form electronically, midnight, 11
+997 calendar days before the date of an election, the county clerk shall:
+998 (i) accept the voter registration form; and
+999 (ii) unless the individual is preregistering to vote:
+1000 (A) enter the individual's name on the list of registered voters for the voting
+1001 precinct in which the individual resides; and
+1002 (B) notify the individual that the individual is registered to vote in the upcoming
+1003 election; and
+1004 (iii) if the individual named in the form is preregistering to vote, comply with Section
+1005 20A-2-101.1.
+1006 (c) If the county clerk receives a correctly completed voter registration form under this
+1007 section after the deadline described in Subsection (6)(b), the county clerk shall,
+1008 unless the individual named in the form is preregistering to vote:
+1009 (i) accept the application for registration of the individual;
+1010 (ii) process the voter registration form; and
+1011 (iii) unless the individual is preregistering to vote, and except as provided in
+1012 Subsection 20A-2-207(6), inform the individual that the individual will not be
+1013 registered to vote in the pending election, unless the individual registers to vote by
+1014 provisional ballot during the early voting period, if applicable, or on election day,
+1015 in accordance with Section 20A-2-207.
+- 30 -
+
+03-04 18:08 3rd Sub. (Cherry) H.B. 270
+1016 (7)(a) If the county clerk determines that an individual's voter registration form received
+1017 from the Driver License Division is incorrect because of an error, because the form is
+1018 incomplete, or because the individual does not meet the qualifications to be registered
+1019 to vote, the county clerk shall mail notice to the individual stating that the individual
+1020 has not been registered or preregistered because of an error, because the registration
+1021 form is incomplete, or because the individual does not meet the qualifications to be
+1022 registered to vote.
+1023 (b) If a county clerk believes, based upon a review of a voter registration form, that an
+1024 individual, who knows that the individual is not legally entitled to register or
+1025 preregister to vote, may be intentionally seeking to register or preregister to vote, the
+1026 county clerk shall refer the form to the county attorney for investigation and possible
+1027 prosecution.
+1028 Section 5. Section 20A-2-504 is amended to read:
+1029 20A-2-504 . Removing names from the official register -- General requirements --
+1030 Deceased individuals.
+1031 (1) The county clerk may not remove a voter's name from the official register solely
+1032 because the voter has failed to vote in an election.
+1033 (2) The county clerk shall remove a voter's name from the official register if:
+1034 (a) the voter dies and the requirements of Subsection [(3)] (4) are met;
+1035 (b) the county clerk, after complying with the requirements of Section 20A-2-505,
+1036 receives written confirmation from the voter that the voter no longer resides within
+1037 the county clerk's county;
+1038 (c)(i) the county clerk obtains evidence that the voter's residence has changed;
+1039 (ii) the county clerk mails notice to the voter as required under Section 20A-2-505;
+1040 (iii) the county clerk:
+1041 (A) receives no response from the voter; or
+1042 (B) does not receive information that confirms the voter's residence; and
+1043 (iv) the voter does not vote or appear to vote in an election during the period
+1044 beginning on the date of the notice described in Section 20A-2-505 and ending on
+1045 the day after the date of the second regular general election occurring after the
+1046 date of the notice;
+1047 (d) the voter requests, in writing, that the voter's name be removed from the official
+1048 register;
+1049 (e) the county clerk receives notice that a voter has been convicted of any felony or a
+- 31 -
+
+3rd Sub. (Cherry) H.B. 270 03-04 18:08
+1050 misdemeanor for an offense under this title and the voter's right to vote has not been
+1051 restored as provided in Section 20A-2-101.3 or 20A-2-101.5; or
+1052 (f) the county clerk receives notice that a voter has registered to vote in another state
+1053 after the day on which the voter registered to vote in this state.
+1054 (3) The lieutenant governor shall make available to a county clerk the United States Social
+1055 Security Administration data received by the lieutenant governor regarding deceased
+1056 individuals.
+1057 [(3)] (4) The county clerk shall remove a voter's name from the[ ] official register within
+1058 five business days after the day on which the county clerk[ receives ] :
+1059 (a) receives, from the lieutenant governor, the information described in Subsection (3) or
+1060 26B-8-114(11) in relation to the voter; or
+1061 (b) receives confirmation from the Office of Vital Records that the voter is deceased.
+1062 [(4)] (5) No later than 90 days before each primary and general election[, ] :
+1063 (a) the county clerk shall update the official register by reviewing the official register
+1064 and taking the actions permitted or required by law under this section, Section
+1065 20A-2-503, and Section 20A-2-505[.] ; and
+1066 (b) the lieutenant governor shall compare the records that the lieutenant governor has
+1067 received under Subsections (3), (4)(a), and 26B-8-114(11) to the official register to
+1068 ensure that each county clerk has complied with Subsection (4).
+1069 Section 6. Section 20A-2-505 is amended to read:
+1070 20A-2-505 . Removing names from the official register -- Determining and
+1071 confirming change of residence.
+1072 (1) A county clerk may not remove a voter's name from the official register on the grounds
+1073 that the voter has changed residence unless the voter:
+1074 (a) confirms in writing that the voter has changed residence to a place outside the
+1075 county; or
+1076 (b)(i) does not vote in an election during the period beginning on the date of the
+1077 notice described in Subsection (3), and ending on the day after the date of the
+1078 second regular general election occurring after the date of the notice; and
+1079 (ii) does not respond to the notice described in Subsection (3).
+1080 (2)(a) Within 31 days after the day on which a county clerk obtains information that a
+1081 voter's address has changed, if it appears that the voter still resides within the same
+1082 county, the county clerk shall:
+1083 (i) change the official register to show the voter's new address; and
+- 32 -
+
+03-04 18:08 3rd Sub. (Cherry) H.B. 270
+1084 (ii) send to the voter, by forwardable mail, the notice described in Subsection (3).
+1085 (b) When a county clerk obtains information that a voter's address has changed and it
+1086 appears that the voter now resides in a different county, the county clerk shall verify
+1087 the changed residence by sending to the voter, by forwardable mail, the notice
+1088 described in Subsection (3), printed on a postage prepaid, preaddressed return form.
+1089 (3)(a) Each county clerk shall use substantially the following form to notify voters whose
+1090 addresses have changed:
+1091 "VOTER REGISTRATION NOTICE
+1092 We have been notified that your residence has changed. Please read, complete, and
+1093 return this form so that we can update our voter registration records. What is your current
+1094 street address?
+1095 ___________________________________________________________________________
+1096 Street City County State Zip
+1097 What is your current phone number (optional)?________________________________
+1098 What is your current email address (optional)?_________________________________
+1099 If you have not changed your residence, or have moved but stayed within the same
+1100 county, you must complete and return this form to the county clerk so that it is received by the
+1101 county clerk before 5 p.m. no later than 30 days before the date of the election. If you fail to
+1102 return this form within that time:
+1103 - you may be required to show evidence of your address to the poll worker before being
+1104 allowed to vote in either of the next two regular general elections; or
+1105 - if you fail to vote at least once, from the date this notice was mailed until the passing of
+1106 two regular general elections, you will no longer be registered to vote. If you have changed
+1107 your residence and have moved to a different county in Utah, you may register to vote by
+1108 contacting the county clerk in your county.
+1109 ________________________________________
+1110 Signature of Voter
+1111 PRIVACY INFORMATION
+1112 Voter registration records contain some information that is available to the public, such
+1113 as your voter identification number and address. Your name and age range are available only
+1114 to a political party with which you choose to affiliate, if any, or an authorized government
+1115 entity. Your date of birth, driver license number, state identification card number, and social
+1116 security number are available only to an authorized government entity. Your email address and
+1117 phone number are also only available to an authorized government entity, unless you have
+- 33 -
+
+3rd Sub. (Cherry) H.B. 270 03-04 18:08
+1118 consented, above, to disclose them to the political party with which you choose to affiliate.
+1119 REQUEST FOR ADDITIONAL PRIVACY PROTECTION
+1120 In addition to the protections provided above, you may request designation as an at-risk
+1121 voter by submitting to the county clerk, either with this registration form or at a later time, an
+1122 at-risk voter request form, together with the verification required by law, indicating that:
+1123 • you are or are likely to be, or that you reside with a person who is or is likely to be, a
+1124 victim of domestic violence or dating violence;
+1125 • you are, or reside with a person who is, a law enforcement officer, a public figure, or
+1126 protected by a protective order or a protection order; or
+1127 • you are, or are a qualified family member of, a remotely-deployed member of the armed
+1128 forces.
+1129 If, based on your at-risk voter request form and the required verification, the county clerk
+1130 designates you as an at-risk voter, your entire voter registration record will be withheld from
+1131 all persons other than an authorized government entity.".
+1132 [Voter registration records contain some information that is available to the public, such as
+1133 your name and address, some information that is available only to government entities, and
+1134 some information that is available only to certain third parties in accordance with the
+1135 requirements of law.
+1136 Your driver license number, identification card number, social security number, email
+1137 address, full date of birth, and phone number are available only to government entities. Your
+1138 year of birth is available to political parties, candidates for public office, certain third parties,
+1139 and their contractors, employees, and volunteers, in accordance with the requirements of law.
+1140 You may request that all information on your voter registration records be withheld
+1141 from all persons other than government entities, political parties, candidates for public office,
+1142 and their contractors, employees, and volunteers, by indicating here:
+1143 _____ Yes, I request that all information on my voter registration records be withheld
+1144 from all persons other than government entities, political parties, candidates for public office,
+1145 and their contractors, employees, and volunteers.
+1146 REQUEST FOR ADDITIONAL PRIVACY PROTECTION
+1147 In addition to the protections provided above, you may request that identifying
+1148 information on your voter registration records be withheld from all political parties, candidates
+1149 for public office, and their contractors, employees, and volunteers, by submitting a
+1150 withholding request form, and any required verification, as described in the following
+1151 paragraphs.
+- 34 -
+
+03-04 18:08 3rd Sub. (Cherry) H.B. 270
+1152 A person may request that identifying information on the person's voter registration
+1153 records be withheld from all political parties, candidates for public office, and their
+1154 contractors, employees, and volunteers, by submitting a withholding request form with this
+1155 registration record, or to the lieutenant governor or a county clerk, if the person is or is likely
+1156 to be, or resides with a person who is or is likely to be, a victim of domestic violence or dating
+1157 violence.
+1158 A person may request that identifying information on the person's voter registration
+1159 records be withheld from all political parties, candidates for public office, and their
+1160 contractors, employees, and volunteers, by submitting a withholding request form and any
+1161 required verification with this registration form, or to the lieutenant governor or a county clerk,
+1162 if the person is, or resides with a person who is, a law enforcement officer, a member of the
+1163 armed forces, a public figure, or protected by a protective order or a protection order."]
+1164 (b) The form described in Subsection (3)(a) shall also include a section in substantially the
+1165 following form:
+1166 ------------------------------------------------------------------------------------------------------------------
+1167 BALLOT NOTIFICATIONS
+1168 If you have provided a phone number or email address, you can receive notifications by
+1169 text message or email regarding the status of a ballot that is mailed to you or a ballot that you
+1170 deposit in the mail or in a ballot drop box, by indicating here:
+1171 ______ Yes, I would like to receive electronic notifications regarding the status of my
+1172 ballot.
+1173 ------------------------------------------------------------------------------------------------------------------
+1174 (4)(a) Except as provided in Subsection (4)(b), the county clerk may not remove the
+1175 names of any voters from the official register during the 90 days before a regular
+1176 primary election or the 90 days before a regular general election.
+1177 (b) The county clerk may remove the names of voters from the official register during
+1178 the 90 days before a regular primary election or the 90 days before a regular general
+1179 election if:
+1180 (i) the voter requests, in writing, that the voter's name be removed; or
+1181 (ii) the voter dies.
+1182 (c)(i) After a county clerk mails a notice under this section, the county clerk shall,
+1183 unless otherwise prohibited by law, list that voter as inactive.
+1184 (ii) If a county clerk receives a returned voter identification card, determines that
+1185 there was no clerical error causing the card to be returned, and has no further
+- 35 -
+
+3rd Sub. (Cherry) H.B. 270 03-04 18:08
+1186 information to contact the voter, the county clerk shall, unless otherwise
+1187 prohibited by law, list that voter as inactive.
+1188 (iii) An inactive voter may vote, sign petitions, and have all other privileges of a
+1189 registered voter.
+1190 (iv) A county is not required to:
+1191 (A) send routine mailings to an inactive voter; or
+1192 (B) count inactive voters when dividing precincts and preparing supplies.
+1193 [(5) The lieutenant governor shall make available to a county clerk United States Social
+1194 Security Administration data received by the lieutenant governor regarding deceased
+1195 individuals.]
+1196 [(6) A county clerk shall, within ten business days after the day on which the county clerk
+1197 receives the information described in Subsection (5) or Subsections 26B-8-114(11) and
+1198 (12) relating to a decedent whose name appears on the official register, remove the
+1199 decedent's name from the official register.]
+1200 [(7) Ninety days before each primary and general election the lieutenant governor shall
+1201 compare the information the lieutenant governor has received under Subsection
+1202 26B-8-114(11) with the official register of voters to ensure that all deceased voters have
+1203 been removed from the official register.]
+1204 Section 7. Section 20A-2-601 is enacted to read:
+1205 20A-2-601 . Definitions.
+1206 As used in this part:
+1207 (1) "Age range" means one of the following age ranges within which a voter's age falls:
+1208 (a) 18 through 19 years old;
+1209 (b) 20 through 22 years old;
+1210 (c) 23 through 25 years old;
+1211 (d) 26 through 30 years old;
+1212 (e) 31 through 35 years old;
+1213 (f) 36 through 40 years old;
+1214 (g) 41 through 45 years old;
+1215 (h) 46 through 55 years old; or
+1216 (i) an age range above the age range described in Subsection(1)(h), in increasing 10-year
+1217 increments.
+1218 (2)(a) "At-risk voter" means:
+1219 (i) a voter who is designated as an at-risk voter under Subsection 20A-2-607(2) or
+- 36 -
+
+03-04 18:08 3rd Sub. (Cherry) H.B. 270
+1220 (6), regardless of whether the voter files a subsequent voter registration form after
+1221 receiving the designation, unless the voter loses status as an at-risk voter:
+1222 (A) under Subsection 20A-2-607(7)(b); or
+1223 (B) by requesting that the lieutenant governor or county clerk remove the voter's
+1224 status as an at-risk voter; or
+1225 (ii) a preregistered voter.
+1226 (b) "At-risk voter," before the lieutenant governor takes the action described in
+1227 Subsection 20A-2-602(2), includes a voter with a segregated record.
+1228 (3)(a) "Candidate for public office" means an individual:
+1229 (i) who files a declaration of candidacy for a public office;
+1230 (ii) who files a notice of intent to gather signatures under Section 20A-9-408; or
+1231 (iii) who is employed by, under contract with, or a volunteer of, an individual
+1232 described in Subsection (3)(a)(i) or (ii), who is authorized to act on behalf of the
+1233 individual described in Subsection (3)(a)(i) or (ii) for political purposes.
+1234 (b) "Candidate for public office" does not include:
+1235 (i) an individual described in Subsection (3)(a)(i) or (ii) who is eliminated as a
+1236 candidate for:
+1237 (A) failure to qualify for the primary election ballot via signature-gathering or
+1238 convention;
+1239 (B) failure to advance to the general election; or
+1240 (C) any other reason provided by law; or
+1241 (ii) an individual who is employed by, under contract with, or a volunteer of, an
+1242 individual described in Subsection (3)(b)(i).
+1243 (4) "Dating violence" means the same as that term is defined in the federal Violence
+1244 Against Women Act of 1994, as amended.
+1245 (5) "Domestic violence" means the same as that term is defined in Section 77-36-1 and the
+1246 federal Violence Against Women Act of 1994, as amended.
+1247 (6)(a) "Government entity" means:
+1248 (i) the state; or
+1249 (ii) a county, city, town, school district, special district, special service district, or
+1250 other political subdivision of the state.
+1251 (b) "Government entity" includes an agency, bureau, office, department, division, board,
+1252 commission, institution, laboratory, or other instrumentality of an entity described in
+1253 Subsection (6)(a).
+- 37 -
+
+3rd Sub. (Cherry) H.B. 270 03-04 18:08
+1254 (7) "Government official" means:
+1255 (a) an elected or appointed officer of a government entity; or
+1256 (b) an employee of a government entity.
+1257 (8) "Political party" means the same as that term is defined in Section 20A-1-102.
+1258 (9) "Public office" means the offices of governor, lieutenant governor, attorney general,
+1259 state auditor, state treasurer, state senator, state representative, state school board, or an
+1260 elective office of a local political subdivision.
+1261 (10) "Public registered voter" means a registered voter who is not an at-risk voter.
+1262 (11) "Qualified family member," when used in relation to a remotely-deployed member of
+1263 the armed forces, means an individual who:
+1264 (a) resides with the remotely-deployed member of the armed forces; or
+1265 (b) would reside with the remotely-deployed member of the armed forces, but for the
+1266 deployment.
+1267 (12) "Remotely-deployed member of the armed forces" means a member of the armed
+1268 forces, as defined in Section 20A-1-513, who is deployed to a location where the
+1269 member of the armed forces would not live but for the deployment.
+1270 (13) "Segregated record" means a voter registration record that was classified as a private
+1271 record by a voter:
+1272 (a) via the method that existed before May 12, 2020; or
+1273 (b) via a method that existed on or after May 12, 2020, other than the method of
+1274 submitting a withholding request form.
+1275 (14) "Standard voter data" means the following information from a voter registration record:
+1276 (a) the voter's voter identification number and federal information processing series
+1277 geographic code;
+1278 (b) the voter's complete residential address, including the unit type and number;
+1279 (c) the voter's county of residence;
+1280 (d) the voter's mailing address, including the city;
+1281 (e) the voter's precinct, congressional district, state House of Representatives district,
+1282 state Senate district, State School Board district, local school board district, county
+1283 council district, and city council district;
+1284 (f) the voter's party affiliation or status as unaffiliated;
+1285 (g) the voter's status as active or otherwise;
+1286 (h) the last day on which the voter's voter registration record was updated; and
+1287 (i) the voter's voting history for the preceding eight years;
+- 38 -
+
+03-04 18:08 3rd Sub. (Cherry) H.B. 270
+1288 (15) "Withheld status" means the status granted, before May 7, 2025, to the voter
+1289 registration record of a voter that prevented the disclosure of the voter registration
+1290 record to a person other than an official or employee of a government entity acting in the
+1291 official's or employee's capacity as an official or employee of a governmental entity.
+1292 Section 8. Section 20A-2-602 is enacted to read:
+1293 20A-2-602 . Change of voter registration record privacy status -- Notice --
+1294 Redesignation of status -- New voter identification number.
+1295 (1) The lieutenant governor shall, on or before June 1, 2025, mail to each voter who has a
+1296 segregated record, at the last known address of the voter, a notice that includes the
+1297 following information:
+1298 (a) that the privacy status of the voter's voter registration record will change on March 1,
+1299 2027, and, unless the voter applies for and receives designation as an at-risk voter
+1300 before March 1, 2027, the voter will be redesignated as a public registered voter on
+1301 that date;
+1302 (b) that, as a public registered voter:
+1303 (i) the following information from the voter's voter registration record is public:
+1304 (A) the voter's voter identification number and federal information processing
+1305 series geographic code;
+1306 (B) the voter's complete residential address, including the unit type and number;
+1307 (C) the voter's county of residence;
+1308 (D) the voter's mailing address, including the city;
+1309 (E) the voter's precinct, congressional district, state House of Representatives
+1310 district, state Senate district, State School Board district, local school board
+1311 district, county council district, and city council district;
+1312 (F) the voter's party affiliation or status as unaffiliated;
+1313 (G) the voter's status as an active or inactive voter;
+1314 (H) the last day on which the voter's voter registration record was updated; and
+1315 (I) the voter's voting history for the preceding eight years; and
+1316 (ii) in addition to, and in connection with, the information described in Subsection
+1317 (1)(b)(i), a political party with which the voter is affiliated, if any, will be given
+1318 the voter's:
+1319 (A) first, middle, and last name, including any suffix; and
+1320 (B) age range;
+1321 (c) that:
+- 39 -
+
+3rd Sub. (Cherry) H.B. 270 03-04 18:08
+1322 (i) the voter may apply for designation as an at-risk voter in accordance with Section
+1323 20A-2-607; and
+1324 (ii) if the voter is designated as an at-risk voter under Section 20A-2-607, the voter's
+1325 entire voter registration record will be withheld from all persons other than an
+1326 authorized government entity;
+1327 (d) instructions on how the voter may apply for designation as an at-risk voter; and
+1328 (e) information on how the voter may obtain a copy of the at-risk voter request form,
+1329 described in Section 20A-2-607, online or by mail.
+1330 (2) Unless, before March 1, 2027, a voter with a segregated record applies for and receives
+1331 designation as an at-risk voter under Subsections 20A-2-607(5) and (6), the lieutenant
+1332 governor or a county clerk shall, on March 1, 2027, designate a voter who has a
+1333 segregated record as a public registered voter.
+1334 (3) On March 1, 2027, each county clerk shall, under the direction of the lieutenant
+1335 governor:
+1336 (a) assign a new voter identification number to each registered voter in Utah; and
+1337 (b) ensure that the new voter identification number:
+1338 (i) is not the same as a number previously assigned to the registered voter; and
+1339 (ii) cannot be used, by the number alone, to identify the voter.
+1340 (4) On or before April 1, 2027, the lieutenant governor shall provide to a state political
+1341 party, free of charge, a list of the following:
+1342 (a) the name of each public registered voter who is affiliated with the state political party;
+1343 (b) the new voter identification number assigned, under Subsection (3)(a), to a voter
+1344 described in Subsection (4)(a); and
+1345 (c) the identification number that was assigned to a voter described in Subsection (4)(a)
+1346 before the new voter identification number was assigned to the voter.
+1347 Section 9. Section 20A-2-603 is enacted to read:
+1348 20A-2-603 . General request for voter registration records.
+1349 Except as otherwise provided in this section or another express provision of law, upon
+1350 receiving a request from a person for voter registration records, the lieutenant governor or a
+1351 county clerk:
+1352 (1) shall disclose to the person the standard voter data from a public registered voter's voter
+1353 registration record; and
+1354 (2) may not disclose to the person:
+1355 (a) a voter's name or any other information from the public registered voter's voter
+- 40 -
+
+03-04 18:08 3rd Sub. (Cherry) H.B. 270
+1356 registration record that is not standard voter data; or
+1357 (b) any information from an at-risk voter's voter registration record.
+1358 Section 10. Section 20A-2-604 is enacted to read:
+1359 20A-2-604 . Request for voter registration records by a political party.
+1360 (1) Except as otherwise provided in this section or another express provision of law, upon
+1361 receiving a request from a political party for voter registration records, the lieutenant
+1362 governor or a county clerk:
+1363 (a) for each public registered voter who is not affiliated with the political party:
+1364 (i) shall provide to the political party the voter's standard voter data; and
+1365 (ii) may not provide to the political party any information relating to the voter other
+1366 than the voter's standard voter data;
+1367 (b) for each public registered voter who is affiliated with the political party:
+1368 (i) shall, subject to Subsections (2) and (3), and except as provided in Subsection (4),
+1369 provide to the political party:
+1370 (A) the voter's full name;
+1371 (B) the voter's age range;
+1372 (C) subject to Subsection (5), the voter's phone number;
+1373 (D) subject to Subsection (5), the voter's email address; and
+1374 (E) the voter's standard voter data; and
+1375 (ii) may not provide to the political party any information relating to the voter other
+1376 than the information described in Subsection (1)(b)(i);
+1377 (c) may not disclose to the political party any information from the voter registration
+1378 record of an at-risk voter; and
+1379 (d) shall provide the following information to the political party:
+1380 (i) for the entire state:
+1381 (A) the total number of at-risk voters in the state; and
+1382 (B) the total number of at-risk voters in the state who are affiliated with the
+1383 political party; and
+1384 (ii) for each state House of Representatives district in the state:
+1385 (A) the total number of at-risk voters in the district; and
+1386 (B) the total number of at-risk voters in the district who are affiliated with the
+1387 political party.
+1388 (2) A political party, or an agent of a political party, that receives information under
+1389 Subsection (1)(b)(i) or (c)(i):
+- 41 -
+
+3rd Sub. (Cherry) H.B. 270 03-04 18:08
+1390 (a) shall ensure, using industry standard security measures, that the information may not
+1391 be accessed by a person other than the political party, an authorized agent of the
+1392 political party, or an authorized candidate described in Subsection (2)(c);
+1393 (b) may only use the information, in connection with a voter's name:
+1394 (i) to communicate with an individual who is affiliated with the political party in
+1395 relation to the business of the political party or a political purpose;
+1396 (ii) to verify that the voter is a member of the political party;
+1397 (iii) to conduct demographic and other analysis for political purposes; or
+1398 (iv) as provided in Subsection (2)(c);
+1399 (c) may grant access to the information to a candidate for public office who is affiliated
+1400 with the political party, for a political purpose relating to the candidate's campaign
+1401 for public office, if the candidate agrees:
+1402 (i) not to use or share the information for a reason other than a reason described in
+1403 this Subsection (2)(c) or, as directed by the political party, a reason described in
+1404 Subsections (2)(b)(i) through (iii); and
+1405 (ii) to ensure, using industry standard security measures, that the information may not
+1406 be accessed by a person other than the candidate, the political party, or an
+1407 authorized agent of the political party;
+1408 (d) may not:
+1409 (i) use or share the information, in connection with a voter's name, for a purpose
+1410 other than a purpose described in Subsection (2)(b); or
+1411 (ii) grant access to the information to a person other than:
+1412 (A) an authorized agent of the political party; or
+1413 (B) in accordance with Subsection (2)(c), a candidate for public office who is
+1414 affiliated with the political party;
+1415 (e) notwithstanding Subsection (2)(a), (b), or (c), may not grant access to the
+1416 information or share the information with a person whom the political party believes:
+1417 (i) will use or share the information in a manner other than a manner described in
+1418 Subsection (2)(b); or
+1419 (ii) will not comply with Subsection (2)(a) or (2)(c)(ii); and
+1420 (f) may limit access by an authorized agent or authorized candidate to only the portion
+1421 of the information needed for the authorized agent or authorized candidate to fulfill a
+1422 purpose for which the authorized agent or authorized candidate is:
+1423 (i) permitted by law to use the information; and
+- 42 -
+
+03-04 18:08 3rd Sub. (Cherry) H.B. 270
+1424 (ii) authorized by the state political party to use the information.
+1425 (3) Before providing the information described in Subsection (1)(b)(i) or (c)(i) to a political
+1426 party:
+1427 (a) the lieutenant governor or county clerk shall verify that the individual requesting the
+1428 information on behalf of the political party is an authorized agent of the political
+1429 party; and
+1430 (b) the individual requesting the information under Subsection (3)(a) shall sign a request
+1431 form that includes:
+1432 (i) the name, address, and telephone number of the political party that is seeking the
+1433 information;
+1434 (ii) the name, address, and telephone number of the individual;
+1435 (iii) a statement that the individual is an authorized agent of the political party and
+1436 has presented to the lieutenant governor or the county clerk valid verification that
+1437 the individual is an authorized agent of the political party;
+1438 (iv) a statement that the political party and the individual will comply with the
+1439 requirements described in Subsection (2);
+1440 (v) a statement that the political party, or an agent of the political party, will not
+1441 provide or use the information obtained from the list of registered voters in a
+1442 manner that is prohibited by law;
+1443 (vi) a statement that obtaining the information under false pretenses, or providing or
+1444 using the information in a manner that is prohibited by law, is punishable as a
+1445 class A misdemeanor and by a civil fine; and
+1446 (vii) notice that if a person makes a false statement in the request form, the person is
+1447 punishable by law under Section 76-8-504.
+1448 (4) The lieutenant governor or a county clerk may not disclose the information described in
+1449 Subsection (1)(b)(i) or (c)(i) to a person requesting the information under this section if
+1450 the lieutenant governor or county clerk reasonably believes that the person:
+1451 (a) is not a political party or an agent of the political party; or
+1452 (b) will provide or use the information in a manner prohibited by law.
+1453 (5)(a) A political party with which a public registered voter chooses to affiliate:
+1454 (i) will receive the public registered voter's phone number, under Subsection
+1455 (1)(b)(i)(C), only if the voter consents, on the voter's voter registration form, to
+1456 receive notifications from the political party by text to the phone number indicated
+1457 on the form; and
+- 43 -
+
+3rd Sub. (Cherry) H.B. 270 03-04 18:08
+1458 (ii) will receive the public registered voter's email address, under Subsection
+1459 (1)(b)(i)(D), only if the voter consents, on the voter's voter registration form, to
+1460 receive notifications from the political party to the email address indicated on the
+1461 form.
+1462 (b) If an at-risk voter consents, on the voter's voter registration form, to provide the
+1463 political party with which the voter chooses to affiliate with the voter's phone number
+1464 or email address, the county clerk shall confirm with the at-risk voter the information
+1465 that the at-risk voter desires to disclose before the county clerk discloses the
+1466 information.
+1467 Section 11. Section 20A-2-605 is enacted to read:
+1468 20A-2-605 . Voter registration list -- Subscription -- Application -- Requirements
+1469 -- Confirmation of political party affiliation.
+1470 (1) As used in this section, "subscription" means the two-year subscription described in this
+1471 section for a political party to receive multiple releases of the voter registration list in
+1472 accordance with the requirements of this section.
+1473 (2) A state political party may subscribe to receive multiple releases of the voter
+1474 registration list from the lieutenant governor as described in this section.
+1475 (3) The subscription:
+1476 (a) is for a two-year period, beginning on January 1 of an odd numbered year and ending
+1477 on December 31 of the following even-numbered year; and
+1478 (b) is for an electronic release of the voter registration list, containing only the
+1479 information available to the political party, as described in Section 20A-2-604,
+1480 occurring as follows:
+1481 (i) in an odd-numbered year:
+1482 (A) on the last business day in April;
+1483 (B) 14 calendar days before the date on the municipal primary election;
+1484 (C) 14 calendar days before the date on the municipal general election; and
+1485 (D) the last business day in November;
+1486 (ii) in an even-numbered year:
+1487 (A) if the political party holds a caucus, six business days before the day of the
+1488 political party's caucus;
+1489 (B) the first business day after the day of the political party's convention;
+1490 (C) 14 calendar days before the date of the regular primary election;
+1491 (D) 35 calendar days before the date of the regular general election; and
+- 44 -
+
+03-04 18:08 3rd Sub. (Cherry) H.B. 270
+1492 (E) 14 calendar days before the date of the regular general election; and
+1493 (iii) on one other occasion during the two-year subscription period, as specified by
+1494 the political party.
+1495 (4) To apply for the subscription, a state political party shall:
+1496 (a) pay a subscription fee set by the lieutenant governor in accordance with Section
+1497 63J-1-504;
+1498 (b) submit to the lieutenant governor a written document, signed by the party liaison,
+1499 that:
+1500 (i) includes the statements and notice described in Subsection 20A-2-604(3);
+1501 (ii) indicates that the political party agrees to be bound by the written document with
+1502 respect to each release of the voter registration list received by the political party;
+1503 and
+1504 (iii) states that the political party has a data privacy policy in place to ensure
+1505 compliance with the requirements described in Subsection 20A-2-604(2).
+1506 (5) Except as provided in Subsection (7), the lieutenant governor shall grant an application
+1507 made by a political party under Subsection (4).
+1508 (6) The lieutenant governor may cancel a subscription, without refunding any portion of the
+1509 subscription fee, if the political party:
+1510 (a) fails to comply with the requirements of Subsection 20A-2-604(2); or
+1511 (b) uses or releases the information provided to the political party under this part in a
+1512 manner that is not permitted by law.
+1513 (7) The lieutenant governor may refuse to grant a subscription to a political party that:
+1514 (a) violates the requirements of Section 20-2-604; or
+1515 (b) uses or releases the information provided to the political party under this part in a
+1516 manner that is not permitted by law; or
+1517 (c) the lieutenant governor has reason to believe will engage in the conduct described in
+1518 Subsections (7)(a) or (b).
+1519 (8) Each year, on or before the fifth business day of the year, the party liaison of a state
+1520 political party that has a subscription shall provide the lieutenant with written notice of:
+1521 (a) the name, title, and email address of three agents of the political party that will
+1522 receive an electronic copy of the information released to the political party under
+1523 Subsection (3)(b) and any additional releases paid for by the party separately; and
+1524 (b) in an even-numbered year, the day on which the political party will hold a caucus, if
+1525 any.
+- 45 -
+
+3rd Sub. (Cherry) H.B. 270 03-04 18:08
+1526 (9) Beginning no later than January 1, 2026, the lieutenant governor will provide a political
+1527 party with the capability, on the lieutenant governor's website, to verify that an
+1528 individual is affiliated with the political party by entering only the individual's name and
+1529 address.
+1530 Section 12. Section 20A-2-606 is enacted to read:
+1531 20A-2-606 . Request for voter registration records by a government official.
+1532 (1) Except as otherwise provided in this section or another express provision of law, upon
+1533 request by a government official acting in the government official's capacity as a
+1534 government official, the lieutenant governor or a county clerk:
+1535 (a) shall disclose to the government official the information in a voter registration record
+1536 necessary to permit the government official to fulfill a duty of the government
+1537 official; and
+1538 (b) may not disclose to the government official the information in a voter registration
+1539 record that is not necessary to permit the government official to fulfill a duty of the
+1540 government official.
+1541 (2) A government official that receives information described in Subsection (1)(a) under
+1542 this section:
+1543 (a) shall ensure, using industry standard security measures, that the information may not
+1544 be accessed by a person other than the government official or the government entity
+1545 that the government official represents;
+1546 (b) may only use the information to the extent necessary to fulfill a duty of the
+1547 government official; and
+1548 (c) may not disclose the information to a person other than a person needing the
+1549 information to fulfill a duty of the government official or the government entity that
+1550 the government official represents.
+1551 (3) Before providing the information described in Subsection (1)(a) to a government
+1552 official:
+1553 (a) the lieutenant governor or county clerk shall verify that:
+1554 (i) the person requesting the information is a government official; and
+1555 (ii) it is necessary to provide the information requested to permit the government
+1556 official to fulfill a duty of the government official; and
+1557 (b) the government official requesting the information shall sign a request form that
+1558 includes:
+1559 (i) the name, address, and telephone number of the government official;
+- 46 -
+
+03-04 18:08 3rd Sub. (Cherry) H.B. 270
+1560 (ii) the government official's position or title;
+1561 (iii) a description of the information requested;
+1562 (iv) a description of the duty of the government official that requires the requested
+1563 information;
+1564 (v) a statement that the government official will ensure, using industry standard
+1565 security measures, that the information may not be accessed by a person other
+1566 than the government official or the government entity that the government official
+1567 represents;
+1568 (vi) a statement that the government official will only use the information to the
+1569 extent necessary to fulfill a duty of the government official;
+1570 (vii) an assertion that the government official will not provide or use the information
+1571 obtained from the voter registration records in a manner that is prohibited by law;
+1572 (viii) a statement that obtaining the information under false pretenses, or providing or
+1573 using the information from the voter registration records in a manner that is
+1574 prohibited by law, is punishable as a class A misdemeanor and a civil fine; and
+1575 (ix) notice that if the person signing the request form makes a false statement in the
+1576 request form, the person is punishable by law under Section 76-8-504.
+1577 (4) The lieutenant governor or a county clerk may not disclose the information under this
+1578 section if the lieutenant governor or county clerk reasonably believes that the person:
+1579 (a) is not a government official;
+1580 (b) does not need the information requested to fulfill a duty of the government official; or
+1581 (c) will provide or use the information in a manner prohibited by law.
+1582 Section 13. Section 20A-2-607 is enacted to read:
+1583 20A-2-607 . At-risk registered voter -- Application -- Designation -- Change of
+1584 status.
+1585 (1) Except to the extent expressly authorized in this part or otherwise expressly provided by
+1586 law, the lieutenant governor or a county clerk may not disclose an at-risk voter's voter
+1587 registration record, or any information from an at-risk voter's voter registration record.
+1588 (2) On May 7, 2025, each county clerk shall designate as an at-risk voter each voter whose
+1589 voter registration record had withheld status on May 6, 2025, for one of the following
+1590 reasons:
+1591 (a) the voter:
+1592 (i) submitted a withholding request form with the individual's voter registration
+1593 record, or to the lieutenant governor or a county clerk; and
+- 47 -
+
+3rd Sub. (Cherry) H.B. 270 03-04 18:08
+1594 (ii) indicated on the form that the voter, or an individual who resides with the voter,
+1595 is a victim of domestic violence or dating violence or is likely to be a victim of
+1596 domestic violence or dating violence; or
+1597 (b) the voter:
+1598 (i) submitted a withholding request form:
+1599 (A) with the individual's voter registration record;
+1600 (B) to the lieutenant governor; or
+1601 (C) to a county clerk; and
+1602 (ii) indicated on the form and provided verification that the voter, or an individual
+1603 who resides with the voter, is a law enforcement officer, a member of the armed
+1604 forces as defined in Section 20A-1-513, a public figure, or protected by a
+1605 protective order or protection order.
+1606 (3)(a) The lieutenant governor shall design and distribute an at-risk voter request form to
+1607 each election officer and to each agency that provides a voter registration form.
+1608 (b) The director of elections within the Office of the Lieutenant Governor may make
+1609 rules, in accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act,
+1610 establishing requirements for providing the proof described in Subsections (5)(a)(ii),
+1611 (b)(ii), and (c)(ii).
+1612 (4) The following may not encourage an individual to submit, or discourage an individual
+1613 from submitting, an at-risk voter request form:
+1614 (a) an election officer;
+1615 (b) an agency described in Subsection (3)(a); or
+1616 (c) an employee of a person described in Subsection (4)(a) or (b).
+1617 (5) A voter may apply for designation as an at-risk voter by submitting, either with the
+1618 voter's voter registration form, or separately to the lieutenant governor or a county clerk:
+1619 (a)(i) an at-risk voter request form indicating that the voter, or an individual who
+1620 resides with the voter, is a victim of domestic violence or dating violence or is
+1621 likely to be a victim of domestic violence or dating violence; and
+1622 (ii) in accordance with any rules made under Subsection (3)(b), proof of the
+1623 indication described in Subsection (5)(a)(i) in the form of a sworn affidavit where
+1624 the voter swears to the following statement:
+1625 "I am applying for designation as an at-risk voter because either myself, or
+1626 someone who resides with me, is a victim of domestic violence or dating violence
+1627 or is likely to be a victim of domestic violence or dating violence.";
+- 48 -
+
+03-04 18:08 3rd Sub. (Cherry) H.B. 270
+1628 (b)(i) an at-risk voter request form indicating that the voter, or an individual who
+1629 resides with the voter, is a law enforcement officer, a public figure, or protected
+1630 by a protective order or protection order; and
+1631 (ii) in accordance with any rules made under Subsection (3)(b), proof of the
+1632 indication described in Subsection (5)(b)(i); or
+1633 (c)(i) an at-risk voter request form indicating that the voter is, or is a qualified family
+1634 member of, a remotely-deployed member of the armed forces; and
+1635 (ii) in accordance with any rules made under Subsection (3)(b), proof of the
+1636 indication described in Subsection (5)(c)(i).
+1637 (6) Beginning on May 7, 2025, a county clerk or the lieutenant governor shall designate a
+1638 voter as an at-risk voter if the voter:
+1639 (a)(i) is a victim of domestic violence or dating violence or is likely to be a victim of
+1640 domestic violence or dating violence;
+1641 (ii) is, or resides with an individual who is, a law enforcement officer, a public figure,
+1642 or protected by a protective order or protection order; or
+1643 (iii) is, or is a qualified family member of, a remotely-deployed member of the armed
+1644 forces; and
+1645 (b) complies with Subsection (5).
+1646 (7) A county clerk shall, beginning in 2030, and every five years after 2030, before July 15:
+1647 (a) mail to each voter who, for at least the last year, has been designated as an at-risk
+1648 voter:
+1649 (i) notice that the voter is designated as an at-risk voter and the grounds for the
+1650 designation;
+1651 (ii) a list of the grounds for designating a voter as an at-risk voter;
+1652 (iii) an inquiry regarding whether the voter still qualifies as an at-risk voter; and
+1653 (iv) a self-addressed envelope, with postage prepaid, for the voter to mail the voter's
+1654 response to the inquiry described in Subsection (7)(a)(iii); and
+1655 (b) remove the designation of a voter as an at-risk voter if the voter responds that the
+1656 voter no longer qualifies as an at-risk voter.
+1657 Section 14. Section 20A-2-608 is enacted to read:
+1658 20A-2-608 . Applicability and enforcement.
+1659 (1) This part does not govern or restrict the release of a voter registration record:
+1660 (a) to an election officer;
+1661 (b) for a purpose relating to voter registration or the administration of an election;
+- 49 -
+
+3rd Sub. (Cherry) H.B. 270 03-04 18:08
+1662 (c) to the federal government to comply with, or verify compliance with, the
+1663 requirements of law;
+1664 (d) pursuant to an order of a court with jurisdiction; or
+1665 (e) to a federal, state, or local law enforcement agency for a legitimate law enforcement
+1666 purpose.
+1667 (2) It is unlawful for a person to:
+1668 (a) obtain information from the list of registered voters under false pretenses;
+1669 (b) obtain or use information from the list of registered voters in a manner that is not
+1670 permitted by law; or
+1671 (c) disclose information from the list of registered voters in a manner that is not
+1672 permitted by law.
+1673 (3) A violation of Subsection (2) is a class A misdemeanor.
+1674 Section 15. Section 20A-3a-401 is amended to read:
+1675 20A-3a-401 . Custody of voted ballots mailed or deposited in a ballot drop box --
+1676 Disposition -- Notice -- Disclosures relating to unresolved ballots.
+1677 (1) This section governs ballots returned by mail or via a ballot drop box.
+1678 (2)(a) Poll workers shall open return envelopes containing manual ballots that are in the
+1679 custody of the poll workers in accordance with this section.
+1680 (b) The poll workers shall, first, compare the signature of the voter on the affidavit of the
+1681 return envelope to the signature of the voter in the voter registration records.
+1682 (3) After complying with Subsection (2), the poll workers shall determine whether:
+1683 (a) the signatures correspond;
+1684 (b) the affidavit is sufficient;
+1685 (c) the voter is registered to vote in the correct precinct;
+1686 (d) the voter's right to vote the ballot has been challenged;
+1687 (e) the voter has already voted in the election;
+1688 (f) the voter is required to provide valid voter identification; and
+1689 (g) if the voter is required to provide valid voter identification, whether the voter has
+1690 provided valid voter identification.
+1691 (4)(a) The poll workers shall take the action described in Subsection (4)(b) if the poll
+1692 workers determine:
+1693 (i) in accordance with the rules made under Subsection (11):
+1694 (A) that the signature on the affidavit of the return envelope is reasonably
+1695 consistent with the individual's signature in the voter registration records; or
+- 50 -
+
+03-04 18:08 3rd Sub. (Cherry) H.B. 270
+1696 (B) for an individual who checks the box described in Subsection (5)(c)(v), that
+1697 the signature is verified by alternative means;
+1698 (ii) that the affidavit is sufficient;
+1699 (iii) that the voter is registered to vote in the correct precinct;
+1700 (iv) that the voter's right to vote the ballot has not been challenged;
+1701 (v) that the voter has not already voted in the election; and
+1702 (vi) for a voter required to provide valid voter identification, that the voter has
+1703 provided valid voter identification.
+1704 (b) If the poll workers make all of the findings described in Subsection (4)(a), the poll
+1705 workers shall:
+1706 (i) remove the manual ballot from the return envelope in a manner that does not
+1707 destroy the affidavit on the return envelope;
+1708 (ii) ensure that the ballot does not unfold and is not otherwise examined in
+1709 connection with the return envelope; and
+1710 (iii) place the ballot with the other ballots to be counted.
+1711 (c) If the poll workers do not make all of the findings described in Subsection (4)(a), the
+1712 poll workers shall:
+1713 (i) disallow the vote;
+1714 (ii) without opening the return envelope, record the ballot as "rejected" and state the
+1715 reason for the rejection; and
+1716 (iii) place the return envelope, unopened, with the other rejected return envelopes.
+1717 (5)(a) If the poll workers reject an individual's ballot because the poll workers
+1718 determine, in accordance with rules made under Subsection (11), that the signature
+1719 on the return envelope is not reasonably consistent with the individual's signature in
+1720 the voter registration records, the election officer shall:
+1721 (i) contact the individual in accordance with Subsection (6); and
+1722 (ii) inform the individual:
+1723 (A) that the individual's signature is in question;
+1724 (B) how the individual may resolve the issue; and
+1725 (C) that, in order for the ballot to be counted, the individual is required to deliver
+1726 to the election officer a correctly completed affidavit, provided by the county
+1727 clerk, that meets the requirements described in Subsection (5)(c).
+1728 (b) The election officer shall ensure that the notice described in Subsection (5)(a)
+1729 includes:
+- 51 -
+
+3rd Sub. (Cherry) H.B. 270 03-04 18:08
+1730 (i) when communicating the notice by mail, a printed copy of the affidavit described
+1731 in Subsection (5)(c) and a courtesy reply envelope;
+1732 (ii) when communicating the notice electronically, a link to a copy of the affidavit
+1733 described in Subsection (5)(c) or information on how to obtain a copy of the
+1734 affidavit; or
+1735 (iii) when communicating the notice by phone, either during a direct conversation
+1736 with the voter or in a voicemail, arrangements for the voter to receive a copy of
+1737 the affidavit described in Subsection (5)(c), either in person from the clerk's
+1738 office, by mail, or electronically.
+1739 (c) An affidavit described in Subsection (5)(a)(ii)(C) shall include:
+1740 (i) an attestation that the individual voted the ballot;
+1741 (ii) a space for the individual to enter the individual's name, date of birth, and driver
+1742 license number or the last four digits of the individual's social security number;
+1743 (iii) a space for the individual to sign the affidavit;
+1744 (iv) a statement that, by signing the affidavit, the individual authorizes the lieutenant
+1745 governor's and county clerk's use of the individual's signature on the affidavit for
+1746 voter identification purposes; and
+1747 (v) a check box accompanied by language in substantially the following form: "I am
+1748 a voter with a qualifying disability under the Americans with Disabilities Act that
+1749 impacts my ability to sign my name consistently. I can provide appropriate
+1750 documentation upon request. To discuss accommodations, I can be contacted at
+1751 __________________".
+1752 (d) In order for an individual described in Subsection (5)(a) to have the individual's
+1753 ballot counted, the individual shall deliver the affidavit described in Subsection (5)(c)
+1754 to the election officer.
+1755 (e) An election officer who receives a signed affidavit under Subsection (5)(d) shall
+1756 immediately:
+1757 (i) scan the signature on the affidavit electronically and keep the signature on file in
+1758 the statewide voter registration database developed under Section 20A-2-502;
+1759 (ii) if the election officer receives the affidavit no later than 5 p.m. three days before
+1760 the day on which the canvass begins, count the individual's ballot; and
+1761 (iii) if the check box described in Subsection (5)(c)(v) is checked, comply with the
+1762 rules described in Subsection (11)(c).
+1763 (6)(a) The election officer shall, within two business days after the day on which an
+- 52 -
+
+03-04 18:08 3rd Sub. (Cherry) H.B. 270
+1764 individual's ballot is rejected, notify the individual of the rejection and the reason for
+1765 the rejection, by phone, mail, email, or [SMS ]text message, unless:
+1766 (i) the ballot is cured within one business day after the day on which the ballot is
+1767 rejected; or
+1768 (ii) the ballot is rejected because the ballot is received late or for another reason that
+1769 cannot be cured.
+1770 (b) If an individual's ballot is rejected for a reason described in Subsection (6)(a)(ii), the
+1771 election officer shall notify the individual of the rejection and the reason for the
+1772 rejection by phone, mail, email, or [SMS ]text message, within the later of:
+1773 (i) 30 days after the day of the rejection; or
+1774 (ii) 30 days after the day of the election.
+1775 (c) The election officer may, when notifying an individual by phone under this
+1776 Subsection (6), use auto-dial technology.
+1777 (7) An election officer may not count the ballot of an individual whom the election officer
+1778 contacts under Subsection (5) or (6) unless, no later than 5 p.m. three days before the
+1779 day on which the canvass begins, the election officer:
+1780 (a) receives a signed affidavit from the individual under Subsection (5); or
+1781 (b)(i) contacts the individual;
+1782 (ii) if the election officer has reason to believe that an individual, other than the voter
+1783 to whom the ballot was sent, signed the ballot affidavit, informs the individual that
+1784 it is unlawful to sign a ballot affidavit for another person, even if the person gives
+1785 permission;
+1786 (iii) verifies the identity of the individual by:
+1787 (A) requiring the individual to provide at least two types of personal identifying
+1788 information for the individual; and
+1789 (B) comparing the information provided under Subsection (7)(b)(iii)(A) to records
+1790 relating to the individual that are in the possession or control of an election
+1791 officer; and
+1792 (iv) documenting the verification described in Subsection (7)(b)(iii), by recording:
+1793 (A) the name and voter identification number of the individual contacted;
+1794 (B) the name of the individual who conducts the verification;
+1795 (C) the date and manner of the communication;
+1796 (D) the type of personal identifying information provided by the individual;
+1797 (E) a description of the records against which the personal identifying information
+- 53 -
+
+3rd Sub. (Cherry) H.B. 270 03-04 18:08
+1798 provided by the individual is compared and verified; and
+1799 (F) other information required by the lieutenant governor.
+1800 (8) The election officer shall:
+1801 (a) retain and preserve the return envelopes in the manner provided by law for the
+1802 retention and preservation of ballots voted at that election;
+1803 (b) retain and preserve the documentation described in Subsection (7)(b)(iv); and
+1804 (c) if the election officer complies with Subsection (8)(b) by including the
+1805 documentation in the voter's voter registration record, make, retain, and preserve a
+1806 record of the name and voter identification number of each voter contacted under
+1807 Subsection (7)(b).
+1808 (9)(a) The election officer shall record the following in the database used to verify
+1809 signatures:
+1810 (i) any initial rejection of a ballot under Subsection (4)(c), within one business day
+1811 after the day on which the election officer rejects the ballot; and
+1812 (ii) any resolution of a rejection of a ballot under Subsection (7), within one business
+1813 day after the day on which the ballot rejection is resolved.
+1814 (b) An election officer shall include, in the canvass report, a final report of the
+1815 disposition of all rejected and resolved ballots, including, for ballots rejected, the
+1816 following:
+1817 (i) the number of ballots rejected because the voter did not sign the voter's ballot; and
+1818 (ii) the number of ballots rejected because the voter's signatures on the ballot, and in
+1819 records on file, do not correspond.
+1820 (10) Willful failure to comply with this section constitutes willful neglect of duty under
+1821 Section 20A-5-701.
+1822 (11) The director of elections within the Office of the Lieutenant Governor shall make
+1823 rules, in accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, to
+1824 establish:
+1825 (a) criteria and processes for use by poll workers in determining if a signature
+1826 corresponds with the signature on file for the voter under Subsections (3)(a) and
+1827 (4)(a)(i)(A);
+1828 (b) training and certification requirements for election officers and employees of election
+1829 officers regarding the criteria and processes described in Subsection (11)(a); and
+1830 (c) in compliance with Title II of the Americans with Disabilities Act of 1990, 42 U.S.C.
+1831 Secs. 12131 through 12165, an alternative means of verifying the identity of an
+- 54 -
+
+03-04 18:08 3rd Sub. (Cherry) H.B. 270
+1832 individual who checks the box described in Subsection (5)(c)(v).
+1833 (12) Subject to Subsection (13), if, in response to a request, and in accordance with the
+1834 requirements of law, an election officer discloses the [name] voter identification number
+1835 or address of voters whose ballots have been rejected and not yet resolved, the election
+1836 officer shall:
+1837 (a) make the disclosure within two business days after the day on which the request is
+1838 made;
+1839 (b) respond to each request in the order the requests were made; and
+1840 (c) make each disclosure in a manner, and within a period of time, that does not reflect
+1841 favoritism to one requestor over another.
+1842 (13) A disclosure described in Subsection (12) may not include[ the name or address of a
+1843 protected individual, as defined in Subsection 20A-2-104(1).] :
+1844 (a) the name of a voter; or
+1845 (b) any information relating to an at-risk voter, as defined in Section 20A-2-601.
+1846 Section 16. Section 20A-5-410 is amended to read:
+1847 20A-5-410 . Election officer to provide voting history information and status.
+1848 (1) As used in this section, "voting history record" means the information about the
+1849 existence and status of absentee ballot requests required by this section.
+1850 (2)(a) Each election officer shall maintain, in the election officer's office, a voting
+1851 history record of those voters registered to vote in the election officer's jurisdiction.
+1852 (b) Except as it relates to a voter whose voter registration record is classified as private
+1853 under Subsection 63G-2-302(1)(k), the voting history record is a public record under
+1854 Title 63G, Chapter 2, Government Records Access and Management Act.
+1855 (3)(a) When an election officer reports voting history for an election, the election officer
+1856 shall[, for each voter whose voter registration is classified as private under
+1857 Subsection 20A-2-104(4)(h),] report the following for each at-risk voter, as defined
+1858 in Section 20A-2-601, for that election only, without disclosing the identity of the
+1859 voter:
+1860 (i) for voting by mail, the information described in Subsection (4)(a);
+1861 (ii) for early voting, the date the individual voted; and
+1862 (iii) for voting on election day, the date the individual voted.
+1863 (b) In relation to the information of [a voter whose voter registration is classified as
+1864 private under Subsection 20A-2-104(4)(h)] an at-risk voter, as defined in Section
+1865 20A-2-601, a report described in Subsection (3)(a) may not disclose, by itself or in
+- 55 -
+
+3rd Sub. (Cherry) H.B. 270 03-04 18:08
+1866 conjunction with any other public information, the voter identification number, the
+1867 identity, or any other personal identifying information of the voter.
+1868 (4) [The] Except as otherwise provided in Subsection (3), the election officer shall ensure
+1869 that the voting history record for each voting precinct contains:
+1870 (a) for voting by mail:
+1871 (i) the date that the manual ballot was mailed to the voter; and
+1872 (ii) the date that the voted manual ballot was received by the election officer;
+1873 (b) for early voting:
+1874 (i) the [name] voter identification number and address of each individual who
+1875 participated in early voting; and
+1876 (ii) the date the individual voted; and
+1877 (c) for voting on election day, the [name] voter identification number and address of each
+1878 individual who voted on election day.
+1879 (5)(a) Notwithstanding the time limits for response to a request for records under
+1880 Section 63G-2-204 or the time limits for a request for records established in any
+1881 ordinance, the election officer shall ensure that the information required by this
+1882 section is recorded and made available to the public no later than one business day
+1883 after its receipt in the election officer's office.
+1884 (b) Notwithstanding the fee requirements of Section 63G-2-203 or the fee requirements
+1885 established in any ordinance, the election officer shall make copies of the voting
+1886 history record available to the public for the actual cost of production or copying.
+1887 Section 17. Section 20A-6-105 is amended to read:
+1888 20A-6-105 . Provisional ballot envelopes.
+1889 (1) Each election officer shall ensure that provisional ballot envelopes are printed in
+1890 substantially the following form:
+1891 "AFFIRMATION
+1892 Are you a citizen of the United States of America? Yes No
+1893 Will you be 18 years old on or before election day? Yes No
+1894 If you checked "no" in response to either of the two above questions, do not complete
+1895 this form.
+1896 Name of Voter _________________________________________________________
+1897 First Middle Last
+1898 Driver License or Identification Card Number _________________________________
+1899 State of Issuance of Driver License or Identification Card Number _________________
+- 56 -
+
+03-04 18:08 3rd Sub. (Cherry) H.B. 270
+1900 Date of Birth ___________________________________________________________
+1901 Street Address of Principal Place of Residence
+1902 ______________________________________________________________________
+1903 City County State Zip Code
+1904 Telephone Number (optional) ______________________________________________
+1905 Email Address (optional)__________________________________________________
+1906 Last four digits of Social Security Number ____________________________
+1907 Last former address at which I was registered to vote (if known)
+1908 ______________________________________________________________________
+1909 City County State Zip Code
+1910 Voting Precinct (if known) _________________________________________________
+1911 I, (please print your full name)__________________________do solemnly swear or
+1912 affirm:
+1913 That I am eligible to vote in this election; that I have not voted in this election in any
+1914 other precinct; that I am eligible to vote in this precinct; and that I request that I be permitted
+1915 to vote in this precinct; and
+1916 Subject to penalty of law for false statements, that the information contained in this form
+1917 is true, and that I am a citizen of the United States and a resident of Utah, residing at the above
+1918 address; and that I am at least 18 years old and have resided in Utah for the 30 days
+1919 immediately before this election.
+1920 Signed
+1921 ______________________________________________________________________
+1922 Dated
+1923 ______________________________________________________________________
+1924 In accordance with Section 20A-3a-506, wilfully providing false information above is a
+1925 class B misdemeanor under Utah law and is punishable by imprisonment and by fine.
+1926 PRIVACY INFORMATION
+1927 Voter registration records contain some information that is available to the public, such
+1928 as your voter identification number and address. Your name and age range are available only
+1929 to a political party with which you choose to affiliate, if any, or an authorized government
+1930 entity. Your date of birth, driver license number, state identification card number, and social
+1931 security number are available only to an authorized government entity. Your email address and
+1932 phone number are also only available to an authorized government entity, unless you have
+1933 consented, above, to disclose them to the political party with which you choose to affiliate.
+- 57 -
+
+3rd Sub. (Cherry) H.B. 270 03-04 18:08
+1934 REQUEST FOR ADDITIONAL PRIVACY PROTECTION
+1935 In addition to the protections provided above, you may request designation as an at-risk
+1936 voter by submitting to the county clerk, either with this registration form or at a later time, an
+1937 at-risk voter request form, together with the verification required by law, indicating that:
+1938 • you are or are likely to be, or that you reside with a person who is or is likely to be, a
+1939 victim of domestic violence or dating violence;
+1940 • you are, or reside with a person who is, a law enforcement officer, a public figure, or
+1941 protected by a protective order or a protection order; or
+1942 • you are, or are a qualified family member of, a remotely-deployed member of the armed
+1943 forces.
+1944 If, based on your at-risk voter request form and the required verification, the county clerk
+1945 designates you as an at-risk voter, your entire voter registration record will be withheld from
+1946 all persons other than an authorized government entity.
+1947 [Voter registration records contain some information that is available to the public, such as
+1948 your name and address, some information that is available only to government entities, and
+1949 some information that is available only to certain third parties in accordance with the
+1950 requirements of law.
+1951 Your driver license number, identification card number, social security number, email
+1952 address, full date of birth, and phone number are available only to government entities. Your
+1953 year of birth is available to political parties, candidates for public office, certain third parties,
+1954 and their contractors, employees, and volunteers, in accordance with the requirements of law.
+1955 You may request that all information on your voter registration records be withheld
+1956 from all persons other than government entities, political parties, candidates for public office,
+1957 and their contractors, employees, and volunteers, by indicating here:
+1958 _____ Yes, I request that all information on my voter registration records be withheld
+1959 from all persons other than government entities, political parties, candidates for public office,
+1960 and their contractors, employees, and volunteers.
+1961 REQUEST FOR ADDITIONAL PRIVACY PROTECTION
+1962 In addition to the protections provided above, you may request that identifying
+1963 information on your voter registration records be withheld from all political parties, candidates
+1964 for public office, and their contractors, employees, and volunteers, by submitting a
+1965 withholding request form, and any required verification, as described in the following
+1966 paragraphs.
+1967 A person may request that identifying information on the person's voter registration
+- 58 -
+
+03-04 18:08 3rd Sub. (Cherry) H.B. 270
+1968 records be withheld from all political parties, candidates for public office, and their
+1969 contractors, employees, and volunteers, by submitting a withholding request form with this
+1970 registration record, or to the lieutenant governor or a county clerk, if the person is or is likely
+1971 to be, or resides with a person who is or is likely to be, a victim of domestic violence or dating
+1972 violence.
+1973 A person may request that identifying information on the person's voter registration
+1974 records be withheld from all political parties, candidates for public office, and their
+1975 contractors, employees, and volunteers, by submitting a withholding request form and any
+1976 required verification with this registration form, or to the lieutenant governor or a county clerk,
+1977 if the person is, or resides with a person who is, a law enforcement officer, a member of the
+1978 armed forces, a public figure, or protected by a protective order or a protection order.]
+1979 CITIZENSHIP AFFIDAVIT
+1980 Name:
+1981 Name at birth, if different:
+1982 Place of birth:
+1983 Date of birth:
+1984 Date and place of naturalization (if applicable):
+1985 I hereby swear and affirm, under penalties for voting fraud set forth below, that I am a
+1986 citizen and that to the best of my knowledge and belief the information above is true and
+1987 correct.
+1988 ____________________________
+1989 Signature of Applicant
+1990 In accordance with Section 20A-2-401, the penalty for willfully causing, procuring, or
+1991 allowing yourself to be registered to vote if you know you are not entitled to register to vote is
+1992 up to one year in jail and a fine of up to $2,500."
+1993 (2) The provisional ballot envelope shall include:
+1994 (a) a unique number;
+1995 (b) a detachable part that includes the unique number;
+1996 (c) a telephone number, internet address, or other indicator of a means, in accordance
+1997 with Section 20A-6-105.5, where the voter can find out if the provisional ballot was
+1998 counted; and
+1999 (d) an insert containing written instructions on how a voter may sign up to receive ballot
+2000 status notifications via the ballot tracking system described in Section 20A-3a-401.5.
+2001 Section 18. Section 63G-2-301 is amended to read:
+- 59 -
+
+3rd Sub. (Cherry) H.B. 270 03-04 18:08
+2002 63G-2-301 . Public records.
+2003 (1) As used in this section:
+2004 (a) "Business address" means a single address of a governmental agency designated for
+2005 the public to contact an employee or officer of the governmental agency.
+2006 (b) "Business email address" means a single email address of a governmental agency
+2007 designated for the public to contact an employee or officer of the governmental
+2008 agency.
+2009 (c) "Business telephone number" means a single telephone number of a governmental
+2010 agency designated for the public to contact an employee or officer of the
+2011 governmental agency.
+2012 (d) "Correctional facility" means the same as that term is defined in Section 77-16b-102.
+2013 (2) The following records are public except to the extent they contain information expressly
+2014 permitted to be treated confidentially under the provisions of Subsections
+2015 63G-2-201(3)(b) and (6)(a):
+2016 (a) laws;
+2017 (b) the name, gender, gross compensation, job title, job description, business address,
+2018 business email address, business telephone number, number of hours worked per pay
+2019 period, dates of employment, and relevant education, previous employment, and
+2020 similar job qualifications of a current or former employee or officer of the
+2021 governmental entity, excluding:
+2022 (i) undercover law enforcement personnel; and
+2023 (ii) investigative personnel if disclosure could reasonably be expected to impair the
+2024 effectiveness of investigations or endanger any individual's safety;
+2025 (c) final opinions, including concurring and dissenting opinions, and orders that are
+2026 made by a governmental entity in an administrative, adjudicative, or judicial
+2027 proceeding except that if the proceedings were properly closed to the public, the
+2028 opinion and order may be withheld to the extent that they contain information that is
+2029 private, controlled, or protected;
+2030 (d) final interpretations of statutes or rules by a governmental entity unless classified as
+2031 protected as provided in Subsection 63G-2-305(17) or (18);
+2032 (e) information contained in or compiled from a transcript, minutes, or report of the open
+2033 portions of a meeting of a governmental entity as provided by Title 52, Chapter 4,
+2034 Open and Public Meetings Act, including the records of all votes of each member of
+2035 the governmental entity;
+- 60 -
+
+03-04 18:08 3rd Sub. (Cherry) H.B. 270
+2036 (f) judicial records unless a court orders the records to be restricted under the rules of
+2037 civil or criminal procedure or unless the records are private under this chapter;
+2038 (g) unless otherwise classified as private under Section 63G-2-303, records or parts of
+2039 records filed with or maintained by county recorders, clerks, treasurers, surveyors,
+2040 zoning commissions, the Division of Forestry, Fire, and State Lands, the School and
+2041 Institutional Trust Lands Administration, the Division of Oil, Gas, and Mining, the
+2042 Division of Water Rights, or other governmental entities that give public notice of:
+2043 (i) titles or encumbrances to real property;
+2044 (ii) restrictions on the use of real property;
+2045 (iii) the capacity of persons to take or convey title to real property; or
+2046 (iv) tax status for real and personal property;
+2047 (h) records of the Department of Commerce that evidence incorporations, mergers, name
+2048 changes, and uniform commercial code filings;
+2049 (i) data on individuals that would otherwise be private under this chapter if the
+2050 individual who is the subject of the record has given the governmental entity written
+2051 permission to make the records available to the public;
+2052 (j) documentation of the compensation that a governmental entity pays to a contractor or
+2053 private provider;
+2054 (k) summary data;
+2055 (l) standard voter data, as defined in Section 20A-2-601, in a voter registration [records]
+2056 record, including an individual's voting history, except for:
+2057 (i) [ ]a voter registration record or those parts of a voter registration record that are
+2058 classified as private under Subsections 63G-2-302(1)(j) through (m)[ or withheld
+2059 under Subsection 20A-2-104(7)]; or
+2060 (ii) a voter registration record of an at-risk voter, as defined in Section 20A-2-601;
+2061 (m) for an elected official, as defined in Section 11-47-102, a telephone number, if
+2062 available, and email address, if available, where that elected official may be reached
+2063 as required in Title 11, Chapter 47, Access to Elected Officials;
+2064 (n) for a school community council member, a telephone number, if available, and email
+2065 address, if available, where that elected official may be reached directly as required
+2066 in Section 53G-7-1203;
+2067 (o) annual audited financial statements of the Utah Educational Savings Plan described
+2068 in Section 53B-8a-111; and
+2069 (p) an initiative packet, as defined in Section 20A-7-101, and a referendum packet, as
+- 61 -
+
+3rd Sub. (Cherry) H.B. 270 03-04 18:08
+2070 defined in Section 20A-7-101, after the packet is submitted to a county clerk.
+2071 (3) The following records are normally public, but to the extent that a record is expressly
+2072 exempt from disclosure, access may be restricted under Subsection 63G-2-201(3)(b),
+2073 Section 63G-2-302, 63G-2-304, or 63G-2-305:
+2074 (a) administrative staff manuals, instructions to staff, and statements of policy;
+2075 (b) records documenting a contractor's or private provider's compliance with the terms
+2076 of a contract with a governmental entity;
+2077 (c) records documenting the services provided by a contractor or a private provider to
+2078 the extent the records would be public if prepared by the governmental entity;
+2079 (d) contracts entered into by a governmental entity;
+2080 (e) any account, voucher, or contract that deals with the receipt or expenditure of funds
+2081 by a governmental entity;
+2082 (f) records relating to government assistance or incentives publicly disclosed, contracted
+2083 for, or given by a governmental entity, encouraging a person to expand or relocate a
+2084 business in Utah, except as provided in Subsection 63G-2-305(35);
+2085 (g) chronological logs and initial contact reports;
+2086 (h) correspondence by and with a governmental entity in which the governmental entity
+2087 determines or states an opinion upon the rights of the state, a political subdivision,
+2088 the public, or any person;
+2089 (i) empirical data contained in drafts if:
+2090 (i) the empirical data is not reasonably available to the requester elsewhere in similar
+2091 form; and
+2092 (ii) the governmental entity is given a reasonable opportunity to correct any errors or
+2093 make nonsubstantive changes before release;
+2094 (j) drafts that are circulated to anyone other than:
+2095 (i) a governmental entity;
+2096 (ii) a political subdivision;
+2097 (iii) a federal agency if the governmental entity and the federal agency are jointly
+2098 responsible for implementation of a program or project that has been legislatively
+2099 approved;
+2100 (iv) a government-managed corporation; or
+2101 (v) a contractor or private provider;
+2102 (k) drafts that have never been finalized but were relied upon by the governmental entity
+2103 in carrying out action or policy;
+- 62 -
+
+03-04 18:08 3rd Sub. (Cherry) H.B. 270
+2104 (l) original data in a computer program if the governmental entity chooses not to
+2105 disclose the program;
+2106 (m) arrest warrants after issuance, except that, for good cause, a court may order
+2107 restricted access to arrest warrants prior to service;
+2108 (n) search warrants after execution and filing of the return, except that a court, for good
+2109 cause, may order restricted access to search warrants prior to trial;
+2110 (o) records that would disclose information relating to formal charges or disciplinary
+2111 actions against a past or present governmental entity employee if:
+2112 (i) the disciplinary action has been completed and all time periods for administrative
+2113 appeal have expired; and
+2114 (ii) the charges on which the disciplinary action was based were sustained;
+2115 (p) records maintained by the Division of Forestry, Fire, and State Lands, the School and
+2116 Institutional Trust Lands Administration, or the Division of Oil, Gas, and Mining that
+2117 evidence mineral production on government lands;
+2118 (q) final audit reports;
+2119 (r) occupational and professional licenses;
+2120 (s) business licenses;
+2121 (t) a notice of violation, a notice of agency action under Section 63G-4-201, or similar
+2122 records used to initiate proceedings for discipline or sanctions against persons
+2123 regulated by a governmental entity, but not including records that initiate employee
+2124 discipline; and
+2125 (u)(i) records that disclose a standard, regulation, policy, guideline, or rule regarding
+2126 the operation of a correctional facility or the care and control of inmates
+2127 committed to the custody of a correctional facility; and
+2128 (ii) records that disclose the results of an audit or other inspection assessing a
+2129 correctional facility's compliance with a standard, regulation, policy, guideline, or
+2130 rule described in Subsection (3)(u)(i).
+2131 (4) The list of public records in this section is not exhaustive and should not be used to limit
+2132 access to records.
+2133 Section 19. Section 63G-2-302 is amended to read:
+2134 63G-2-302 . Private records.
+2135 (1) The following records are private:
+2136 (a) records concerning an individual's eligibility for unemployment insurance benefits,
+2137 social services, welfare benefits, or the determination of benefit levels;
+- 63 -
+
+3rd Sub. (Cherry) H.B. 270 03-04 18:08
+2138 (b) records containing data on individuals describing medical history, diagnosis,
+2139 condition, treatment, evaluation, or similar medical data;
+2140 (c) records of publicly funded libraries that when examined alone or with other records
+2141 identify a patron;
+2142 (d) records received by or generated by or for:
+2143 (i) the Independent Legislative Ethics Commission, except for:
+2144 (A) the commission's summary data report that is required under legislative rule;
+2145 and
+2146 (B) any other document that is classified as public under legislative rule; or
+2147 (ii) a Senate or House Ethics Committee in relation to the review of ethics
+2148 complaints, unless the record is classified as public under legislative rule;
+2149 (e) records received by, or generated by or for, the Independent Executive Branch Ethics
+2150 Commission, except as otherwise expressly provided in Title 63A, Chapter 14,
+2151 Review of Executive Branch Ethics Complaints;
+2152 (f) records received or generated for a Senate confirmation committee concerning
+2153 character, professional competence, or physical or mental health of an individual:
+2154 (i) if, prior to the meeting, the chair of the committee determines release of the
+2155 records:
+2156 (A) reasonably could be expected to interfere with the investigation undertaken by
+2157 the committee; or
+2158 (B) would create a danger of depriving a person of a right to a fair proceeding or
+2159 impartial hearing; and
+2160 (ii) after the meeting, if the meeting was closed to the public;
+2161 (g) employment records concerning a current or former employee of, or applicant for
+2162 employment with, a governmental entity that would disclose that individual's home
+2163 address, home telephone number, social security number, insurance coverage, marital
+2164 status, or payroll deductions;
+2165 (h) records or parts of records under Section 63G-2-303 that a current or former
+2166 employee identifies as private according to the requirements of that section;
+2167 (i) that part of a record indicating a person's social security number or federal employer
+2168 identification number if provided under Section 31A-23a-104, 31A-25-202,
+2169 31A-26-202, 58-1-301, 58-55-302, 61-1-4, or 61-2f-203;
+2170 (j) that part of a voter registration record identifying a voter's:
+2171 (i) name;
+- 64 -
+
+03-04 18:08 3rd Sub. (Cherry) H.B. 270
+2172 [(i)] (ii) driver license or identification card number;
+2173 [(ii)] (iii) social security number, or last four digits of the social security number;
+2174 [(iii)] (iv) email address;
+2175 [(iv)] (v) date of birth; or
+2176 [(v)] (vi) phone number;
+2177 (k) a voter registration record that is classified as a private record by the lieutenant
+2178 governor or a county clerk under Subsection 20A-2-101.1(5)(a)[, 20A-2-104(4)(h),]
+2179 or 20A-2-204(4)(b);
+2180 (l) a voter registration record [that is withheld under Subsection 20A-2-104(7)] of an
+2181 at-risk voter, as defined in Section 20A-2-607;
+2182 (m) the following forms and supporting verification:
+2183 (i) a withholding request form used, before May 7, 2026, to request that a voter's
+2184 voter registration be withheld as a private record, and any verification submitted
+2185 in support of the form; and
+2186 (ii) an at-risk voter request form described in [Subsections 20A-2-104(7) and (8)]
+2187 Subsection 20A-2-601(5) and any verification submitted in support of the form;
+2188 (n) a record that:
+2189 (i) contains information about an individual;
+2190 (ii) is voluntarily provided by the individual; and
+2191 (iii) goes into an electronic database that:
+2192 (A) is designated by and administered under the authority of the Chief Information
+2193 Officer; and
+2194 (B) acts as a repository of information about the individual that can be
+2195 electronically retrieved and used to facilitate the individual's online interaction
+2196 with a state agency;
+2197 (o) information provided to the Commissioner of Insurance under:
+2198 (i) Subsection 31A-23a-115(3)(a);
+2199 (ii) Subsection 31A-23a-302(4); or
+2200 (iii) Subsection 31A-26-210(4);
+2201 (p) information obtained through a criminal background check under Title 11, Chapter
+2202 40, Criminal Background Checks by Political Subdivisions Operating Water Systems;
+2203 (q) information provided by an offender that is:
+2204 (i) required by the registration requirements of Title 77, Chapter 41, Sex, Kidnap, and
+2205 Child Abuse Offender Registry; and
+- 65 -
+
+3rd Sub. (Cherry) H.B. 270 03-04 18:08
+2206 (ii) not required to be made available to the public under Subsection 77-41-110(4);
+2207 (r) a statement and any supporting documentation filed with the attorney general in
+2208 accordance with Section 34-45-107, if the federal law or action supporting the filing
+2209 involves homeland security;
+2210 (s) electronic toll collection customer account information received or collected under
+2211 Section 72-6-118 and customer information described in Section 17B-2a-815
+2212 received or collected by a public transit district, including contact and payment
+2213 information and customer travel data;
+2214 (t) an email address provided by a military or overseas voter under Section 20A-16-501;
+2215 (u) a completed military-overseas ballot that is electronically transmitted under Title
+2216 20A, Chapter 16, Uniform Military and Overseas Voters Act;
+2217 (v) records received by or generated by or for the Political Subdivisions Ethics Review
+2218 Commission established in Section 63A-15-201, except for:
+2219 (i) the commission's summary data report that is required in Section 63A-15-202; and
+2220 (ii) any other document that is classified as public in accordance with Title 63A,
+2221 Chapter 15, Political Subdivisions Ethics Review Commission;
+2222 (w) a record described in Section 53G-9-604 that verifies that a parent was notified of an
+2223 incident or threat;
+2224 (x) a criminal background check or credit history report conducted in accordance with
+2225 Section 63A-3-201;
+2226 (y) a record described in Subsection 53-5a-104(7);
+2227 (z) on a record maintained by a county for the purpose of administering property taxes,
+2228 an individual's:
+2229 (i) email address;
+2230 (ii) phone number; or
+2231 (iii) personal financial information related to a person's payment method;
+2232 (aa) a record submitted by a taxpayer to establish the taxpayer's eligibility for an
+2233 exemption, deferral, abatement, or relief under:
+2234 (i) Title 59, Chapter 2, Part 11, Exemptions;
+2235 (ii) Title 59, Chapter 2, Part 12, Property Tax Relief;
+2236 (iii) Title 59, Chapter 2, Part 18, Tax Deferral and Tax Abatement; or
+2237 (iv) Title 59, Chapter 2, Part 19, Armed Forces Exemptions;
+2238 (bb) a record provided by the State Tax Commission in response to a request under
+2239 Subsection 59-1-403(4)(y)(iii);
+- 66 -
+
+03-04 18:08 3rd Sub. (Cherry) H.B. 270
+2240 (cc) a record of the Child Welfare Legislative Oversight Panel regarding an individual
+2241 child welfare case, as described in Subsection 36-33-103(3);[ and]
+2242 (dd) a record relating to drug or alcohol testing of a state employee under Section
+2243 63A-17-1004;
+2244 (ee) a record relating to a request by a state elected official or state employee who has
+2245 been threatened to the Division of Technology Services to remove personal
+2246 identifying information from the open web under Section 63A-16-109; and
+2247 (ff) a record including confidential information as that term is defined in Section
+2248 67-27-105.
+2249 (2) The following records are private if properly classified by a governmental entity:
+2250 (a) records concerning a current or former employee of, or applicant for employment
+2251 with a governmental entity, including performance evaluations and personal status
+2252 information such as race, religion, or disabilities, but not including records that are
+2253 public under Subsection 63G-2-301(2)(b) or 63G-2-301(3)(o) or private under
+2254 Subsection (1)(b);
+2255 (b) records describing an individual's finances, except that the following are public:
+2256 (i) records described in Subsection 63G-2-301(2);
+2257 (ii) information provided to the governmental entity for the purpose of complying
+2258 with a financial assurance requirement; or
+2259 (iii) records that must be disclosed in accordance with another statute;
+2260 (c) records of independent state agencies if the disclosure of those records would
+2261 conflict with the fiduciary obligations of the agency;
+2262 (d) other records containing data on individuals the disclosure of which constitutes a
+2263 clearly unwarranted invasion of personal privacy;
+2264 (e) records provided by the United States or by a government entity outside the state that
+2265 are given with the requirement that the records be managed as private records, if the
+2266 providing entity states in writing that the record would not be subject to public
+2267 disclosure if retained by it;
+2268 (f) any portion of a record in the custody of the Division of Aging and Adult Services,
+2269 created in Section 26B-6-102, that may disclose, or lead to the discovery of, the
+2270 identity of a person who made a report of alleged abuse, neglect, or exploitation of a
+2271 vulnerable adult; and
+2272 (g) audio and video recordings created by a body-worn camera, as defined in Section
+2273 77-7a-103, that record sound or images inside a home or residence except for
+- 67 -
+
+3rd Sub. (Cherry) H.B. 270 03-04 18:08
+2274 recordings that:
+2275 (i) depict the commission of an alleged crime;
+2276 (ii) record any encounter between a law enforcement officer and a person that results
+2277 in death or bodily injury, or includes an instance when an officer fires a weapon;
+2278 (iii) record any encounter that is the subject of a complaint or a legal proceeding
+2279 against a law enforcement officer or law enforcement agency;
+2280 (iv) contain an officer involved critical incident as defined in Subsection 76-2-408
+2281 (1)(f); or
+2282 (v) have been requested for reclassification as a public record by a subject or
+2283 authorized agent of a subject featured in the recording.
+2284 (3)(a) As used in this Subsection (3), "medical records" means medical reports, records,
+2285 statements, history, diagnosis, condition, treatment, and evaluation.
+2286 (b) Medical records in the possession of the University of Utah Hospital, its clinics,
+2287 doctors, or affiliated entities are not private records or controlled records under
+2288 Section 63G-2-304 when the records are sought:
+2289 (i) in connection with any legal or administrative proceeding in which the patient's
+2290 physical, mental, or emotional condition is an element of any claim or defense; or
+2291 (ii) after a patient's death, in any legal or administrative proceeding in which any
+2292 party relies upon the condition as an element of the claim or defense.
+2293 (c) Medical records are subject to production in a legal or administrative proceeding
+2294 according to state or federal statutes or rules of procedure and evidence as if the
+2295 medical records were in the possession of a nongovernmental medical care provider.
+2296 Section 20. Section 63G-2-303 is amended to read:
+2297 63G-2-303 . Private information concerning certain government employees.
+2298 (1) As used in this section:
+2299 (a) "At-risk government employee" means a current or former:
+2300 (i) peace officer as specified in Section 53-13-102;
+2301 (ii) state or federal judge of an appellate, district, justice, or juvenile court, or court
+2302 commissioner;
+2303 (iii) judge authorized by Title 39A, Chapter 5, Utah Code of Military Justice;
+2304 (iv) judge authorized by Armed Forces, Title 10, United States Code;
+2305 (v) federal prosecutor;
+2306 (vi) prosecutor appointed pursuant to Armed Forces, Title 10, United States Code;
+2307 (vii) law enforcement official as defined in Section 53-5-711;
+- 68 -
+
+03-04 18:08 3rd Sub. (Cherry) H.B. 270
+2308 (viii) prosecutor authorized by Title 39A, Chapter 5, Utah Code of Military Justice; or
+2309 (ix) state or local government employee who, because of the unique nature of the
+2310 employee's regular work assignments or because of one or more recent credible
+2311 threats directed to or against the employee, would be at immediate and substantial
+2312 risk of physical harm if the employee's personal information is disclosed.
+2313 (b) "Family member" means the spouse, child, sibling, parent, or grandparent of an
+2314 at-risk government employee who is living with the employee.
+2315 (c) "Personal information" means the employee's or the employee's family member's
+2316 home address, home telephone number, personal mobile telephone number, personal
+2317 pager number, personal email address, social security number, insurance coverage,
+2318 marital status, or payroll deductions.
+2319 (2)(a) Pursuant to Subsection 63G-2-302(1)(h), an at-risk government employee may
+2320 file a written application that:
+2321 (i) gives notice of the employee's status as an at-risk government employee to each
+2322 agency of a government entity holding a record or a part of a record that would
+2323 disclose the employee's personal information; and
+2324 (ii) requests that the government agency classify those records or parts of records as
+2325 private.
+2326 (b) An at-risk government employee desiring to file an application under this section
+2327 may request assistance from the government agency to identify the individual records
+2328 containing personal information.
+2329 (c) Each government agency shall develop a form that:
+2330 (i) requires the at-risk government employee to designate each specific record or part
+2331 of a record containing the employee's personal information that the applicant
+2332 desires to be classified as private;
+2333 (ii) affirmatively requests that the government entity holding those records classify
+2334 them as private;
+2335 (iii) informs the employee that by submitting a completed form the employee may
+2336 not receive official announcements affecting the employee's property, including
+2337 notices about proposed municipal annexations, incorporations, or zoning
+2338 modifications; and
+2339 (iv) contains a place for the signature required under Subsection (2)(d).
+2340 (d) A form submitted by an employee under Subsection (2)(c) shall be signed by the
+2341 highest ranking elected or appointed official in the employee's chain of command
+- 69 -
+
+3rd Sub. (Cherry) H.B. 270 03-04 18:08
+2342 certifying that the employee submitting the form is an at-risk government employee.
+2343 (3) A county recorder, county treasurer, county auditor, or a county tax assessor may fully
+2344 satisfy the requirements of this section by:
+2345 (a) providing a method for the assessment roll and index and the tax roll and index that
+2346 will block public access to the home address, home telephone number, situs address,
+2347 and Social Security number; and
+2348 (b) providing the at-risk government employee requesting the classification with a
+2349 disclaimer informing the employee that the employee may not receive official
+2350 announcements affecting the employee's property, including notices about proposed
+2351 annexations, incorporations, or zoning modifications.
+2352 (4) A government agency holding records of an at-risk government employee classified as
+2353 private under this section may release the record or part of the record if:
+2354 (a) the employee or former employee gives written consent;
+2355 (b) a court orders release of the records; or
+2356 (c) the government agency receives a certified death certificate for the employee or
+2357 former employee[; or] .
+2358 [(d) as it relates to the employee's voter registration record:]
+2359 [(i) the person to whom the record or part of the record is released is a qualified
+2360 person under Subsection 20A-2-104(4)(n); and]
+2361 [(ii) the government agency's release of the record or part of the record complies with
+2362 the requirements of Subsection 20A-2-104(4)(o).]
+2363 (5)(a) If the government agency holding the private record receives a subpoena for the
+2364 records, the government agency shall attempt to notify the at-risk government
+2365 employee or former employee by mailing a copy of the subpoena to the employee's
+2366 last-known mailing address together with a request that the employee either:
+2367 (i) authorize release of the record; or
+2368 (ii) within 10 days of the date that the copy and request are mailed, deliver to the
+2369 government agency holding the private record a copy of a motion to quash filed
+2370 with the court who issued the subpoena.
+2371 (b) The government agency shall comply with the subpoena if the government agency
+2372 has:
+2373 (i) received permission from the at-risk government employee or former employee to
+2374 comply with the subpoena;
+2375 (ii) not received a copy of a motion to quash within 10 days of the date that the copy
+- 70 -
+
+03-04 18:08 3rd Sub. (Cherry) H.B. 270
+2376 of the subpoena was mailed; or
+2377 (iii) received a court order requiring release of the records.
+2378 (6)(a) Except as provided in Subsection (6)(b), a form submitted under this section
+2379 remains in effect until the earlier of:
+2380 (i) four years after the date the employee signs the form, whether or not the
+2381 employee's employment terminates before the end of the four-year period; and
+2382 (ii) one year after the government agency receives official notice of the death of the
+2383 employee.
+2384 (b) A form submitted under this section may be rescinded at any time by:
+2385 (i) the at-risk government employee who submitted the form; or
+2386 (ii) if the at-risk government employee is deceased, a member of the employee's
+2387 immediate family.
+2388 Section 21. Effective Date.
+2389 This bill takes effect on May 7, 2025.
+2390 Section 22. Coordinating H.B. 270 with S.B. 191.
+2391 If H.B. 270, Voter Registration Records Amendments, and S.B. 191, Protective Orders
+2392 Amendments, both pass and become law, the Legislature intends that, on May 7, 2025,
+2393 Subsection 20A-2-601(4), enacted in H.B. 270, be amended to read:
+2394 "(4) "Dating violence" means the same as that term is defined in Section 78B-7-102 and the
+2395 federal Violence Against Women Act of 1994, as amended.".
+- 71 -
