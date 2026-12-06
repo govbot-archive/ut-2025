@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<leg xml:space="preserve" billnum="SB0011" sponsor="Daniel W. Thatcher" designation="SB" otherSponsor="" otherHouse="House" sess="2025GS" fileno="2025fl0410" date="12-12-24" printDate="12-12 16:42" subVer="0" minVer="0" office="LEGISLATIVE GENERAL COUNSEL" actionDate="" impact="code">
+  <info>
+    <nextbuid>3</nextbuid>
+    <aminfo anum="0" effdate="5/7/2025" datetype="most">
+      <seclist>
+        <sect uid="C20A-6-S108_2025050720250507" fromuid="C20A-6-S108_2022050420220504" buid="1" src="code" mtype="section" action="A" sort="20A06 01080020250507" effdate="5/7/2025">20A-6-108</sect>
+        <sect uid="EF0000" buid="2" src="uncod" untype="effdate" mtype="section" sort="UZEFF" effdate="5/7/2025"/>
+      </seclist>
+    </aminfo>
+  </info>
+  <tbox>
+    <sinfo/>
+    <st numlevel="1" lineno="1" slineno="0-1">Ballot Distribution Revisions</st>
+    <sessionhead>2025 GENERAL SESSION</sessionhead>
+    <statehead>STATE OF UTAH</statehead>
+    <sponsorhead>Chief Sponsor: Daniel W. Thatcher</sponsorhead>
+  </tbox>
+  <lt numlevel="1" lineno="2" slineno="0-2">
+    <lthead lineno="3">LONG TITLE</lthead>
+    <cn numlevel="1" lineno="4" slineno="0-4">Committee Note:
+      <comrec voteid="33104" comcode="INTGOC" numlevel="1" lineno="5" slineno="0-5"> The Government Operations Interim Committee recommended this bill.
+        <legvote numlevel="1" lineno="6" slineno="0-6">Legislative Vote:
+          <yes>11 voting for</yes>
+          <no>0 voting against</no>
+          <abs>5 absent</abs>
+        </legvote>
+      </comrec>
+    </cn>
+    <gdhead lineno="7">General Description:</gdhead>
+    <gd numlevel="1" lineno="8" slineno="0-8">This bill amends the Election Code relating to the distribution of ballots to voters.</gd>
+    <hphead lineno="9">Highlighted Provisions:</hphead>
+    <hp numlevel="1" lineno="10" slineno="0-10">This bill:
+      <hl numlevel="1" lineno="11" slineno="0-11" level="1">creates an exception to the requirement that the bulk of ballots initially mailed to voters  
+        <ln numlevel="1" lineno="12" slineno="0-12"/>must be mailed from a location in Utah, if the jurisdiction mailing the ballots is assigned  
+        <ln numlevel="2" lineno="13" slineno="0-13"/>to a United States Postal Service area distribution center outside of Utah.
+      </hl>
+    </hp>
+    <moni numlevel="1" lineno="14" slineno="0-14" display="none">Money Appropriated in this Bill:</moni>
+    <moniNone lineno="15">None</moniNone>
+    <oc numlevel="1" lineno="16" slineno="0-16">Other Special Clauses:</oc>
+    <ocNone lineno="17">None</ocNone>
+    <sa numlevel="1" lineno="18" slineno="0-18">Utah Code Sections Affected:
+      <saamd numlevel="1" lineno="19" slineno="0-19">
+        <snhead>AMENDS:</snhead>
+        <sn num="20A-6-108" src="code" uid="C20A-6-S108_2025050720250507" buid="1" sort="20A06 01080020250507" numlevel="1" lineno="20" slineno="0-20">
+          <bold>20A-6-108</bold>, as enacted by Laws of Utah 2022, Chapter 156
+        </sn>
+      </saamd>
+    </sa>
+  </lt>
+  <enacthead lineno="21"/>
+  <enact numlevel="1" lineno="22" slineno="0-22">Be it enacted by the Legislature of the state of Utah:</enact>
+  <bdy>
+    <bsec buid="1" type="amend" src="code" num="20A-6-108" uid="C20A-6-S108_2025050720250507" sort="20A06 01080020250507" numlevel="1" lineno="23" slineno="1-1" sn="1">
+      <section number="20A-6-108" numlevel="1" lineno="24" slineno="1-2" type="amend">
+        <secline lineno="23">Section 1, Section  
+          <bold>20A-6-108</bold> is amended to read:
+        </secline>
+        <catline lineno="24">
+          <bold>20A-6-108. Requirements for printing and mailing ballots.</bold>
+        </catline>
+        <subsection ssid="1-1" dnum="1-o" numlevel="1" lineno="25" slineno="1-3" newnum="20A-6-108(1)" level="1" placement="noreturn">
+          <display>(1)</display>
+          <amendoutstart style="2"/>
+          <amend anum="0" ea="erase" pairid="14" groupid="12" style="2" owner="jchristopherson" level="1" deltag="both">Before January 2023, the</amend>
+          <amendoutend style="2"/>
+          <amend anum="0" ea="amend" pairid="13" groupid="11" style="1" owner="jchristopherson" level="1" amendtag="both" space="true">The</amend> director of elections within the Office of the Lieutenant  
+          <ln numlevel="1" lineno="26" slineno="1-4"/>Governor shall, in consultation with county clerks, make rules, in accordance with  
+          <xref depth="1" refnumber="63G-3" start="0">Title  
+            <ln numlevel="1" lineno="27" slineno="1-5"/>63G, Chapter 3, Utah Administrative Rulemaking Act
+          </xref>, establishing minimum  
+          <ln numlevel="1" lineno="28" slineno="1-6"/>requirements that a vendor must meet to be eligible to print ballots to be used in an  
+          <ln numlevel="1" lineno="29" slineno="1-7"/>election.
+        </subsection>
+        <subsection ssid="1-2" dnum="2-o" numlevel="1" lineno="30" slineno="1-8" newnum="20A-6-108(2)" level="1">
+          <display>(2)</display>
+          <amendoutstart style="2"/>
+          <amend anum="0" ea="erase" pairid="7" groupid="6" style="2" owner="jchristopherson" level="1" deltag="both">Beginning on the effective date of the rules described in Subsection  
+            <xref depth="4" refnumber="20A-6-108(1)" start="0">(1)</xref>
+          </amend>
+          <amendoutend style="2"/>
+          <amend anum="0" ea="amend" pairid="6" groupid="5" style="1" owner="jchristopherson" level="1" amendtag="both" space="true">Except as 
+            <ln numlevel="1" lineno="31" slineno="1-9"/>provided in Subsection 
+            <xref tempid="1025" depth="4" refnumber="20A-6-108(3)">(3)</xref>
+          </amend>, an election officer shall ensure that, when the bulk of ballots  
+          <ln numlevel="1" lineno="32" slineno="1-10"/>are initially mailed to voters, the ballots are mailed from a location in Utah.
+        </subsection>
+        <subsection ssid="1-3" dnum="_-o:3-i" ea="amend" anum="0" owner="jchristopherson" style="1" numlevel="1" lineno="33" slineno="1-11" newnum="20A-6-108(3)" level="1">
+          <display>
+            <amend anum="0" ea="amend" pairid="1002" style="1" owner="i" level="1" amendtag="start">(3)</amend>
+          </display>
+          <amend anum="0" ea="amend" pairid="11" groupid="9" style="1" owner="jchristopherson" level="1" amendtag="end">If the election officer's jurisdiction is located in an area that is assigned to a United  
+            <ln numlevel="1" lineno="34" slineno="1-12"/>States Postal Service area distribution center located outside of Utah, the election officer  
+            <ln numlevel="1" lineno="35" slineno="1-13"/>may deliver ballots directly to the assigned area distribution center for delivery to voters.
+          </amend>
+        </subsection>
+      </section>
+    </bsec>
+    <bsec buid="2" type="uncod" untype="effdate" src="uncod" uid="EF0000" sort="UZEFF" langlock="true" numlevel="1" lineno="36" slineno="2-1" sn="2">
+      <section type="uncod" untype="effdate" display="false" src="uncod">
+        <secline lineno="36">Section 2.   
+          <bold>Effective date.</bold>
+        </secline>
+        <sectionText lineno="37">
+          <amend anum="0" ea="amend" pairid="2" groupid="-1" style="1" owner="jchristopherson" level="1" amendtag="both">This bill takes effect on  
+            <effdate uid="bill" date="5/7/2025">May 7, 2025</effdate>.
+          </amend>
+        </sectionText>
+      </section>
+    </bsec>
+  </bdy>
+  <foot>
+    <rev>
+      <tm>12-12-24 4:09 PM</tm>
+    </rev>
+  </foot>
+</leg>
